@@ -13,3 +13,9 @@ See docs/architecture.md for scope and production gates. v0.3 command dispatch a
 ## Clinical regression preview
 
 [Framework and app/chat commands](docs/clinical-regression.md). Run `node scripts/clinical-regression.mjs` or use the Clinical regression laboratory in the local browser app. Separate [clinical regression workflow](.github/workflows/clinical-regression.yml) checks the fixed 66-encounter synthetic dataset. Clinical validation remains pending.
+
+## Research simulation preview 0.1
+
+[Research simulation framework](docs/research-simulation.md): 15 disease cohorts, reproducible illustrative scenarios and 30 proposed diagnostic/treatment study questions. Use local app or Node CLI. Not calibrated or clinically validated; no predicted efficacy or cure claims.
+
+Paired clinical histories v0.3: 30 distinct authored cases, 15 tracks, 24 months with terminal-event censoring. See [dataset](cases/research/paired-cases-v0.3.json) and the Research simulation laboratory. No validated prognosis or efficacy.

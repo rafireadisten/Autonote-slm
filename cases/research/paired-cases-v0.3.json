@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "AN-R-PDAC-001",
+    "cohort": "PDAC",
+    "age": 64,
+    "sex": "M",
+    "phenotype": "Metastatic KRAS G12D PDAC",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Bilirubin 5.8 mg/dL, 3.8 cm pancreatic head mass; biopsy-confirmed liver metastases"
+      },
+      {
+        "month": 1,
+        "kind": "milestone",
+        "text": "Biliary decompression; bilirubin 1.3; systemic chemotherapy started"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Partial radiographic response; sensory neuropathy"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "New hepatic lesions; chemotherapy resistance"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Progression despite subsequent therapy; cachexia and recurrent obstruction"
+      },
+      {
+        "month": 21,
+        "kind": "death",
+        "text": "Hospice care; death at month 21"
+      }
+    ],
+    "terminalMonth": 21,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-PDAC-002",
+    "cohort": "PDAC",
+    "age": 57,
+    "sex": "F",
+    "phenotype": "BRCA2-associated locally advanced PDAC, M0",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "4.1 cm pancreatic mass with major arterial involvement; pathogenic germline BRCA2 variant"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Platinum-containing chemotherapy response"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Mass 2.6 cm; multidisciplinary resectability assessment"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Conversion surgery after expert review; surveillance"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "New biopsy-confirmed hepatic metastasis"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Metastatic disease under subsequent systemic management"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-GBM-001",
+    "cohort": "GBM",
+    "age": 54,
+    "sex": "M",
+    "phenotype": "MGMT-methylated IDH-wildtype glioblastoma",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Left frontal enhancing mass 4.6 cm; aphasia, seizures; KPS 80"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Maximal safe resection and chemoradiotherapy"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Enhancement adjudicated as pseudoprogression"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Stable imaging, mild aphasia"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Confirmed focal recurrence; salvage assessment"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Recurrent tumor; KPS 60"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-GBM-002",
+    "cohort": "GBM",
+    "age": 68,
+    "sex": "F",
+    "phenotype": "MGMT-unmethylated multifocal IDH-wildtype glioblastoma",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Multifocal disease, hemiparesis; KPS 70"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Biopsy and individualized radiation-based management"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Infiltrative progression, edema and steroid dependence"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Further neurologic deterioration despite salvage"
+      },
+      {
+        "month": 15,
+        "kind": "death",
+        "text": "Death at month 15"
+      }
+    ],
+    "terminalMonth": 15,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-HNSCC-001",
+    "cohort": "HNSCC",
+    "age": 62,
+    "sex": "M",
+    "phenotype": "p16-negative oropharyngeal SCC, stage IVA M0",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Locally advanced M0 tumor"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Definitive chemoradiotherapy; severe mucositis"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Persistent dysphagia and feeding difficulties"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Biopsy-confirmed local recurrence"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Salvage surgery; impaired swallowing"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "No demonstrated active tumor after salvage; substantial functional deficits"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-HNSCC-002",
+    "cohort": "HNSCC",
+    "age": 51,
+    "sex": "M",
+    "phenotype": "HPV-associated oropharyngeal SCC with distant metastases",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Pulmonary metastases confirmed"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Systemic immunotherapy-based care"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Partial pulmonary response"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Stable residual metastatic disease"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "New lung lesion; possible immune escape"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Progression despite subsequent therapy"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-RCC-001",
+    "cohort": "RCC",
+    "age": 62,
+    "sex": "M",
+    "phenotype": "Resected pT3a N0 M0 clear-cell RCC",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Stage III after nephrectomy"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Stable renal function; adjuvant assessment"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "No confirmed metastases"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Biopsy-confirmed lung metastasis; stage IV"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Partial response to immunotherapy/TKI"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Mixed response; resistant pulmonary lesion"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-RCC-002",
+    "cohort": "RCC",
+    "age": 58,
+    "sex": "F",
+    "phenotype": "Resected pT3b N1 M0 clear-cell RCC",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Stage III after surgery"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Adjuvant immunotherapy after review"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Immune-mediated toxicity; treatment interruption"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Confirmed bone metastases; stage IV"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Persistent bone disease despite therapy"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Progressive disease; anemia and reduced performance"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-MEL-001",
+    "cohort": "MEL",
+    "age": 55,
+    "sex": "F",
+    "phenotype": "BRAF V600E-positive stage IV melanoma",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Liver and lung metastases"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Partial immunotherapy response"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Response maintained; immune-mediated thyroid dysfunction"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "New liver lesions confirm progression"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Response to BRAF/MEK-directed therapy"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Acquired targeted-treatment resistance"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-MEL-002",
+    "cohort": "MEL",
+    "age": 63,
+    "sex": "M",
+    "phenotype": "BRAF-wildtype stage IV melanoma",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Nodal and brain metastases"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "CNS-directed radiation and systemic immunotherapy"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Intracranial improvement; extracranial disease persists"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Systemic progression"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "TIL therapy eligibility assessment"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Progressive disease; symptom-directed management"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-HTN-001",
+    "cohort": "HTN",
+    "age": 61,
+    "sex": "M",
+    "phenotype": "Apparent refractory hypertension with primary aldosteronism",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Office BP 182/108 on five agents; K 3.1 mmol/L"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "ABPM confirms hypertension; primary aldosteronism established"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Adrenal vein sampling lateralizes aldosterone production"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Adrenalectomy; BP 136/82 on fewer agents"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "K normalized; BP 130/78"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Improved control; residual essential hypertension"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-HTN-002",
+    "cohort": "HTN",
+    "age": 67,
+    "sex": "F",
+    "phenotype": "Resistant hypertension with CKD and OSA",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Office BP 174/96 on five agents; eGFR 32"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "ABPM confirms hypertension; OSA and volume excess"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Diuretic and OSA optimization; BP 158/88"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "MRA intolerance due to hyperkalemia"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Persistent hypertension on specialist-guided regimen"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "BP 150/86; eGFR 29"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-MDS-001",
+    "cohort": "MDS",
+    "age": 59,
+    "sex": "M",
+    "phenotype": "Higher-risk MDS after HSCT with secondary graft failure",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Hgb 7.8 g/dL, ANC 0.4, platelets 18 x10^9/L"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Donor chimerism 22%; secondary graft failure without demonstrated relapse"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Second transplant after expert review"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Donor chimerism 97%; partial hematologic recovery"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Engraftment; chronic GVHD"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Partial transfusion independence; chronic complications"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-MDS-002",
+    "cohort": "MDS",
+    "age": 64,
+    "sex": "F",
+    "phenotype": "TP53-mutated MDS after HSCT with poor graft function then relapse",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "New pancytopenia"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Donor chimerism 98%; hypocellular marrow and transfusion dependence"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Reversible causes evaluated; stem-cell boost considered"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Cytopenias; molecular evidence of relapse"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Marrow-confirmed recurrent MDS with increased blasts"
+      },
+      {
+        "month": 22,
+        "kind": "death",
+        "text": "Progressive marrow failure; infection-related death at month 22"
+      }
+    ],
+    "terminalMonth": 22,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-KTX-001",
+    "cohort": "KTX",
+    "age": 45,
+    "sex": "M",
+    "phenotype": "Kidney transplant T-cell-mediated rejection",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Creatinine rose from 1.3 to 2.8 mg/dL; low immunosuppressant exposure"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Biopsy-confirmed TCMR; treatment response"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Cr 1.5; adherence restored"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Cr 1.6; stable graft"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "BK viremia complicates immunosuppression"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Cr 1.8; functioning allograft"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-KTX-002",
+    "cohort": "KTX",
+    "age": 57,
+    "sex": "F",
+    "phenotype": "Kidney transplant chronic active antibody-mediated rejection",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Cr 2.1, proteinuria and DSA"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Biopsy confirms chronic active AMR"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Cr 2.7; persistent proteinuria"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Transplant glomerulopathy; Cr 3.2"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Advanced dysfunction; retransplant assessment"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Graft failure; dialysis resumed"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-RESP-001",
+    "cohort": "RESP",
+    "age": 56,
+    "sex": "F",
+    "phenotype": "Progressive hypoxemic failure, unclassifiable fibrotic ILD",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "FVC 68% predicted; indeterminate HRCT"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Evolving fibrosis; workup inconclusive"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Multidisciplinary unclassifiable fibrotic ILD"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "FVC 54%; progressive pulmonary fibrosis phenotype"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Increasing oxygen dependence despite antifibrotic treatment"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "FVC 41%; transplant assessment"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-RESP-002",
+    "cohort": "RESP",
+    "age": 63,
+    "sex": "M",
+    "phenotype": "Progressive hypercapnic failure, late-onset Pompe disease",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Dyspnea initially attributed to COPD; PaCO2 48 mmHg"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "No convincing parenchymal cause; supine FVC disproportionately reduced"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Respiratory muscle weakness established"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Pompe disease confirmed with enzyme and genetic tests"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Disease-specific therapy and NIV"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "PaCO2 44 on support; residual weakness"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-STROKE-001",
+    "cohort": "STROKE",
+    "age": 59,
+    "sex": "M",
+    "phenotype": "Left MCA ischemic stroke, nonfluent aphasia and hemiparesis",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "mRS 4; severe nonfluent aphasia and right hemiparesis"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Rehabilitation; Fugl-Meyer UE 23/66"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "UE score 35/66; limited speech"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Motor plateau and spasticity"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Task-specific rehabilitation; UE score 43/66"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "mRS 3; short-distance independent ambulation; persistent aphasia"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-STROKE-002",
+    "cohort": "STROKE",
+    "age": 72,
+    "sex": "F",
+    "phenotype": "Left hemispheric ischemic stroke, receptive aphasia and cognitive impairment",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "mRS 4; impaired comprehension and cognition"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Persistent communication and safety deficits"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Modest language recovery; falls"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Depression and reduced therapy participation"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Caregiver-assisted cognitive and language rehabilitation"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "mRS 4; persistent ADL limitations"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-CTD-001",
+    "cohort": "CTD",
+    "age": 42,
+    "sex": "F",
+    "phenotype": "Anti-MDA5 dermatomyositis with rapidly progressive ILD",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Hypoxemia and rash; ferritin 1560 ng/mL; infection workup"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "After urgent hospitalization and specialist combination treatment, oxygen requirement falls"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Ferritin 410; residual restriction"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Relapse with viral infection; distinguish infection from inflammatory activity"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Stable with monitored immunomodulation"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "FVC 62% predicted; persistent pulmonary limitation"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-CTD-002",
+    "cohort": "CTD",
+    "age": 48,
+    "sex": "M",
+    "phenotype": "Diffuse systemic sclerosis with progressive ILD",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Anti-topoisomerase I positive; FVC 72% predicted"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Mycophenolate-based management and organ assessment"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "FVC 67%; reflux and dysphagia"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "FVC 61%; progression despite therapy"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Antifibrotic add-on considered; GI intolerance"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "FVC 57%; transplant evaluation"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-IEM-001",
+    "cohort": "IEM",
+    "age": 24,
+    "sex": "M",
+    "phenotype": "Late-onset propionic acidemia",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Catabolic crisis; ammonia 174 µmol/L; biallelic PCCA variants"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Metabolic stabilization and individualized nutritional plan"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Ammonia 39; cardiac surveillance"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Recurrent acute decompensation during illness"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Cardiomyopathy despite metabolic care"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Liver transplant assessment; ongoing extrahepatic risk"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-IEM-002",
+    "cohort": "IEM",
+    "age": 29,
+    "sex": "F",
+    "phenotype": "Partial ornithine transcarbamylase deficiency",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Hyperammonemic encephalopathy; ammonia 218 µmol/L; pathogenic OTC variant"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Emergency metabolic care; cognitive recovery with residual deficits"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Individualized diet and nitrogen-scavenger plan"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Recurrent hyperammonemia during illness"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Transplant evaluation for recurrent crises"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "No further recorded crisis since month 18; persistent cognitive symptoms"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-GEN-001",
+    "cohort": "GEN",
+    "age": 33,
+    "sex": "M",
+    "phenotype": "Vascular Ehlers-Danlos syndrome, COL3A1 glycine substitution",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Prior spontaneous iliac dissection; pathogenic variant"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Expert noninvasive arterial surveillance and BP management"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Stable known lesion"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Acute splenic artery complication; specialist emergency management"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Recovered from acute event; persistent vascular fragility"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "No new documented arterial event since month 12"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-GEN-002",
+    "cohort": "GEN",
+    "age": 39,
+    "sex": "F",
+    "phenotype": "Vascular Ehlers-Danlos syndrome, COL3A1 haploinsufficiency",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Family history; pathogenic loss-of-function variant; small arterial aneurysm"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Genetics counseling, vascular team and surveillance"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Stable imaging"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "New small renal artery dissection; nonoperative management selected"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "BP controlled; continued surveillance"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Stable known lesions; no claim of cure"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-BONE-001",
+    "cohort": "BONE",
+    "age": 72,
+    "sex": "F",
+    "phenotype": "Severe osteoporosis with bisphosphonate-associated MRONJ",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Multiple vertebral fragility fractures; femoral neck T-score -3.4; exposed jaw bone persisting >8 weeks"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Oral surgery confirms MRONJ; pain/infection management"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Jaw lesion improving after coordinated care; new wrist fracture"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Specialist reassessment for anabolic therapy eligibility"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Jaw mucosal closure; continued fracture surveillance"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "No further recorded fracture; severe osteoporosis persists"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-BONE-002",
+    "cohort": "BONE",
+    "age": 76,
+    "sex": "F",
+    "phenotype": "Severe osteoporosis with denosumab-associated MRONJ",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Hip and vertebral fractures; T-score -3.7; confirmed MRONJ"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Multidisciplinary jaw and skeletal risk review; individualized transition planning"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Delayed treatment transition; new vertebral fracture"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Jaw surgery after specialist review; reassess fracture risk"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Jaw healing incomplete; rehabilitation"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Persistent fracture vulnerability; coordinated sequential therapy"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-UI-001",
+    "cohort": "UI",
+    "age": 67,
+    "sex": "F",
+    "phenotype": "Refractory urgency urinary incontinence",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Six urgency leakage episodes/day; PVR 35 mL; UA no infection"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Bladder training and beta-3 agonist; four episodes/day"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Intradetrusor botulinum toxin; one episode/day"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Recurrence and transient retention after repeat treatment"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Sacral neuromodulation evaluation"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Two episodes/day with device-based therapy; continued monitoring"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  },
+  {
+    "id": "AN-R-UI-002",
+    "cohort": "UI",
+    "age": 58,
+    "sex": "F",
+    "phenotype": "Stress-predominant mixed urinary incontinence",
+    "synthetic": true,
+    "horizonMonths": 24,
+    "events": [
+      {
+        "month": 0,
+        "kind": "milestone",
+        "text": "Leakage with cough/activity and urgency; four pads/day; PVR 30 mL"
+      },
+      {
+        "month": 3,
+        "kind": "milestone",
+        "text": "Pelvic floor therapy and bladder training"
+      },
+      {
+        "month": 6,
+        "kind": "milestone",
+        "text": "Persistent demonstrable stress leakage"
+      },
+      {
+        "month": 12,
+        "kind": "milestone",
+        "text": "Urethral bulking after shared decision-making; partial improvement"
+      },
+      {
+        "month": 18,
+        "kind": "milestone",
+        "text": "Recurrent stress leakage; sling and alternatives discussed"
+      },
+      {
+        "month": 24,
+        "kind": "milestone",
+        "text": "Two pads/day; residual urgency managed separately"
+      }
+    ],
+    "terminalMonth": null,
+    "provenance": "Author-constructed fictional history; no actual patient or validated prognosis; numeric values illustrative."
+  }
+]

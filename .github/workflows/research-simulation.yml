@@ -1,0 +1,21 @@
+name: Synthetic research simulation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/research-simulation.test.mjs tests/paired-research.test.mjs
+      - run: node scripts/research-simulation.mjs > synthetic-research-scenarios.json
+      - run: node scripts/paired-research.mjs > paired-research-cases.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-research-scenarios
+          path: |
+            synthetic-research-scenarios.json
+            paired-research-cases.json

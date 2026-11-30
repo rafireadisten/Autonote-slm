@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {loadResearchCatalog,trajectories,validateCatalog} from '../engine/research-simulation.mjs';
+import {dispatch} from '../engine/commands.mjs';
+const catalog=await loadResearchCatalog(url=>readFile(url,'utf8'));
+const call=(cmd,extra={})=>dispatch(cmd,{synthetic:true,catalog,...extra});
+test('15 cohorts and 30 hypothesis records',()=>{assert.equal(call('//AN RESEARCH').cohorts.length,15);for(const c of catalog){const r=call('//AN TARGETS',{cohort:c.id});assert.equal(r.targets.length,2);for(const t of r.targets){assert.ok(t.review.includes('unverified'));assert.ok(t.gates.length>=5);assert.ok(t.intervention&&t.comparator&&t.outcome);}}});
+test('all cohorts and all trajectories generate bounded ordered notes',()=>{for(const c of catalog)for(const trajectory of trajectories){const r=call('//AN SIMULATE',{cohort:c.id,trajectory,seed:7});assert.equal(r.events.length,trajectory==='early-stop'?3:8);assert.equal(new Set(r.events.map(e=>e.id)).size,r.events.length);assert.ok(r.events.every((e,i)=>e.patient===r.patient&&e.sequence===i+1&&e.metric.value>=e.metric.bounds[0]&&e.metric.value<=e.metric.bounds[1]&&e.note.includes('No billing')&&e.note.includes('Not documented')&&(i===0||e.date>r.events[i-1].date)));assert.equal(r.events[0].date,'2026-11-30');assert.match(r.limitations,/No predicted benefit/);}});
+test('reproducibility and seed variation',()=>{const a=call('//AN SIMULATE',{cohort:'PDAC',seed:31});assert.deepEqual(a,call('//AN SIMULATE',{cohort:'PDAC',seed:31}));assert.notDeepEqual(a.events.map(e=>e.metric.value),call('//AN SIMULATE',{cohort:'PDAC',seed:121}).events.map(e=>e.metric.value));});
+test('RCC stage distinction is retained',()=>{assert.match(catalog.find(c=>c.id==='RCC').baseline,/M0/);assert.match(catalog.find(c=>c.id==='RCC').baseline,/only if distant metastasis confirmed/);});
+test('MDS graft failure and relapse distinction',()=>assert.match(catalog.find(c=>c.id==='MDS').gap,/Graft failure versus poor graft function versus MDS relapse/));
+test('batch generates 15 cases and 120 milestones for full trajectories',()=>{const r=call('//AN RESEARCH BATCH',{count:1,trajectory:'fluctuation'});assert.equal(r.scenarios.length,15);assert.equal(r.scenarios.flatMap(x=>x.events).length,120);assert.equal(new Set(r.scenarios.map(x=>x.patient)).size,15);});
+test('no arbitrary efficacy parameters or real patient input accepted',()=>{assert.throws(()=>call('//AN SIMULATE',{cohort:'PDAC',efficacy:1}));assert.throws(()=>dispatch('//AN SIMULATE',{synthetic:false,catalog,cohort:'PDAC'}));assert.throws(()=>call('//AN SIMULATE',{cohort:'PDAC',name:'real person'}));assert.throws(()=>call('//AN SIMULATE',{cohort:'unknown'}));assert.throws(()=>call('//AN SIMULATE',{cohort:'PDAC',seed:-1}));});
+test('invalid catalog and excessive batches fail',()=>{assert.throws(()=>validateCatalog(catalog.slice(1)));const bad=structuredClone(catalog);bad[0].metric.initial=[10,1];assert.throws(()=>validateCatalog(bad));assert.throws(()=>call('//AN RESEARCH BATCH',{count:11}));});
+test('early stop does not imply death',()=>assert.match(call('//AN SIMULATE',{cohort:'GBM',trajectory:'early-stop'}).termination,/not a death/));

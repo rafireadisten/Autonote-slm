@@ -10,3 +10,6 @@ Stamp ry / AutoNote SLM 0.6.0 (engine attribution, not clinician signature). Cli
 Use dispatch for structured commands. Inference proposals must retain exact evidence spans and require clinical review. Export is preliminary; no autonomous EHR posting.
 
 Synthetic clinical regression preview commands: //AN REGRESSION, //AN LONG, //AN TREND, //AN EVIDENCE, //AN FRAMEWORK. See docs/clinical-regression.md for payloads and chat conventions. No real patient data, autonomous diagnosis, billing or clinical validation.
+
+Synthetic research commands: //AN RESEARCH, //AN SIMULATE, //AN TARGETS, //AN RESEARCH BATCH. See docs/research-simulation.md. No real patient data, fabricated actual findings or claims of cure; generated scenarios are labeled fictional and uncalibrated.
+Paired research cases: //AN RESEARCH CASES and //AN RESEARCH CASE; authored synthetic trajectories, not forecasts.

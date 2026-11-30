@@ -1,6 +1,7 @@
 import {sections,formatNote} from '../engine/formatter.mjs';
 import {attachFoundation} from './foundation.mjs';
 import {attachClinicalRegression} from './clinical-regression.mjs';
+import {attachResearchSimulation} from './research-simulation.mjs';
 const $=id=>document.getElementById(id);
 for(const [key,title] of sections){const label=document.createElement('label');label.textContent=title;const field=document.createElement(key==='date'?'input':'textarea');if(key==='date')field.type='date';field.id=key;label.append(field);$('form').append(label);}
 $('form').onsubmit=e=>e.preventDefault();
@@ -10,5 +11,6 @@ load.onclick=async()=>{try{const response=await fetch('./cases/synthetic/structu
 function readNote(){const n={synthetic:true};for(const [key] of sections)n[key]=$(key).value;if(structured.value.trim()){const parsed=JSON.parse(structured.value);if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)||Object.keys(parsed).some(k=>!['labs','imaging','diagnoses','problems'].includes(k)))throw Error('Only labs, imaging, diagnoses and problems keys are accepted');Object.assign(n,parsed);}return n;}
 attachFoundation(readNote);
 attachClinicalRegression();
+attachResearchSimulation();
 $('generate').onclick=()=>{try{const n=readNote();$('output').value=formatNote(n);$('status').textContent='Draft formatted.';}catch(e){$('output').value='';$('status').textContent=e.message;}};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('output').value);$('status').textContent='Copied.';}catch{$('status').textContent='Select and copy the output manually.';}};

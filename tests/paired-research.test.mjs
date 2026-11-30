@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {loadPairedCases,validatePairedCases,renderPairedCase} from '../engine/paired-research.mjs';
+import {dispatch} from '../engine/commands.mjs';
+const cases=await loadPairedCases(url=>readFile(url,'utf8'));
+test('30 distinct cases, 15 cohorts, 2 per cohort',()=>{assert.equal(cases.length,30);for(const id of new Set(cases.map(c=>c.cohort))){const pair=cases.filter(c=>c.cohort===id);assert.equal(pair.length,2);assert.notEqual(pair[0].phenotype,pair[1].phenotype);}});
+test('render all cases without future events after death',()=>{for(const c of cases){const r=renderPairedCase(c);assert.equal(r.events[0].date,'2026-11-30');assert.equal(r.events.at(-1).month,c.terminalMonth??24);assert.ok(r.events.every(e=>e.note.includes('No CPT')&&e.note.includes('Not documented')));if(c.terminalMonth===null)assert.equal(r.events.at(-1).date,'2028-11-30');}});
+test('guard terminal chronology and non synthetic',()=>{const altered=structuredClone(cases);const c=altered.find(c=>c.terminalMonth!==null);c.events.push({month:24,kind:'milestone',text:'Invalid'});assert.throws(()=>validatePairedCases(altered));assert.throws(()=>dispatch('//AN RESEARCH CASE',{synthetic:false,cases,patient:cases[0].id}));});
+test('dispatch single authored case',()=>{assert.equal(dispatch('//AN RESEARCH CASE',{synthetic:true,cases,patient:cases[0].id}).id,cases[0].id);});

@@ -7,3 +7,5 @@ v0.6: synthetic case revision registry in memory, review warnings, plain text an
 Production gates: private deployment, access control, approved security/key management, clinical validation on governed data, coding review, FHIR profile validation, vendor integration, audit/retention policy, incident response.
 
 Clinical regression preview: see [clinical-regression.md](clinical-regression.md). Deterministic fixture checks and as-of access are shared between app and Node; no clinical validation or general longitudinal inference.
+
+Research simulation preview: [research-simulation.md](research-simulation.md). Synthetic scenario generation and hypothesis registry only, no calibrated treatment effects.

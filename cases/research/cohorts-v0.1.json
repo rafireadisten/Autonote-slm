@@ -1,0 +1,666 @@
+[
+  {
+    "id": "PDAC",
+    "title": "Metastatic pancreatic ductal adenocarcinoma",
+    "age": 64,
+    "specialty": "Oncology / GI",
+    "chief": "Weight loss, jaundice and epigastric pain",
+    "baseline": "Biopsy-confirmed pancreatic ductal adenocarcinoma with liver metastasis; KRAS subtype and germline status not yet reported.",
+    "gap": "Biliary obstruction, nutritional decline, treatment resistance",
+    "care": "Staging, tissue and germline profiling; evaluate reversible biliary obstruction and performance status; oncology-selected systemic care and symptom support.",
+    "target": "Resistant KRAS signaling and stromal/immune escape",
+    "diagnosticQuestion": "Serial ctDNA plus imaging versus imaging alone",
+    "treatmentQuestion": "Molecularly stratified resistance-directed trial plus appropriate standard care versus standard care",
+    "outcomes": "Time to confirmed progression; overall survival; quality of life",
+    "safety": "Biliary sepsis, cytopenias, drug toxicity; ctDNA non-shedding and lead-time bias",
+    "sources": [
+      {
+        "title": "NCI pancreatic cancer PDQ",
+        "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Total bilirubin",
+      "unit": "mg/dL",
+      "initial": [
+        2,
+        6
+      ],
+      "stable": [
+        0.7,
+        1.8
+      ],
+      "worse": [
+        2.5,
+        7.5
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent biliary obstruction or tumor progression versus nonmalignant obstruction",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "GBM",
+    "title": "Glioblastoma, IDH-wildtype",
+    "age": 58,
+    "specialty": "Neuro-oncology",
+    "chief": "Progressive aphasia and headache",
+    "baseline": "Tissue-confirmed IDH-wildtype glioblastoma; MGMT promoter status pending.",
+    "gap": "Infiltrative recurrence, treatment-related imaging changes",
+    "care": "Maximal safe resection when feasible, radiation/temozolomide evaluation, supportive care and MRI surveillance; distinguish pseudoprogression.",
+    "target": "Tumor heterogeneity, DNA repair and blood-brain barrier penetration",
+    "diagnosticQuestion": "Multiparametric MRI plus molecular markers versus standard MRI interpretation",
+    "treatmentQuestion": "Biomarker-matched investigational strategy plus appropriate standard care versus standard care",
+    "outcomes": "Overall survival; neurologic function; adjudicated progression",
+    "safety": "Edema, seizures, myelosuppression; pseudoprogression and steroid confounding",
+    "sources": [
+      {
+        "title": "NCI adult CNS tumors PDQ",
+        "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Karnofsky performance score",
+      "unit": "points",
+      "initial": [
+        60,
+        80
+      ],
+      "stable": [
+        70,
+        90
+      ],
+      "worse": [
+        40,
+        60
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "New enhancement: recurrence versus treatment effect",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "HTN",
+    "title": "Apparent refractory hypertension",
+    "age": 61,
+    "specialty": "Hypertension / Nephrology",
+    "chief": "Persistent high BP despite multiple medications",
+    "baseline": "Office BP remains elevated on a reported multidrug regimen; adherence, out-of-office pressure and regimen optimization not yet established.",
+    "gap": "Pseudoresistance, aldosterone excess, CKD, sleep apnea",
+    "care": "Confirm accurate BP, ABPM, adherence and maximally tolerated regimen; evaluate secondary causes and target-organ injury; specialist-guided therapy.",
+    "target": "Aldosterone and sodium-retention phenotype; autonomic pathways",
+    "diagnosticQuestion": "ABPM and phenotype-guided workup versus usual structured evaluation",
+    "treatmentQuestion": "Phenotype-guided treatment optimization versus guideline-directed usual care",
+    "outcomes": "Change in ambulatory systolic BP; medication burden; renal and cardiovascular safety",
+    "safety": "Hyperkalemia, AKI, hypotension; adherence and white-coat confounding",
+    "sources": [
+      {
+        "title": "AHA resistant hypertension statement",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/6530990/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "24-hour ambulatory systolic BP",
+      "unit": "mmHg",
+      "initial": [
+        150,
+        180
+      ],
+      "stable": [
+        125,
+        145
+      ],
+      "worse": [
+        155,
+        185
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent ambulatory hypertension despite reviewed regimen",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "MDS",
+    "title": "Higher-risk MDS with marrow failure after allogeneic HSCT",
+    "age": 63,
+    "specialty": "Hematology / transplant",
+    "chief": "Fatigue, bruising and recurrent infection after transplant",
+    "baseline": "History of higher-risk MDS and allogeneic HSCT; new pancytopenia, donor chimerism and marrow studies pending.",
+    "gap": "Graft failure versus poor graft function versus MDS relapse; GVHD is distinct",
+    "care": "Urgent cytopenia and infection assessment; serial chimerism, marrow morphology, MRD and medication/viral review; transplant team-directed rescue and supportive care.",
+    "target": "Clonal escape, graft-host immune dysfunction, marrow niche",
+    "diagnosticQuestion": "Serial lineage-specific chimerism and MRD versus standard surveillance",
+    "treatmentQuestion": "Risk-stratified transplant rescue strategy versus center-standard rescue",
+    "outcomes": "Engraftment or transfusion independence; relapse-free survival; nonrelapse mortality",
+    "safety": "Sepsis, bleeding, GVHD and treatment toxicity; competing risks",
+    "sources": [
+      {
+        "title": "NCI MDS PDQ",
+        "url": "https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      },
+      {
+        "title": "EBMT graft failure",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK608339/",
+        "role": "background source; independent review pending"
+      }
+    ],
+    "metric": {
+      "name": "Platelets",
+      "unit": "10^9/L",
+      "initial": [
+        12,
+        35
+      ],
+      "stable": [
+        45,
+        90
+      ],
+      "worse": [
+        5,
+        18
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent marrow failure; repeat testing to distinguish graft dysfunction and relapse",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "KTX",
+    "title": "Kidney transplant dysfunction with suspected rejection",
+    "age": 48,
+    "specialty": "Transplant nephrology",
+    "chief": "Rising creatinine after renal transplantation",
+    "baseline": "Allograft dysfunction with rejection under consideration; biopsy, DSA and infection assessment pending.",
+    "gap": "Antibody-mediated versus T-cell-mediated rejection; BK infection or drug toxicity",
+    "care": "Assess creatinine/proteinuria, drug exposure, BK/CMV, obstruction and DSA; biopsy-based classification; transplant team-directed care.",
+    "target": "Alloantibody, complement and microvascular inflammation",
+    "diagnosticQuestion": "Donor-derived cell-free DNA plus DSA versus standard surveillance with biopsy reference",
+    "treatmentQuestion": "Biopsy-phenotype-stratified investigational add-on versus center-standard treatment",
+    "outcomes": "Graft function and survival; histologic response; infection",
+    "safety": "Infection, nephrotoxicity, sensitization; biomarker nonspecificity",
+    "sources": [
+      {
+        "title": "Transplantation Society AMR consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176344/",
+        "role": "background source; independent review pending"
+      }
+    ],
+    "metric": {
+      "name": "Creatinine",
+      "unit": "mg/dL",
+      "initial": [
+        2,
+        3.2
+      ],
+      "stable": [
+        1.3,
+        1.9
+      ],
+      "worse": [
+        3.5,
+        5
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Progressive allograft dysfunction; distinguish immune and nonimmune causes",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "HNSCC",
+    "title": "Stage IV recurrent/metastatic oropharyngeal SCC",
+    "age": 59,
+    "specialty": "Head and neck oncology",
+    "chief": "Dysphagia, neck mass and weight loss",
+    "baseline": "Biopsy-confirmed oropharyngeal SCC with distant metastasis; p16/HPV and PD-L1 CPS pending.",
+    "gap": "Immune resistance, swallowing impairment, airway and nutrition",
+    "care": "Stage with site-specific criteria; assess HPV/p16, PD-L1 CPS, airway and nutrition; multidisciplinary local and systemic care.",
+    "target": "Antigen presentation and tumor immune microenvironment",
+    "diagnosticQuestion": "Serial molecular markers plus imaging versus imaging surveillance",
+    "treatmentQuestion": "Biomarker-selected immunotherapy-resistance trial versus appropriate standard systemic care",
+    "outcomes": "Overall survival; swallowing and nutrition; response duration",
+    "safety": "Airway compromise, aspiration, immune toxicity; HPV heterogeneity",
+    "sources": [
+      {
+        "title": "NCI oropharyngeal cancer PDQ",
+        "url": "https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Weight",
+      "unit": "kg",
+      "initial": [
+        60,
+        70
+      ],
+      "stable": [
+        68,
+        76
+      ],
+      "worse": [
+        50,
+        59
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "New lesion or nutrition decline; adjudicate progression and treatment toxicity",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "RCC",
+    "title": "Stage III clear-cell RCC with later distant recurrence (stage IV)",
+    "age": 62,
+    "specialty": "GU oncology",
+    "chief": "Renal mass and postoperative surveillance",
+    "baseline": "Previously resected pT3a N0 M0 clear-cell RCC; indeterminate lung nodule requires follow-up; stage IV only if distant metastasis confirmed.",
+    "gap": "Metastatic recurrence and resistance to systemic therapy",
+    "care": "Risk-adapted surveillance and adjuvant discussion; confirm metastatic recurrence with appropriate imaging/tissue; metastatic treatment according to risk, histology and prior therapy.",
+    "target": "VHL-HIF-2α, angiogenesis and immune escape",
+    "diagnosticQuestion": "Serial imaging plus biomarker surveillance versus standard imaging",
+    "treatmentQuestion": "After confirmed metastatic progression, resistance-informed sequencing versus standard sequencing",
+    "outcomes": "Metastasis-free survival in M0; overall survival and progression-free survival in M1",
+    "safety": "Immune toxicity, BP, anemia and renal function; lead-time bias",
+    "sources": [
+      {
+        "title": "NCI renal cancer PDQ",
+        "url": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Creatinine",
+      "unit": "mg/dL",
+      "initial": [
+        1.2,
+        1.7
+      ],
+      "stable": [
+        1.2,
+        1.6
+      ],
+      "worse": [
+        1.8,
+        2.8
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "New lung lesions suspicious for metastasis; no M1 assignment without confirmation",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "RESP",
+    "title": "Unexplained progressive respiratory failure",
+    "age": 56,
+    "specialty": "Pulmonology / critical care",
+    "chief": "Progressive dyspnea and oxygen requirement",
+    "baseline": "Chronic progressive hypoxemia without established cause; pulmonary parenchymal, vascular, cardiac and neuromuscular mechanisms remain open.",
+    "gap": "Delayed etiologic diagnosis; overlapping infection, ILD and pulmonary vascular disease",
+    "care": "Characterize gas exchange and ventilation; HRCT, PFT/DLCO, echo and targeted vascular, infectious, autoimmune and neuromuscular evaluation; stabilize acute failure.",
+    "target": "Endotype-specific fibrosis, pulmonary vascular or neuromuscular pathways",
+    "diagnosticQuestion": "Multidisciplinary structured diagnostic pathway versus usual specialist workup",
+    "treatmentQuestion": "Endotype-matched therapy trial only after etiologic confirmation versus condition-specific standard care",
+    "outcomes": "Time to adjudicated diagnosis; oxygen/ventilation-free days; function and survival",
+    "safety": "Hypoxemia, hypercapnia, delayed stabilization; verification bias",
+    "sources": [
+      {
+        "title": "ATS/ERS/JRS/ALAT progressive pulmonary fibrosis guideline (only if ILD established)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/9851481/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "FVC",
+      "unit": "% predicted",
+      "initial": [
+        55,
+        70
+      ],
+      "stable": [
+        60,
+        75
+      ],
+      "worse": [
+        35,
+        50
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Worsening gas exchange or ventilatory function; cause remains under investigation",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "STROKE",
+    "title": "Ischemic stroke with persistent aphasia, cognitive and motor impairment",
+    "age": 66,
+    "specialty": "Neurology / rehabilitation",
+    "chief": "Persistent aphasia and right-sided weakness",
+    "baseline": "Prior left MCA ischemic stroke; persistent language, cognition and motor deficits after acute hospitalization.",
+    "gap": "Incomplete neuroplastic recovery and functional dependence",
+    "care": "Mechanism-specific secondary prevention; speech-language, PT/OT, cognitive and swallowing assessment; individualized rehabilitation.",
+    "target": "Task-specific neuroplasticity and network reorganization",
+    "diagnosticQuestion": "Language and motor phenotype plus network imaging versus standard rehabilitation assessment",
+    "treatmentQuestion": "Dose-matched individualized language/motor rehabilitation with investigational adjunct versus conventional rehabilitation",
+    "outcomes": "Validated aphasia score, Fugl-Meyer motor score, participation and mRS",
+    "safety": "Falls, aspiration, fatigue; spontaneous recovery, baseline severity",
+    "sources": [
+      {
+        "title": "VA/DoD stroke rehabilitation 2024",
+        "url": "https://www.healthquality.va.gov/guidelines/rehab/stroke/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Fugl-Meyer upper extremity score",
+      "unit": "points",
+      "initial": [
+        15,
+        30
+      ],
+      "stable": [
+        35,
+        50
+      ],
+      "worse": [
+        10,
+        25
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent functional impairment; investigate new deterioration rather than assuming chronic stroke",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "MEL",
+    "title": "Stage IV melanoma",
+    "age": 55,
+    "specialty": "Melanoma oncology",
+    "chief": "Metastatic melanoma reassessment",
+    "baseline": "Biopsy-confirmed metastatic cutaneous melanoma; BRAF V600 status and brain staging pending.",
+    "gap": "Checkpoint resistance and CNS metastases",
+    "care": "Stage and profile tumor; evaluate immune checkpoint therapy, BRAF/MEK if appropriate, local CNS treatment and subsequent options with oncology.",
+    "target": "Antigen loss, immune exhaustion and MAPK escape",
+    "diagnosticQuestion": "Serial ctDNA and immune markers versus imaging surveillance",
+    "treatmentQuestion": "Resistance-stratified sequencing or investigational add-on versus appropriate standard care",
+    "outcomes": "Overall survival; intracranial and systemic response; toxicity",
+    "safety": "Immune-related injury, CNS progression; prior therapy and BRAF confounding",
+    "sources": [
+      {
+        "title": "NCI melanoma PDQ",
+        "url": "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "LDH",
+      "unit": "U/L",
+      "initial": [
+        280,
+        500
+      ],
+      "stable": [
+        180,
+        270
+      ],
+      "worse": [
+        550,
+        950
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Biochemical rise; requires imaging/clinical confirmation, not LDH alone",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "CTD",
+    "title": "Rare anti-MDA5 dermatomyositis with rapidly progressive ILD",
+    "age": 42,
+    "specialty": "Rheumatology / ILD",
+    "chief": "Rash, dyspnea and progressive infiltrates",
+    "baseline": "Anti-MDA5-positive dermatomyositis with rapidly progressive interstitial lung disease; infectious mimics still require exclusion.",
+    "gap": "Fulminant lung injury despite immunomodulation",
+    "care": "Urgent rheumatology/pulmonary assessment; exclude infection; specialist-guided combination immunosuppression and early transplant evaluation as appropriate.",
+    "target": "Interferon/JAK signaling and inflammatory endotypes",
+    "diagnosticQuestion": "Serial ferritin and immune signatures plus imaging versus standard severity assessment",
+    "treatmentQuestion": "Endotype-guided immunomodulatory strategy in protocol versus guideline-informed combination therapy",
+    "outcomes": "Ventilation-free survival; oxygen requirement; serious infection",
+    "safety": "Opportunistic infection, cytopenias, acute respiratory failure; confounding by severity",
+    "sources": [
+      {
+        "title": "ACR/CHEST SARD-ILD treatment guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646471/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      },
+      {
+        "title": "ACR/CHEST SARD-ILD",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646471/",
+        "role": "background source; independent review pending"
+      }
+    ],
+    "metric": {
+      "name": "Ferritin",
+      "unit": "ng/mL",
+      "initial": [
+        900,
+        1700
+      ],
+      "stable": [
+        300,
+        800
+      ],
+      "worse": [
+        1800,
+        3500
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Progressive pulmonary dysfunction; distinguish infection from inflammation",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "IEM",
+    "title": "Propionic acidemia (late-onset)",
+    "age": 24,
+    "specialty": "Biochemical genetics",
+    "chief": "Catabolic decompensation and vomiting",
+    "baseline": "Biallelic pathogenic PCCA/PCCB variants documented in synthetic scenario; intercurrent illness with metabolic decompensation.",
+    "gap": "Recurrent hyperammonemia, cardiomyopathy and neurologic injury",
+    "care": "Urgent metabolic specialist protocol to reverse catabolism and manage hyperammonemia; individualized nutrition, emergency plan and cardiac surveillance.",
+    "target": "Propionyl-CoA detoxification and restoration of enzyme activity",
+    "diagnosticQuestion": "Longitudinal metabolomic monitoring versus conventional biochemical surveillance",
+    "treatmentQuestion": "Enzyme-restoration approach in regulated trial versus optimized metabolic management",
+    "outcomes": "Metabolic crisis frequency; cardiac and neurologic function; safety",
+    "safety": "Hyperammonemic encephalopathy, acidosis, arrhythmia; genotype variability",
+    "sources": [
+      {
+        "title": "GeneReviews propionic acidemia",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK92946/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      },
+      {
+        "title": "GeneReviews OTC deficiency",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK154378/",
+        "role": "background source; independent review pending"
+      }
+    ],
+    "metric": {
+      "name": "Ammonia",
+      "unit": "µmol/L",
+      "initial": [
+        90,
+        180
+      ],
+      "stable": [
+        25,
+        55
+      ],
+      "worse": [
+        160,
+        300
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Catabolic crisis; urgent metabolic care rather than experimental dosing",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "GEN",
+    "title": "Vascular Ehlers-Danlos syndrome (COL3A1)",
+    "age": 33,
+    "specialty": "Clinical genetics / vascular medicine",
+    "chief": "Arterial fragility and family history",
+    "baseline": "Pathogenic COL3A1 variant confirmed; prior arterial dissection, no current rupture in baseline scenario.",
+    "gap": "Arterial or organ rupture and procedure-related injury",
+    "care": "Expert vascular/genetics care; individualized surveillance, BP management and emergency plan; avoid unnecessary invasive procedures.",
+    "target": "Collagen III integrity and vessel-wall stress pathways",
+    "diagnosticQuestion": "Noninvasive imaging and genotype-risk stratification versus standard surveillance",
+    "treatmentQuestion": "Prospective registry or controlled trial of vessel-protective strategy versus specialist usual care",
+    "outcomes": "Adjudicated arterial events; survival; quality of life",
+    "safety": "Rupture, dissection, procedure injury; variant-specific risk",
+    "sources": [
+      {
+        "title": "GeneReviews vascular Ehlers-Danlos",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1494/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Systolic BP",
+      "unit": "mmHg",
+      "initial": [
+        125,
+        150
+      ],
+      "stable": [
+        105,
+        125
+      ],
+      "worse": [
+        130,
+        155
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "New pain or vascular imaging concern; urgent expert assessment",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "BONE",
+    "title": "Severe osteoporosis with medication-related osteonecrosis of the jaw and multiple fragility fractures",
+    "age": 72,
+    "specialty": "Metabolic bone / oral surgery",
+    "chief": "Jaw pain and recurrent vertebral fractures",
+    "baseline": "Prior antiresorptive exposure, suspected MRONJ and multiple fragility fractures; dental criteria and alternate causes require confirmation.",
+    "gap": "Competing fracture and jaw-healing risks",
+    "care": "Oral-maxillofacial assessment, confirm MRONJ, evaluate secondary osteoporosis; coordinate fracture risk and drug transitions, especially rebound risk after denosumab.",
+    "target": "Bone remodeling, local healing and safe sequencing",
+    "diagnosticQuestion": "Joint fracture/jaw risk assessment versus separate specialty assessment",
+    "treatmentQuestion": "Prospective coordinated bone and jaw management pathway versus usual multidisciplinary care",
+    "outcomes": "New fragility fractures; mucosal healing; pain and function",
+    "safety": "Infection, rebound vertebral fractures, treatment contraindications; confounding by prior exposure",
+    "sources": [
+      {
+        "title": "AAOMS MRONJ 2022 position paper",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35300956/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      }
+    ],
+    "metric": {
+      "name": "Pain score",
+      "unit": "0–10",
+      "initial": [
+        5,
+        8
+      ],
+      "stable": [
+        2,
+        4
+      ],
+      "worse": [
+        7,
+        10
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent jaw symptoms or new fracture; distinguish complications",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  },
+  {
+    "id": "UI",
+    "title": "Refractory urgency-predominant urinary incontinence",
+    "age": 67,
+    "specialty": "Urology / pelvic health",
+    "chief": "Urgency leakage and nocturia",
+    "baseline": "Urgency-predominant leakage; stress, retention, infection and neurogenic contributions not yet excluded.",
+    "gap": "Persistent leakage despite conservative care; medication burden",
+    "care": "History, bladder diary, exam and urinalysis; PVR when indicated; subtype-specific behavioral, medication and procedural options via shared decision-making.",
+    "target": "Bladder sensory afferents and neuromodulation response",
+    "diagnosticQuestion": "Diary and phenotype-based assessment versus usual evaluation",
+    "treatmentQuestion": "Phenotype-guided neuromodulation pathway versus appropriate standard management",
+    "outcomes": "Incontinence episodes/day; patient-reported quality of life; adverse events",
+    "safety": "Retention, UTI, cognitive or BP effects; diary reporting bias",
+    "sources": [
+      {
+        "title": "AUA/SUFU OAB guideline 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38651651/",
+        "role": "background care source",
+        "verification": "Background reference; exact recommendation-to-claim extraction and specialist review pending."
+      },
+      {
+        "title": "AUA stress incontinence guideline",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/stress-urinary-incontinence-(sui)-guideline",
+        "role": "background source; independent review pending"
+      }
+    ],
+    "metric": {
+      "name": "Urgency leakage episodes",
+      "unit": "episodes/day",
+      "initial": [
+        4,
+        7
+      ],
+      "stable": [
+        1,
+        3
+      ],
+      "worse": [
+        6,
+        10
+      ],
+      "boundsType": "author-designed illustrative bounds; not literature-derived or calibrated"
+    },
+    "deterioration": "Persistent incontinence; reassess subtype and bladder emptying",
+    "review": "pending specialist and primary-source review",
+    "trajectoryCaveat": "Numerical scenarios are independent of research interventions. Metric changes alone do not establish diagnosis, response, progression or survival."
+  }
+]

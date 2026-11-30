@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+Added 30 authored paired clinical histories across 15 tracks, 24-month horizon, terminal-event guard, AN SLM draft export, case selector and regression tests. Shortened illustrative metric generator to 24 months.
+
+Added research simulation preview 0.1: 15 disease templates, seeded metric scenarios, AN SLM export, 30 prospective hypothesis cards, shared dispatcher, app panel, batch CLI and separate CI. Source extraction, clinical validation and quantitative causal modeling pending; application release remains 0.6.0.
+
 Added clinical regression preview 0.1: fixed-fixture audit, as-of timeline and numeric trend extraction, exact source-quote guard, negative-control tests, CLI, browser panel and separate GitHub Actions workflow. No autonomous clinical reasoning or billing; application release 0.6.0 unchanged.
 
 Added dataset v0.2: five three-year longitudinal synthetic patient records, 66 milestone encounter drafts, a combined text record and dataset index. Baseline provenance retained; subsequent values are clinically constructed, not newly literature-bounded. Application version and behavior unchanged.
