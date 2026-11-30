@@ -1,0 +1,549 @@
+AN SLM :: THREE-YEAR SYNTHETIC MILESTONE ENCOUNTERS
+Dataset v0.2 | 11/30/26 to 11/30/29
+SYNTHETIC EDUCATIONAL DATA ONLY — NOT ACTUAL PATIENT RECORDS
+
+Method: Converts all previously proposed dated milestones into draft clinical notes. The initial five cases are literature-derived educational composites; subsequent findings and events are constructed simulations, not newly literature-bounded randomized measurements. Baseline ages refer to 11/30/26. No actual clinician encounter, orders, attestation, time or billing claim exists. Notes use the AN SLM structure, adapted to the documented setting. ROS and PE are limited to supplied facts; unspecified information is marked Not documented. Inpatient and outpatient plans are educational proposals, not clinical orders. Additional safety/reconciliation language is editorial and does not establish that a new action occurred. Diagnosis codes are candidate labels where supplied or unambiguous; secondary codes are omitted where uncertain, and no E/M CPT is assigned. Engine attribution below is a format simulation, not a claim of software execution or clinician signature. External clinical and coding validation remain pending.
+
+Source collection: https://github.com/rafireadisten/Autonote-slm/tree/bf52b310e67e614a947356a8126b8e2254fa712a/cases/synthetic/literature-based-2026-11-30
+Longitudinal source: immediately preceding three-year synthetic milestone simulation in this conversation.
+
+
+
+
+CASE AN-SYN-NEURO-003 :: Neurology
+Baseline: 46-year-old man at baseline; Guillain-Barre syndrome, AIDP phenotype
+Encounters: 13
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E01
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: ED / Inpatient Neurology
+
+Chief complaint
+Ascending weakness and gait difficulty
+
+Date of visit
+11/30/26
+
+HPI
+Distal tingling and ascending weakness after URI; approximately 10 days of progression, now requires assistance to walk.
+
+Relevant testing data
+11/30/26 CSF protein 120.3 mg/dL H; WBC 1/uL; RBC 7/uL; glucose 56 mg/dL; no paired serum glucose. MRI spine no explanatory lesion or compression. Electrodiagnostics prolonged motor distal latencies/F-waves and conduction block; numerical NCS values not supplied. Baseline FVC/NIF not supplied.
+
+ROS
+No current dyspnea, dysphagia, diplopia, bowel/bladder dysfunction or severe back pain.
+
+PE
+genrl ao; cranial nerves face symmetric speech clear; neuro symmetric leg > arm weakness, absent knee/ankle reflexes, reduced ankle vibration, no sensory level or extensor plantar response; gait assisted; lungs breathing comfortably at rest.
+
+Assessment and plan
+Guillain-Barre syndrome G61.0, AIDP phenotype
+impaired ambulation
+
+Plan
+Urgent admission; serial FVC/NIF, swallowing and autonomic monitoring. IVIG 0.4 g/kg/day for five days after weight/renal/thrombotic-risk assessment; plasma exchange alternative. VTE prevention, pressure care and rehab.
+
+Follow-up orders/referrals
+Neurology; rehabilitation
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E02
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Neuromuscular respiratory deterioration
+
+Date of visit
+12/01/26
+
+HPI
+New dysphagia and weak cough with progressive weakness; declining respiratory mechanics.
+
+Relevant testing data
+12/01/26 Wt 80 kg; FVC 1.44 L (18 mL/kg); NIF -22 cmH2O; HR 58–118/min.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+acute neuromuscular respiratory failure
+bulbar dysfunction
+
+Plan
+Elective intubation in simulated course for worsening mechanics and airway protection. Continue IVIG; continuous autonomic monitoring.
+
+Follow-up orders/referrals
+ICU serial respiratory and neurologic assessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E03
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Post-IVIG progress
+
+Date of visit
+12/05/26
+
+HPI
+IVIG course completed; marked leg weakness persists without further progression.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+neuromuscular respiratory failure requiring ventilation
+
+Plan
+Continue ventilatory support, VTE prevention, nutrition and PT. No routine second IVIG course for incomplete early recovery alone.
+
+Follow-up orders/referrals
+ICU reassessment; weaning when clinically ready.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E04
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Ventilator liberation
+
+Date of visit
+12/12/26
+
+HPI
+Improved cough and airway protection; successful spontaneous breathing trial; extubated without complication in simulation.
+
+Relevant testing data
+12/12/26 FVC 2.65 L; NIF -46 cmH2O.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+respiratory failure improving after extubation
+
+Plan
+Monitor postextubation respiratory status. Swallowing assessment and rehabilitation.
+
+Follow-up orders/referrals
+Neurology and rehabilitation.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E05
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Acute inpatient rehabilitation
+
+Chief complaint
+Rehabilitation admission
+
+Date of visit
+12/22/26
+
+HPI
+Transferred after acute hospitalization; requires transfer assistance.
+
+Relevant testing data
+12/22/26 GBS disability score 4.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro upper extremity strength 4/5; lower extremities 2–3/5; requires transfer assistance.
+
+Assessment and plan
+GBS G61.0, recovery phase
+impaired mobility and ADLs
+
+Plan
+PT/OT and symptom-directed neuropathic pain management; reassess functional progress.
+
+Follow-up orders/referrals
+Rehabilitation team; discharge planning.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E06
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Rehabilitation discharge
+
+Chief complaint
+Discharge home after rehabilitation
+
+Date of visit
+01/26/27
+
+HPI
+Ambulates 30 m with rolling walker; family support and outpatient therapy planned.
+
+Relevant testing data
+01/26/27 GBS disability score 3.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro lower extremity strength 4-/5; gait with rolling walker.
+
+Assessment and plan
+GBS G61.0, recovering
+residual weakness
+
+Plan
+Discharge home with family support and outpatient rehabilitation.
+
+Follow-up orders/referrals
+Neurology; outpatient PT/OT
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E07
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Residual paresthesias and gait recovery
+
+Date of visit
+03/30/27
+
+HPI
+Independent short-distance ambulation; persistent bilateral distal paresthesias.
+
+Relevant testing data
+03/30/27 GBS disability score 2.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recovering GBS G61.0
+neuropathic symptoms
+
+Plan
+Continue PT. Gabapentin 100 mg PO TID, adjust to response and tolerability.
+
+Follow-up orders/referrals
+Neurology and rehabilitation.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E08
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurology / Rehabilitation
+
+Chief complaint
+Functional recovery
+
+Date of visit
+06/30/27
+
+HPI
+Independent walking and stair climbing; able to jog briefly; gradual return to work.
+
+Relevant testing data
+06/30/27 GBS disability score 1.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro proximal strength 5/5; ankle dorsiflexion 4+/5 bilaterally.
+
+Assessment and plan
+GBS recovery with mild residual weakness
+
+Plan
+Gradual return to activity and work; continue rehabilitation exercises.
+
+Follow-up orders/referrals
+Neurology/PCP.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E09
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP annual follow-up
+
+Chief complaint
+Residual numbness and fatigue
+
+Date of visit
+11/30/27
+
+HPI
+Mild distal numbness and exercise-related fatigue; no recurrent ascending weakness.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of GBS with residual sensory symptoms
+
+Plan
+Continue home strengthening and monitor for new weakness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E10
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Residual neuropathy
+
+Date of visit
+05/30/28
+
+HPI
+No new motor deficits. Interval conduction improvement; no evidence of progressive CIDP phenotype in this course.
+
+Relevant testing data
+05/30/28 EMG/NCS residual demyelinating abnormalities with interval improvement in motor conduction; numeric values not supplied.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro ankle reflexes reduced.
+
+Assessment and plan
+Residual neuropathy after GBS
+no clinical recurrence
+
+Plan
+Continue symptom-directed management.
+
+Follow-up orders/referrals
+Neurology as indicated.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E11
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP follow-up
+
+Chief complaint
+Neuropathic foot pain and somnolence
+
+Date of visit
+11/30/28
+
+HPI
+Independent ADLs; intermittent burning pain in feet; daytime somnolence on gabapentin.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Residual neuropathic pain after GBS
+medication-related somnolence suspected
+
+Plan
+Reduce gabapentin to 100 mg nightly in simulated course; reassess efficacy and sedation.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E12
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Stable sensory neuropathy
+
+Date of visit
+05/30/29
+
+HPI
+No new dysphagia, respiratory symptoms or weakness.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro strength 5/5 throughout; mild distal sensory loss.
+
+Assessment and plan
+Residual sensory neuropathy after GBS
+stable motor recovery
+
+Plan
+Continue symptom-directed care; reassess for new neurologic deficits.
+
+Follow-up orders/referrals
+Neurology/PCP.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E13
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP / Neurology three-year review
+
+Chief complaint
+Longitudinal neurologic assessment
+
+Date of visit
+11/30/29
+
+HPI
+Independent ambulation and employment; mild distal paresthesias persist.
+
+Relevant testing data
+11/30/29 GBS disability score 1.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of severe GBS with prior respiratory failure
+stable residual sensory neuropathy
+
+Plan
+Continue functional maintenance and symptom-directed care; urgent reassessment if new progressive weakness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2

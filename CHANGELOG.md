@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added dataset v0.2: five three-year longitudinal synthetic patient records, 66 milestone encounter drafts, a combined text record and dataset index. Baseline provenance retained; subsequent values are clinically constructed, not newly literature-bounded. Application version and behavior unchanged.
+
 Added a versioned collection of five literature-based synthetic clinical cases, individual plain-text notes, the original combined notes and JSON provenance ledger, and a dataset index. The dataset records 25 case reports, 32 seeded randomized measurements and one derived value; it remains explicitly educational and not externally clinically validated. Application behavior and release version are unchanged.
 
 ## 0.6.0 — 2026-11-30

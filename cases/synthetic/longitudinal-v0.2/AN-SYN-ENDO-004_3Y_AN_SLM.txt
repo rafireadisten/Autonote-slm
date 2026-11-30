@@ -1,0 +1,511 @@
+AN SLM :: THREE-YEAR SYNTHETIC MILESTONE ENCOUNTERS
+Dataset v0.2 | 11/30/26 to 11/30/29
+SYNTHETIC EDUCATIONAL DATA ONLY — NOT ACTUAL PATIENT RECORDS
+
+Method: Converts all previously proposed dated milestones into draft clinical notes. The initial five cases are literature-derived educational composites; subsequent findings and events are constructed simulations, not newly literature-bounded randomized measurements. Baseline ages refer to 11/30/26. No actual clinician encounter, orders, attestation, time or billing claim exists. Notes use the AN SLM structure, adapted to the documented setting. ROS and PE are limited to supplied facts; unspecified information is marked Not documented. Inpatient and outpatient plans are educational proposals, not clinical orders. Additional safety/reconciliation language is editorial and does not establish that a new action occurred. Diagnosis codes are candidate labels where supplied or unambiguous; secondary codes are omitted where uncertain, and no E/M CPT is assigned. Engine attribution below is a format simulation, not a claim of software execution or clinician signature. External clinical and coding validation remain pending.
+
+Source collection: https://github.com/rafireadisten/Autonote-slm/tree/bf52b310e67e614a947356a8126b8e2254fa712a/cases/synthetic/literature-based-2026-11-30
+Longitudinal source: immediately preceding three-year synthetic milestone simulation in this conversation.
+
+
+
+
+CASE AN-SYN-ENDO-004 :: Endocrinology
+Baseline: 42-year-old woman at baseline; primary adrenal insufficiency
+Encounters: 12
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E01
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: ED / Inpatient Endocrinology
+
+Chief complaint
+Vomiting, fatigue and near-syncope
+
+Date of visit
+11/30/26
+
+HPI
+Weeks of fatigue, poor appetite, salt craving and palmar/buccal hyperpigmentation; vomiting for one day with severe postural dizziness and poor intake. No known adrenal disorder or exogenous steroid use.
+
+Relevant testing data
+11/30/26 BP 80/51; HR 81. Na 123 mmol/L L; K 5.5 mmol/L H; Cr 1.80 mg/dL H, baseline unavailable. Pretreatment morning cortisol 1.8 ug/dL L; ACTH 1177 pg/mL H, results after treatment began. ECG sinus rhythm without constructed hyperkalemic changes. CT adrenals after stabilization no hemorrhage, mass or infiltrative enlargement. Anti-21-hydroxylase Ab, renin and aldosterone pending.
+
+ROS
+Fatigue, nausea, vomiting, salt craving and dizziness; no focal neurologic symptoms or overt bleeding.
+
+PE
+genrl ill-appearing alert weak; heent dry mucosa buccal hyperpigmentation; cards regular severe hypotension; lungs clear; abdom mild diffuse tenderness no guarding; derma hyperpigmented palmar creases; neuro no focal deficit.
+
+Assessment and plan
+Adrenal crisis E27.2 due to primary adrenal insufficiency
+hyponatremia, hyperkalemia and renal dysfunction
+baseline AKI stage unknown
+
+Plan
+Immediate hydrocortisone 100 mg IV then 200 mg/24 hr or 50 mg IV q6h; isotonic saline, glucose check/replacement as indicated; serial Na/K/Cr and perfusion monitoring. Do not delay therapy for testing.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E02
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Inpatient Endocrinology
+
+Chief complaint
+Adrenal crisis progress assessment
+
+Date of visit
+12/01/26
+
+HPI
+Hemodynamic improvement following steroids and fluids.
+
+Relevant testing data
+12/01/26 BP 106/64; Na 129 mmol/L at approximately 24 hr; K 4.8 mmol/L; Cr 1.26 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Adrenal crisis E27.2 improving
+electrolyte derangements and renal dysfunction improving
+
+Plan
+Continue stress-dose replacement and fluid reassessment; monitor sodium correction and renal function.
+
+Follow-up orders/referrals
+Inpatient reassessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E03
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Inpatient Endocrinology
+
+Chief complaint
+Etiologic confirmation and transition
+
+Date of visit
+12/03/26
+
+HPI
+Anti-21-hydroxylase Ab positive; pretreatment renin elevated and aldosterone low in simulation. Acute illness resolving.
+
+Relevant testing data
+12/03/26 Na 135 mmol/L; K 4.4 mmol/L; Cr 0.95 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Autoimmune primary adrenal insufficiency E27.1
+resolving crisis
+
+Plan
+Transition to oral glucocorticoid as stable; initiate fludrocortisone when stress-dose hydrocortisone tapered to replacement range.
+
+Follow-up orders/referrals
+Discharge planning and steroid education.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E04
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge following adrenal crisis
+
+Date of visit
+12/04/26
+
+HPI
+Hemodynamic and biochemical recovery.
+
+Relevant testing data
+12/04/26 BP 118/72; Na 137 mmol/L; K 4.3 mmol/L; Cr 0.92 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+resolved acute crisis
+
+Plan
+Hydrocortisone 15 mg PO AM and 5 mg early afternoon; fludrocortisone 0.1 mg PO daily. Emergency injection kit, sick-day education and medical-alert ID.
+
+Follow-up orders/referrals
+Endocrinology; electrolytes/renal function
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E05
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Posthospital adrenal insufficiency follow-up
+
+Date of visit
+12/11/26
+
+HPI
+Improved appetite and energy; no orthostatic dizziness.
+
+Relevant testing data
+12/11/26 BP 116/74.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+
+Plan
+Reconcile maintenance hydrocortisone/fludrocortisone and emergency kit; reinforce sick-day and vomiting instructions.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E06
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology
+
+Chief complaint
+Replacement therapy assessment
+
+Date of visit
+03/01/27
+
+HPI
+No symptoms of glucocorticoid excess or mineralocorticoid deficiency.
+
+Relevant testing data
+03/01/27 Na 138 mmol/L; K 4.2 mmol/L; Cr 0.93 mg/dL; TSH 2.16 mIU/L; free T4 1.12 ng/dL; HbA1c 5.4%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Autoimmune primary adrenal insufficiency E27.1, clinically stable
+
+Plan
+Continue maintenance regimen; clinical/BP/electrolyte monitoring; review emergency plan.
+
+Follow-up orders/referrals
+Endocrinology follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E07
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology annual review
+
+Chief complaint
+Adrenal replacement follow-up
+
+Date of visit
+11/30/27
+
+HPI
+Stable weight and energy; no recurrent crisis.
+
+Relevant testing data
+11/30/27 BP 120/76; Na 139 mmol/L; K 4.1 mmol/L; Cr 0.91 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable
+
+Plan
+Continue replacement and emergency preparedness; reassess mineralocorticoid adequacy clinically.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E08
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: ED / Inpatient Endocrinology
+
+Chief complaint
+Vomiting and recurrent hypotension
+
+Date of visit
+08/16/28
+
+HPI
+Vomiting and diarrhea for 24 hr; unable to retain hydrocortisone; emergency injection not used.
+
+Relevant testing data
+08/16/28 BP 84/52; HR 108; Na 126 mmol/L L; K 5.8 mmol/L H; Cr 1.46 mg/dL H; glucose 62 mg/dL L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent adrenal crisis E27.2
+AKI N17.9
+hypoglycemia
+
+Plan
+Immediate hydrocortisone 100 mg IV followed by stress-dose hydrocortisone; isotonic saline and glucose replacement. Serial K/ECG and treat hyperkalemia as indicated; closely monitor Na correction.
+
+Follow-up orders/referrals
+Inpatient Endocrinology; repeat emergency injection education.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E09
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after recurrent adrenal crisis
+
+Date of visit
+08/19/28
+
+HPI
+Vomiting/diarrhea resolved; hemodynamics and renal function improved.
+
+Relevant testing data
+08/19/28 BP 116/70; Na 136 mmol/L; K 4.4 mmol/L; Cr 0.96 mg/dL; glucose 98 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+recurrent crisis resolved
+AKI improved
+
+Plan
+Transition to maintenance replacement after stress-dose taper; repeat injection-kit education with household member.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E10
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology
+
+Chief complaint
+Emergency preparedness and replacement review
+
+Date of visit
+11/30/28
+
+HPI
+Emergency kit available; patient demonstrates injection technique; clinically euthyroid in simulation.
+
+Relevant testing data
+11/30/28 BP 122/76; Na 138 mmol/L; K 4.2 mmol/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable
+
+Plan
+Continue maintenance replacement; reinforce sick-day and inability-to-retain-oral-dose plan.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E11
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: PCP follow-up
+
+Chief complaint
+Intercurrent respiratory illness and adrenal insufficiency
+
+Date of visit
+05/30/29
+
+HPI
+Respiratory infection managed with established sick-day instructions without admission; returned to baseline hydrocortisone after recovery.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+resolved intercurrent respiratory illness
+
+Plan
+Continue baseline replacement and emergency plan. Review access to injection kit.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E12
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Endocrinology / PCP three-year review
+
+Chief complaint
+Longitudinal adrenal assessment
+
+Date of visit
+11/30/29
+
+HPI
+Stable chronic autoimmune primary adrenal insufficiency following two crises.
+
+Relevant testing data
+11/30/29 BP 118/74; Na 139 mmol/L; K 4.3 mmol/L; Cr 0.94 mg/dL; TSH 2.42 mIU/L; HbA1c 5.6%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable on replacement
+
+Plan
+Continue hydrocortisone 15 mg AM/5 mg early afternoon and fludrocortisone 0.1 mg daily; clinical and biochemical monitoring; emergency preparedness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2

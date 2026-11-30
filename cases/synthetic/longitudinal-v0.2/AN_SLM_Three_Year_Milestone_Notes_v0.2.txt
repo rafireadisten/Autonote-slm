@@ -1,0 +1,2773 @@
+AN SLM :: THREE-YEAR SYNTHETIC MILESTONE ENCOUNTERS
+Dataset v0.2 | 11/30/26 to 11/30/29
+SYNTHETIC EDUCATIONAL DATA ONLY — NOT ACTUAL PATIENT RECORDS
+
+Method: Converts all previously proposed dated milestones into draft clinical notes. The initial five cases are literature-derived educational composites; subsequent findings and events are constructed simulations, not newly literature-bounded randomized measurements. Baseline ages refer to 11/30/26. No actual clinician encounter, orders, attestation, time or billing claim exists. Notes use the AN SLM structure, adapted to the documented setting. ROS and PE are limited to supplied facts; unspecified information is marked Not documented. Inpatient and outpatient plans are educational proposals, not clinical orders. Additional safety/reconciliation language is editorial and does not establish that a new action occurred. Diagnosis codes are candidate labels where supplied or unambiguous; secondary codes are omitted where uncertain, and no E/M CPT is assigned. Engine attribution below is a format simulation, not a claim of software execution or clinician signature. External clinical and coding validation remain pending.
+
+Source collection: https://github.com/rafireadisten/Autonote-slm/tree/bf52b310e67e614a947356a8126b8e2254fa712a/cases/synthetic/literature-based-2026-11-30
+Longitudinal source: immediately preceding three-year synthetic milestone simulation in this conversation.
+
+
+
+
+
+CASE AN-SYN-CARD-001 :: Cardiology
+Baseline: 67-year-old woman at baseline; hypertension; probable Takotsubo syndrome
+Encounters: 13
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E01
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: ED / Inpatient Cardiology
+
+Chief complaint
+Acute chest pressure and dyspnea
+
+Date of visit
+11/30/26
+
+HPI
+Persistent central chest pressure and dyspnea after emotional stress. No previous MI, recent febrile illness or stimulant exposure.
+
+Relevant testing data
+11/30/26 BP 170/81 mmHg; HR 93/min; SpO2 97% RA. ECG sinus rhythm, anterolateral TWI, QTc 508 ms. Troponin qualitatively elevated, no numeric assay result. Echo LVEF 40% L; mid/apical hypokinesis with basal sparing; RV preserved; diastolic/PAP not specified; no effusion, LV thrombus or significant LV outflow obstruction. Coronary angiography no obstructive culprit.
+
+ROS
+No syncope, fever, hemoptysis or unilateral leg swelling.
+
+PE
+genrl alert anxious; cards regular; lungs no focal crackles or marked resting distress; abdom soft nontender; neuro no focal deficit; psych affect congruent.
+
+Assessment and plan
+Probable Takotsubo syndrome I51.81
+acquired QT prolongation
+acute LV systolic dysfunction
+
+Plan
+Admit for telemetry, serial ECGs and biomarkers. Review electrolytes, renal function and QT-prolonging medications. Consider ARB/ACE inhibitor if tolerated; individualize beta blockade given QTc >500 ms. Assess thrombus risk; consider cardiac MRI and repeat Echo.
+
+Follow-up orders/referrals
+Cardiology; repeat Echo
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E02
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Inpatient Cardiology
+
+Chief complaint
+Takotsubo progress assessment
+
+Date of visit
+12/02/26
+
+HPI
+Chest discomfort resolved. No sustained ventricular arrhythmias reported.
+
+Relevant testing data
+12/02/26 BP 138/76; HR 78. K 4.2 mmol/L; Mg 2.1 mg/dL; Cr 0.94 mg/dL. ECG QTc 482 ms. Cardiac MRI mid/apical edema without infarction-pattern scar or findings strongly suggestive of myocarditis.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, improving
+QT prolongation improving
+
+Plan
+Start losartan 25 mg PO daily in this scenario. Continue telemetry until repolarization abnormalities improve; monitor BP and renal function.
+
+Follow-up orders/referrals
+Inpatient reassessment; interval Echo.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E03
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after Takotsubo syndrome
+
+Date of visit
+12/04/26
+
+HPI
+Symptoms improved; ventricular function partially recovered. Discharge home.
+
+Relevant testing data
+12/04/26 BP 126/74; HR 73. ECG QTc 460 ms. Echo LVEF 48%; improving apical wall motion; LV thrombus absent; other parameters not documented.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, improving
+hypertension I10
+
+Plan
+Continue losartan 25 mg PO daily. Review medication list and symptom precautions before discharge.
+
+Follow-up orders/referrals
+Cardiology and repeat Echo
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E04
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Posthospital cardiac follow-up
+
+Date of visit
+12/11/26
+
+HPI
+No recurrent chest pressure; mild exertional fatigue. Discharge medication reconciliation completed in this simulation.
+
+Relevant testing data
+12/11/26 BP 132/78; HR 72; Cr 0.96 mg/dL; K 4.4 mmol/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, recovering
+hypertension I10
+
+Plan
+Continue losartan 25 mg daily as tolerated. Gradual resumption of activity. Review cardiology imaging plan.
+
+Follow-up orders/referrals
+Cardiology; repeat Echo
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E05
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Outpatient Cardiology
+
+Chief complaint
+LV recovery assessment
+
+Date of visit
+01/15/27
+
+HPI
+Interval imaging demonstrates near-complete wall-motion recovery.
+
+Relevant testing data
+01/15/27 Echo LVEF 58%; near-complete resolution of regional abnormalities; diastolic/RV/PAP/effusion not documented. ECG QTc 437 ms.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, recovering
+prior QT prolongation improved
+
+Plan
+Continue antihypertensive therapy. Reassess symptoms and recovery.
+
+Follow-up orders/referrals
+Cardiology follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E06
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Outpatient Cardiology
+
+Chief complaint
+Recovered LV function
+
+Date of visit
+03/01/27
+
+HPI
+Follow-up imaging confirms normalization of regional wall motion.
+
+Relevant testing data
+03/01/27 Echo LVEF 62%; normal regional wall motion; RV normal; diastolic/PAP not documented; no effusion.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, recovered LV function
+hypertension I10
+
+Plan
+Continue losartan for hypertension. Review recurrence symptoms and emergency assessment indications.
+
+Follow-up orders/referrals
+PCP and Cardiology as indicated.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E07
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: PCP annual follow-up
+
+Chief complaint
+Hypertension and prior Takotsubo
+
+Date of visit
+11/30/27
+
+HPI
+No recurrent chest pain or functional limitation.
+
+Relevant testing data
+11/30/27 BP 128/76; HR 70; Cr 0.92 mg/dL; eGFR approximately 68 mL/min/1.73 m2 (prior simulated estimate); K 4.3 mmol/L. Echo LVEF 61%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of Takotsubo syndrome, recovered LV function
+hypertension I10
+
+Plan
+Continue antihypertensive regimen and routine monitoring.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E08
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: ED / Inpatient Cardiology
+
+Chief complaint
+Recurrent acute chest pressure
+
+Date of visit
+07/14/28
+
+HPI
+Acute chest pressure after significant emotional stress; new LV dysfunction. ACS evaluated before attribution to recurrent Takotsubo.
+
+Relevant testing data
+07/14/28 BP 156/88; HR 102. ECG anterior TWI, QTc 491 ms. hs-troponin I 186 then 241 ng/L H (synthetic ULN 16). Echo LVEF 34%; mid/apical hypokinesis. Coronary angiography no obstructive culprit.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent Takotsubo syndrome I51.81, working diagnosis
+acute LV dysfunction
+
+Plan
+Telemetry, serial cardiac assessment; monitor for HF, arrhythmia and LV thrombus. Reassess alternative causes where indicated.
+
+Follow-up orders/referrals
+Inpatient Cardiology; interval imaging.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E09
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after recurrent Takotsubo
+
+Date of visit
+07/18/28
+
+HPI
+Symptoms resolved; LV function improving.
+
+Relevant testing data
+07/18/28 BP 118/72; HR 76. ECG QTc 452 ms. Echo LVEF 45%; no LV thrombus.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent Takotsubo syndrome I51.81, improving
+
+Plan
+Continue losartan 25 mg daily as tolerated. Review return precautions.
+
+Follow-up orders/referrals
+Cardiology; repeat Echo
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E10
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: Outpatient Cardiology
+
+Chief complaint
+Postrecurrence LV recovery
+
+Date of visit
+09/01/28
+
+HPI
+No exertional chest pain; gradually returning to baseline activity.
+
+Relevant testing data
+09/01/28 Echo LVEF 57%; minimal residual apical hypokinesis. ECG QTc 432 ms.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Takotsubo syndrome I51.81, recovering
+
+Plan
+Gradual return to baseline activity; continue BP management.
+
+Follow-up orders/referrals
+Cardiology follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E11
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: PCP / Cardiology
+
+Chief complaint
+Recovery after recurrent Takotsubo
+
+Date of visit
+11/30/28
+
+HPI
+No recurrent symptoms following July admission.
+
+Relevant testing data
+11/30/28 Echo LVEF 60%; BP 124/74; Cr 0.95 mg/dL; K 4.2 mmol/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of recurrent Takotsubo, recovered LV function
+hypertension I10
+
+Plan
+Continue hypertension management. Review emergency precautions for new chest symptoms.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E12
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: PCP follow-up
+
+Chief complaint
+Hypertension and cardiac history
+
+Date of visit
+05/30/29
+
+HPI
+No dyspnea, orthopnea, palpitations or edema; continues losartan 25 mg daily.
+
+Relevant testing data
+05/30/29 BP 130/78; HR 74.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Hypertension I10
+history of recurrent Takotsubo with recovered LV function
+
+Plan
+Continue losartan; routine BP and renal monitoring.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-CARD-001-E13
+Synthetic patient ID AN-SYN-CARD-001
+Clinical environment: PCP / Cardiology three-year review
+
+Chief complaint
+Longitudinal cardiac assessment
+
+Date of visit
+11/30/29
+
+HPI
+Recovered LV function after two episodes of Takotsubo; clinically stable.
+
+Relevant testing data
+11/30/29 Echo LVEF 61%; normal regional wall motion; no effusion; other parameters not documented. ECG QTc 431 ms. BP 126/76.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of recurrent Takotsubo syndrome
+hypertension I10, controlled
+
+Plan
+Continue losartan for BP, not as proven recurrence prophylaxis. Reassess new cardiac symptoms promptly.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+
+
+
+
+CASE AN-SYN-PULM-002 :: Pulmonology
+Baseline: 62-year-old man at baseline; mobility-associated pulmonary embolism
+Encounters: 13
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E01
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: ED / Inpatient Pulmonology
+
+Chief complaint
+Exertional dyspnea and pleuritic discomfort
+
+Date of visit
+11/30/26
+
+HPI
+Progressive dyspnea following reduced mobility during ankle injury recovery; breathless walking across a room.
+
+Relevant testing data
+11/30/26 BP 119/67; HR 116; RR 27; SpO2 95% RA. ABG PaO2 72.9 mmHg L. ECG sinus tachycardia. CT pulmonary angiography bilateral lobar emboli with RV enlargement. Echo LV systolic function qualitatively preserved; RV dilated with impaired systolic motion; TAPSE approximately 14 mm L; PASP approximately 54 mmHg H; diastolic not specified; no effusion.
+
+ROS
+No syncope, fever, productive cough, hemoptysis or overt bleeding.
+
+PE
+genrl alert tachypneic able to speak; cards regular tachycardia; lungs largely clear; extremities no marked edema; neuro no focal deficit.
+
+Assessment and plan
+Acute bilateral lobar PE I26.99 with RV dysfunction
+mild hypoxemia
+no documented shock
+
+Plan
+Hospitalize for monitored therapeutic anticoagulation. CBC, renal function, troponin, natriuretic peptide and lactate; assess perfusion and bleeding risk. No reperfusion solely for RV dysfunction.
+
+Follow-up orders/referrals
+Pulmonology/thrombosis
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E02
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Inpatient Pulmonology
+
+Chief complaint
+Acute PE progress assessment
+
+Date of visit
+12/01/26
+
+HPI
+Therapeutic anticoagulation initiated; no shock or rescue thrombolysis indication recorded.
+
+Relevant testing data
+12/01/26 Hgb 14.1 g/dL; Plt 224 K/uL; Cr 1.08 mg/dL; lactate 1.4 mmol/L; hs-troponin I 86 ng/L H (synthetic ULN 34). US acute left popliteal DVT.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute PE I26.99 with RV dysfunction
+acute left popliteal DVT
+
+Plan
+Continue monitored therapeutic anticoagulation. Reassess cardiopulmonary trajectory and bleeding risk.
+
+Follow-up orders/referrals
+Inpatient reassessment; oral anticoagulation transition as appropriate.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E03
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after acute PE
+
+Date of visit
+12/03/26
+
+HPI
+Hemodynamics and oxygenation improved.
+
+Relevant testing data
+12/03/26 BP 124/76; HR 84; SpO2 97% RA.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute PE I26.99
+associated DVT
+
+Plan
+Apixaban 10 mg PO BID for initial seven-day apixaban phase then 5 mg BID. Confirm start date and prior doses so the phase is not inadvertently restarted. Bleeding precautions and adherence reviewed.
+
+Follow-up orders/referrals
+Pulmonology/thrombosis
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E04
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Posthospital PE follow-up
+
+Date of visit
+12/09/26
+
+HPI
+Mild exertional dyspnea improving. No hematuria, melena or significant bruising.
+
+Relevant testing data
+12/09/26 Hgb 13.8 g/dL; Cr 1.04 mg/dL; SpO2 97% RA.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recent PE I26.99
+anticoagulant therapy
+
+Plan
+Continue prescribed apixaban; reconcile loading-phase completion and maintenance dose. Review bleeding precautions.
+
+Follow-up orders/referrals
+Pulmonology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E05
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Outpatient Pulmonology
+
+Chief complaint
+Persistent exertional dyspnea after PE
+
+Date of visit
+03/01/27
+
+HPI
+Dyspnea persists with moderate exertion.
+
+Relevant testing data
+03/01/27 Echo TAPSE 19 mm; PASP 39 mmHg; other fields not documented. Six-minute walk 385 m. V/Q scan no segmental mismatched perfusion defects.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Post-PE exertional dyspnea
+chronic thromboembolic pulmonary disease unlikely on current evaluation
+
+Plan
+Continue anticoagulation pending reassessment. Pulmonary rehabilitation referral.
+
+Follow-up orders/referrals
+Pulmonology; reassess symptoms and duration.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E06
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Outpatient Pulmonology
+
+Chief complaint
+Anticoagulation duration review
+
+Date of visit
+06/01/27
+
+HPI
+Exercise tolerance near baseline after six months of treatment; immobilization resolved.
+
+Relevant testing data
+06/01/27 Echo TAPSE 22 mm; PASP 29 mmHg. Six-minute walk 510 m.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Mobility-associated PE, treated
+functional recovery
+
+Plan
+Discontinue apixaban in this simulated course after individualized recurrence/bleeding risk discussion. Review VTE warning symptoms.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E07
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP annual visit
+
+Chief complaint
+History of PE
+
+Date of visit
+11/30/27
+
+HPI
+No recurrent dyspnea or leg swelling; off anticoagulation per prior plan.
+
+Relevant testing data
+11/30/27 SpO2 98% RA; Hgb 14.2 g/dL; Cr 1.03 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of PE Z86.711
+
+Plan
+Continue clinical surveillance and review recurrence precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E08
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: ED / Inpatient Pulmonology
+
+Chief complaint
+Recurrent pleuritic pain and dyspnea
+
+Date of visit
+04/18/28
+
+HPI
+Acute symptoms without recent immobilization, surgery or identified provoking factor.
+
+Relevant testing data
+04/18/28 BP 126/78; HR 112; RR 25; SpO2 92% RA. D-dimer 3.84 mg/L FEU H. CT pulmonary angiography new right lower lobar and bilateral segmental emboli. Echo TAPSE 16 mm; PASP 48 mmHg. Hgb 14.0 g/dL; Cr 1.09 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE I26.99, no identified reversible trigger
+
+Plan
+Resume therapeutic anticoagulation and monitor cardiopulmonary status. Assess persistent risk factors; review age-appropriate cancer screening.
+
+Follow-up orders/referrals
+Inpatient Pulmonology; Hematology/thrombosis follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E09
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after recurrent PE
+
+Date of visit
+04/21/28
+
+HPI
+Oxygenation and pulse improved.
+
+Relevant testing data
+04/21/28 SpO2 97% RA; HR 82.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE I26.99
+
+Plan
+Apixaban acute regimen restarted; verify initial phase dates before transition to maintenance. Anticipate extended anticoagulation after individualized risk discussion.
+
+Follow-up orders/referrals
+Pulmonology/Hematology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E10
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Pulmonology / Hematology
+
+Chief complaint
+Recurrent PE follow-up
+
+Date of visit
+07/20/28
+
+HPI
+Interval imaging and perfusion assessment completed.
+
+Relevant testing data
+07/20/28 Echo TAPSE 21 mm; PASP 33 mmHg. V/Q scan no significant mismatched defects. Hgb 13.9 g/dL; Cr 1.07 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE
+ongoing anticoagulation
+
+Plan
+Continue apixaban 5 mg BID; periodically reassess bleeding and recurrence risk.
+
+Follow-up orders/referrals
+Pulmonology/Hematology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E11
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP follow-up
+
+Chief complaint
+Extended anticoagulation review
+
+Date of visit
+11/30/28
+
+HPI
+No bleeding or recurrent cardiopulmonary symptoms.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE
+long-term anticoagulant use Z79.01
+
+Plan
+Continue apixaban 5 mg BID in this course; future dose decisions individualized given recurrence history.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E12
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP follow-up
+
+Chief complaint
+Anticoagulation monitoring
+
+Date of visit
+05/30/29
+
+HPI
+Medication monitoring; no new acute event specified.
+
+Relevant testing data
+05/30/29 Hgb 13.6 g/dL; Plt 218 K/uL; Cr 1.11 mg/dL; eGFR approximately 73 mL/min/1.73 m2 (prior simulated estimate).
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE history
+long-term anticoagulant use Z79.01
+
+Plan
+Continue apixaban. Avoid unnecessary NSAIDs; review interactions and bleeding precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E13
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Pulmonology / PCP three-year review
+
+Chief complaint
+Longitudinal PE assessment
+
+Date of visit
+11/30/29
+
+HPI
+Clinically stable on extended anticoagulation.
+
+Relevant testing data
+11/30/29 Echo TAPSE 23 mm; PASP 28 mmHg. SpO2 98% RA; six-minute walk 525 m.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE history
+no demonstrated CTEPH
+long-term anticoagulant use Z79.01
+
+Plan
+Continue individualized extended anticoagulation and periodic reassessment.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+
+
+
+
+CASE AN-SYN-NEURO-003 :: Neurology
+Baseline: 46-year-old man at baseline; Guillain-Barre syndrome, AIDP phenotype
+Encounters: 13
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E01
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: ED / Inpatient Neurology
+
+Chief complaint
+Ascending weakness and gait difficulty
+
+Date of visit
+11/30/26
+
+HPI
+Distal tingling and ascending weakness after URI; approximately 10 days of progression, now requires assistance to walk.
+
+Relevant testing data
+11/30/26 CSF protein 120.3 mg/dL H; WBC 1/uL; RBC 7/uL; glucose 56 mg/dL; no paired serum glucose. MRI spine no explanatory lesion or compression. Electrodiagnostics prolonged motor distal latencies/F-waves and conduction block; numerical NCS values not supplied. Baseline FVC/NIF not supplied.
+
+ROS
+No current dyspnea, dysphagia, diplopia, bowel/bladder dysfunction or severe back pain.
+
+PE
+genrl ao; cranial nerves face symmetric speech clear; neuro symmetric leg > arm weakness, absent knee/ankle reflexes, reduced ankle vibration, no sensory level or extensor plantar response; gait assisted; lungs breathing comfortably at rest.
+
+Assessment and plan
+Guillain-Barre syndrome G61.0, AIDP phenotype
+impaired ambulation
+
+Plan
+Urgent admission; serial FVC/NIF, swallowing and autonomic monitoring. IVIG 0.4 g/kg/day for five days after weight/renal/thrombotic-risk assessment; plasma exchange alternative. VTE prevention, pressure care and rehab.
+
+Follow-up orders/referrals
+Neurology; rehabilitation
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E02
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Neuromuscular respiratory deterioration
+
+Date of visit
+12/01/26
+
+HPI
+New dysphagia and weak cough with progressive weakness; declining respiratory mechanics.
+
+Relevant testing data
+12/01/26 Wt 80 kg; FVC 1.44 L (18 mL/kg); NIF -22 cmH2O; HR 58–118/min.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+acute neuromuscular respiratory failure
+bulbar dysfunction
+
+Plan
+Elective intubation in simulated course for worsening mechanics and airway protection. Continue IVIG; continuous autonomic monitoring.
+
+Follow-up orders/referrals
+ICU serial respiratory and neurologic assessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E03
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Post-IVIG progress
+
+Date of visit
+12/05/26
+
+HPI
+IVIG course completed; marked leg weakness persists without further progression.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+neuromuscular respiratory failure requiring ventilation
+
+Plan
+Continue ventilatory support, VTE prevention, nutrition and PT. No routine second IVIG course for incomplete early recovery alone.
+
+Follow-up orders/referrals
+ICU reassessment; weaning when clinically ready.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E04
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurologic ICU
+
+Chief complaint
+Ventilator liberation
+
+Date of visit
+12/12/26
+
+HPI
+Improved cough and airway protection; successful spontaneous breathing trial; extubated without complication in simulation.
+
+Relevant testing data
+12/12/26 FVC 2.65 L; NIF -46 cmH2O.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+GBS G61.0
+respiratory failure improving after extubation
+
+Plan
+Monitor postextubation respiratory status. Swallowing assessment and rehabilitation.
+
+Follow-up orders/referrals
+Neurology and rehabilitation.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E05
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Acute inpatient rehabilitation
+
+Chief complaint
+Rehabilitation admission
+
+Date of visit
+12/22/26
+
+HPI
+Transferred after acute hospitalization; requires transfer assistance.
+
+Relevant testing data
+12/22/26 GBS disability score 4.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro upper extremity strength 4/5; lower extremities 2–3/5; requires transfer assistance.
+
+Assessment and plan
+GBS G61.0, recovery phase
+impaired mobility and ADLs
+
+Plan
+PT/OT and symptom-directed neuropathic pain management; reassess functional progress.
+
+Follow-up orders/referrals
+Rehabilitation team; discharge planning.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E06
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Rehabilitation discharge
+
+Chief complaint
+Discharge home after rehabilitation
+
+Date of visit
+01/26/27
+
+HPI
+Ambulates 30 m with rolling walker; family support and outpatient therapy planned.
+
+Relevant testing data
+01/26/27 GBS disability score 3.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro lower extremity strength 4-/5; gait with rolling walker.
+
+Assessment and plan
+GBS G61.0, recovering
+residual weakness
+
+Plan
+Discharge home with family support and outpatient rehabilitation.
+
+Follow-up orders/referrals
+Neurology; outpatient PT/OT
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E07
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Residual paresthesias and gait recovery
+
+Date of visit
+03/30/27
+
+HPI
+Independent short-distance ambulation; persistent bilateral distal paresthesias.
+
+Relevant testing data
+03/30/27 GBS disability score 2.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recovering GBS G61.0
+neuropathic symptoms
+
+Plan
+Continue PT. Gabapentin 100 mg PO TID, adjust to response and tolerability.
+
+Follow-up orders/referrals
+Neurology and rehabilitation.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E08
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Neurology / Rehabilitation
+
+Chief complaint
+Functional recovery
+
+Date of visit
+06/30/27
+
+HPI
+Independent walking and stair climbing; able to jog briefly; gradual return to work.
+
+Relevant testing data
+06/30/27 GBS disability score 1.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro proximal strength 5/5; ankle dorsiflexion 4+/5 bilaterally.
+
+Assessment and plan
+GBS recovery with mild residual weakness
+
+Plan
+Gradual return to activity and work; continue rehabilitation exercises.
+
+Follow-up orders/referrals
+Neurology/PCP.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E09
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP annual follow-up
+
+Chief complaint
+Residual numbness and fatigue
+
+Date of visit
+11/30/27
+
+HPI
+Mild distal numbness and exercise-related fatigue; no recurrent ascending weakness.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of GBS with residual sensory symptoms
+
+Plan
+Continue home strengthening and monitor for new weakness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E10
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Residual neuropathy
+
+Date of visit
+05/30/28
+
+HPI
+No new motor deficits. Interval conduction improvement; no evidence of progressive CIDP phenotype in this course.
+
+Relevant testing data
+05/30/28 EMG/NCS residual demyelinating abnormalities with interval improvement in motor conduction; numeric values not supplied.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro ankle reflexes reduced.
+
+Assessment and plan
+Residual neuropathy after GBS
+no clinical recurrence
+
+Plan
+Continue symptom-directed management.
+
+Follow-up orders/referrals
+Neurology as indicated.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E11
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP follow-up
+
+Chief complaint
+Neuropathic foot pain and somnolence
+
+Date of visit
+11/30/28
+
+HPI
+Independent ADLs; intermittent burning pain in feet; daytime somnolence on gabapentin.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Residual neuropathic pain after GBS
+medication-related somnolence suspected
+
+Plan
+Reduce gabapentin to 100 mg nightly in simulated course; reassess efficacy and sedation.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E12
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: Outpatient Neurology
+
+Chief complaint
+Stable sensory neuropathy
+
+Date of visit
+05/30/29
+
+HPI
+No new dysphagia, respiratory symptoms or weakness.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+neuro strength 5/5 throughout; mild distal sensory loss.
+
+Assessment and plan
+Residual sensory neuropathy after GBS
+stable motor recovery
+
+Plan
+Continue symptom-directed care; reassess for new neurologic deficits.
+
+Follow-up orders/referrals
+Neurology/PCP.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-NEURO-003-E13
+Synthetic patient ID AN-SYN-NEURO-003
+Clinical environment: PCP / Neurology three-year review
+
+Chief complaint
+Longitudinal neurologic assessment
+
+Date of visit
+11/30/29
+
+HPI
+Independent ambulation and employment; mild distal paresthesias persist.
+
+Relevant testing data
+11/30/29 GBS disability score 1.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of severe GBS with prior respiratory failure
+stable residual sensory neuropathy
+
+Plan
+Continue functional maintenance and symptom-directed care; urgent reassessment if new progressive weakness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+
+
+
+
+CASE AN-SYN-ENDO-004 :: Endocrinology
+Baseline: 42-year-old woman at baseline; primary adrenal insufficiency
+Encounters: 12
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E01
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: ED / Inpatient Endocrinology
+
+Chief complaint
+Vomiting, fatigue and near-syncope
+
+Date of visit
+11/30/26
+
+HPI
+Weeks of fatigue, poor appetite, salt craving and palmar/buccal hyperpigmentation; vomiting for one day with severe postural dizziness and poor intake. No known adrenal disorder or exogenous steroid use.
+
+Relevant testing data
+11/30/26 BP 80/51; HR 81. Na 123 mmol/L L; K 5.5 mmol/L H; Cr 1.80 mg/dL H, baseline unavailable. Pretreatment morning cortisol 1.8 ug/dL L; ACTH 1177 pg/mL H, results after treatment began. ECG sinus rhythm without constructed hyperkalemic changes. CT adrenals after stabilization no hemorrhage, mass or infiltrative enlargement. Anti-21-hydroxylase Ab, renin and aldosterone pending.
+
+ROS
+Fatigue, nausea, vomiting, salt craving and dizziness; no focal neurologic symptoms or overt bleeding.
+
+PE
+genrl ill-appearing alert weak; heent dry mucosa buccal hyperpigmentation; cards regular severe hypotension; lungs clear; abdom mild diffuse tenderness no guarding; derma hyperpigmented palmar creases; neuro no focal deficit.
+
+Assessment and plan
+Adrenal crisis E27.2 due to primary adrenal insufficiency
+hyponatremia, hyperkalemia and renal dysfunction
+baseline AKI stage unknown
+
+Plan
+Immediate hydrocortisone 100 mg IV then 200 mg/24 hr or 50 mg IV q6h; isotonic saline, glucose check/replacement as indicated; serial Na/K/Cr and perfusion monitoring. Do not delay therapy for testing.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E02
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Inpatient Endocrinology
+
+Chief complaint
+Adrenal crisis progress assessment
+
+Date of visit
+12/01/26
+
+HPI
+Hemodynamic improvement following steroids and fluids.
+
+Relevant testing data
+12/01/26 BP 106/64; Na 129 mmol/L at approximately 24 hr; K 4.8 mmol/L; Cr 1.26 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Adrenal crisis E27.2 improving
+electrolyte derangements and renal dysfunction improving
+
+Plan
+Continue stress-dose replacement and fluid reassessment; monitor sodium correction and renal function.
+
+Follow-up orders/referrals
+Inpatient reassessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E03
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Inpatient Endocrinology
+
+Chief complaint
+Etiologic confirmation and transition
+
+Date of visit
+12/03/26
+
+HPI
+Anti-21-hydroxylase Ab positive; pretreatment renin elevated and aldosterone low in simulation. Acute illness resolving.
+
+Relevant testing data
+12/03/26 Na 135 mmol/L; K 4.4 mmol/L; Cr 0.95 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Autoimmune primary adrenal insufficiency E27.1
+resolving crisis
+
+Plan
+Transition to oral glucocorticoid as stable; initiate fludrocortisone when stress-dose hydrocortisone tapered to replacement range.
+
+Follow-up orders/referrals
+Discharge planning and steroid education.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E04
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge following adrenal crisis
+
+Date of visit
+12/04/26
+
+HPI
+Hemodynamic and biochemical recovery.
+
+Relevant testing data
+12/04/26 BP 118/72; Na 137 mmol/L; K 4.3 mmol/L; Cr 0.92 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+resolved acute crisis
+
+Plan
+Hydrocortisone 15 mg PO AM and 5 mg early afternoon; fludrocortisone 0.1 mg PO daily. Emergency injection kit, sick-day education and medical-alert ID.
+
+Follow-up orders/referrals
+Endocrinology; electrolytes/renal function
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E05
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Posthospital adrenal insufficiency follow-up
+
+Date of visit
+12/11/26
+
+HPI
+Improved appetite and energy; no orthostatic dizziness.
+
+Relevant testing data
+12/11/26 BP 116/74.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+
+Plan
+Reconcile maintenance hydrocortisone/fludrocortisone and emergency kit; reinforce sick-day and vomiting instructions.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E06
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology
+
+Chief complaint
+Replacement therapy assessment
+
+Date of visit
+03/01/27
+
+HPI
+No symptoms of glucocorticoid excess or mineralocorticoid deficiency.
+
+Relevant testing data
+03/01/27 Na 138 mmol/L; K 4.2 mmol/L; Cr 0.93 mg/dL; TSH 2.16 mIU/L; free T4 1.12 ng/dL; HbA1c 5.4%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Autoimmune primary adrenal insufficiency E27.1, clinically stable
+
+Plan
+Continue maintenance regimen; clinical/BP/electrolyte monitoring; review emergency plan.
+
+Follow-up orders/referrals
+Endocrinology follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E07
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology annual review
+
+Chief complaint
+Adrenal replacement follow-up
+
+Date of visit
+11/30/27
+
+HPI
+Stable weight and energy; no recurrent crisis.
+
+Relevant testing data
+11/30/27 BP 120/76; Na 139 mmol/L; K 4.1 mmol/L; Cr 0.91 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable
+
+Plan
+Continue replacement and emergency preparedness; reassess mineralocorticoid adequacy clinically.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E08
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: ED / Inpatient Endocrinology
+
+Chief complaint
+Vomiting and recurrent hypotension
+
+Date of visit
+08/16/28
+
+HPI
+Vomiting and diarrhea for 24 hr; unable to retain hydrocortisone; emergency injection not used.
+
+Relevant testing data
+08/16/28 BP 84/52; HR 108; Na 126 mmol/L L; K 5.8 mmol/L H; Cr 1.46 mg/dL H; glucose 62 mg/dL L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent adrenal crisis E27.2
+AKI N17.9
+hypoglycemia
+
+Plan
+Immediate hydrocortisone 100 mg IV followed by stress-dose hydrocortisone; isotonic saline and glucose replacement. Serial K/ECG and treat hyperkalemia as indicated; closely monitor Na correction.
+
+Follow-up orders/referrals
+Inpatient Endocrinology; repeat emergency injection education.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E09
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after recurrent adrenal crisis
+
+Date of visit
+08/19/28
+
+HPI
+Vomiting/diarrhea resolved; hemodynamics and renal function improved.
+
+Relevant testing data
+08/19/28 BP 116/70; Na 136 mmol/L; K 4.4 mmol/L; Cr 0.96 mg/dL; glucose 98 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+recurrent crisis resolved
+AKI improved
+
+Plan
+Transition to maintenance replacement after stress-dose taper; repeat injection-kit education with household member.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E10
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Outpatient Endocrinology
+
+Chief complaint
+Emergency preparedness and replacement review
+
+Date of visit
+11/30/28
+
+HPI
+Emergency kit available; patient demonstrates injection technique; clinically euthyroid in simulation.
+
+Relevant testing data
+11/30/28 BP 122/76; Na 138 mmol/L; K 4.2 mmol/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable
+
+Plan
+Continue maintenance replacement; reinforce sick-day and inability-to-retain-oral-dose plan.
+
+Follow-up orders/referrals
+Endocrinology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E11
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: PCP follow-up
+
+Chief complaint
+Intercurrent respiratory illness and adrenal insufficiency
+
+Date of visit
+05/30/29
+
+HPI
+Respiratory infection managed with established sick-day instructions without admission; returned to baseline hydrocortisone after recovery.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1
+resolved intercurrent respiratory illness
+
+Plan
+Continue baseline replacement and emergency plan. Review access to injection kit.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-ENDO-004-E12
+Synthetic patient ID AN-SYN-ENDO-004
+Clinical environment: Endocrinology / PCP three-year review
+
+Chief complaint
+Longitudinal adrenal assessment
+
+Date of visit
+11/30/29
+
+HPI
+Stable chronic autoimmune primary adrenal insufficiency following two crises.
+
+Relevant testing data
+11/30/29 BP 118/74; Na 139 mmol/L; K 4.3 mmol/L; Cr 0.94 mg/dL; TSH 2.42 mIU/L; HbA1c 5.6%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Primary adrenal insufficiency E27.1, stable on replacement
+
+Plan
+Continue hydrocortisone 15 mg AM/5 mg early afternoon and fludrocortisone 0.1 mg daily; clinical and biochemical monitoring; emergency preparedness.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+
+
+
+
+CASE AN-SYN-GI-005 :: Gastroenterology
+Baseline: 57-year-old woman at baseline; acute biliary pancreatitis
+Encounters: 15
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E01
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: ED / Inpatient Gastroenterology
+
+Chief complaint
+Severe epigastric pain radiating to back with vomiting
+
+Date of visit
+11/30/26
+
+HPI
+Prior brief postprandial RUQ pain; now persistent epigastric pain and repeated vomiting. No heavy alcohol exposure, recent ERCP or prior cholecystectomy.
+
+Relevant testing data
+11/30/26 Lipase 1506 U/L H (25.1 x synthetic ULN 60). ALT 347 U/L H; AST 151 U/L H; ALP 217 U/L H; total bilirubin 2.7 mg/dL H. US gallstones; CBD 8.1 mm; no definite duct stone or acute cholecystitis. CT interstitial pancreatic edema and fat stranding without necrosis/organized collection; no definite duct stone.
+
+ROS
+Abdominal pain, nausea/vomiting; no fever reported, rigors, confusion, GI bleeding or dyspnea.
+
+PE
+genrl uncomfortable alert hemodynamically stable; heent mild scleral icterus; cards regular; lungs clear; abdom epigastric/RUQ tenderness no rebound or guarding; neuro no focal deficit.
+
+Assessment and plan
+Acute biliary pancreatitis without necrosis/infection K85.10
+possible passed or retained CBD stone
+no clinical cholangitis in constructed presentation
+
+Plan
+Admit for analgesia, antiemetics and moderate LR hydration with reassessment. Monitor volume status, BUN, Hct, organ function and bilirubin. MRCP/EUS; selective therapeutic ERCP. Early oral low-fat feeding as tolerated; no prophylactic antibiotics. Same-admission cholecystectomy if confirmed mild and fit.
+
+Follow-up orders/referrals
+Gastroenterology; Surgery
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E02
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology
+
+Chief complaint
+Persistent biliary obstruction
+
+Date of visit
+12/01/26
+
+HPI
+MRCP confirms distal CBD stone.
+
+Relevant testing data
+12/01/26 Total bilirubin 3.8 mg/dL H; ALT 312 U/L H; MRCP distal CBD stone 5 mm.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Choledocholithiasis with obstruction
+acute biliary pancreatitis K85.10
+
+Plan
+Therapeutic ERCP for demonstrated persistent obstruction.
+
+Follow-up orders/referrals
+Inpatient postprocedure reassessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E03
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology postprocedure
+
+Chief complaint
+Post-ERCP assessment
+
+Date of visit
+12/02/26
+
+HPI
+Successful CBD stone extraction; pain substantially improved; tolerating oral intake.
+
+Relevant testing data
+12/02/26 Total bilirubin 1.8 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Biliary pancreatitis K85.10, improving
+CBD stone treated
+
+Plan
+Monitor postprocedure course, symptoms and liver chemistry; advance diet as tolerated. Surgical assessment.
+
+Follow-up orders/referrals
+General Surgery.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E04
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient General Surgery
+
+Chief complaint
+Definitive gallstone management
+
+Date of visit
+12/04/26
+
+HPI
+Mild pancreatitis improving; laparoscopic cholecystectomy completed in simulation without operative complication. No persistent organ failure, necrosis or significant local complication recorded.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute biliary pancreatitis K85.10, resolving
+gallstones treated with cholecystectomy
+
+Plan
+Routine postoperative monitoring, diet and analgesia as indicated.
+
+Follow-up orders/referrals
+Surgery; discharge planning.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E05
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after ERCP and cholecystectomy
+
+Date of visit
+12/05/26
+
+HPI
+Tolerating oral intake; liver chemistry improved.
+
+Relevant testing data
+12/05/26 ALT 92 U/L; AST 38 U/L; ALP 132 U/L; total bilirubin 0.9 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolving biliary pancreatitis
+status post cholecystectomy Z90.49
+
+Plan
+Discharge with postoperative instructions and return precautions for pain, fever or jaundice. No discharge drug regimen supplied.
+
+Follow-up orders/referrals
+General Surgery
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E06
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Postoperative follow-up
+
+Date of visit
+12/18/26
+
+HPI
+Minimal postoperative discomfort; incisions healing. No fever, jaundice or recurrent epigastric pain.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+derma surgical incisions healing per simulated milestone; further exam not documented.
+
+Assessment and plan
+Status post cholecystectomy Z90.49
+resolving biliary pancreatitis
+
+Plan
+Review hospital course and surgical follow-up; monitor recovery.
+
+Follow-up orders/referrals
+General Surgery
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E07
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Outpatient Gastroenterology
+
+Chief complaint
+Pancreatitis resolution
+
+Date of visit
+01/15/27
+
+HPI
+Interval liver chemistry normalized; acute episode resolved.
+
+Relevant testing data
+01/15/27 ALT 26 U/L; AST 24 U/L; ALP 94 U/L; total bilirubin 0.7 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolved acute biliary pancreatitis
+status post cholecystectomy
+
+Plan
+No routine serial lipase needed; reassess if recurrent symptoms.
+
+Follow-up orders/referrals
+PCP follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E08
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP annual assessment
+
+Chief complaint
+History of biliary pancreatitis
+
+Date of visit
+11/30/27
+
+HPI
+No chronic diarrhea, weight loss or recurrent pancreatitis symptoms.
+
+Relevant testing data
+11/30/27 ALT 28 U/L; AST 25 U/L; ALP 96 U/L; HbA1c 5.5%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of pancreatitis
+status post cholecystectomy Z90.49
+
+Plan
+Routine primary care monitoring; symptom-directed pancreatic evaluation if indicated.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E09
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: ED / Inpatient Gastroenterology
+
+Chief complaint
+RUQ pain, fever and jaundice
+
+Date of visit
+09/12/28
+
+HPI
+New RUQ pain, fever and jaundice following prior cholecystectomy.
+
+Relevant testing data
+09/12/28 T 102.1 F; BP 108/66; HR 108. WBC 15.8 K/uL H; ALT 286 U/L H; AST 194 U/L H; ALP 342 U/L H; total bilirubin 5.6 mg/dL H; lipase 48 U/L. US CBD 11 mm. MRCP distal CBD stone approximately 7 mm.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Choledocholithiasis with acute cholangitis and obstruction
+no demonstrated recurrent pancreatitis
+
+Plan
+Blood cultures; IV antibiotics and resuscitation; urgent biliary decompression.
+
+Follow-up orders/referrals
+Therapeutic ERCP; inpatient monitoring.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E10
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology postprocedure
+
+Chief complaint
+Urgent biliary drainage
+
+Date of visit
+09/12/28
+
+HPI
+ERCP performed with CBD stone extraction and drainage established. Blood cultures subsequently grow susceptible E. coli; exact reporting time not specified.
+
+Relevant testing data
+09/12/28 ERCP stone extracted.
+Subsequent blood culture: E. coli susceptible per simulated report; reporting date and susceptibility panel not supplied.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute cholangitis due to CBD stone
+E. coli bacteremia
+
+Plan
+Continue antibiotic treatment; narrow once susceptibility results available. Monitor clinical response and organ function.
+
+Follow-up orders/referrals
+Inpatient reassessment; antibiotic duration based on course/source control.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E11
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after cholangitis
+
+Date of visit
+09/16/28
+
+HPI
+Afebrile following biliary drainage and antibiotic therapy.
+
+Relevant testing data
+09/16/28 WBC 7.6 K/uL; total bilirubin 1.4 mg/dL; ALP 188 U/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolving cholangitis after source control
+treated choledocholithiasis and E. coli bacteremia
+
+Plan
+Complete culture-directed antibiotic course; agent/duration not supplied. Review fever/jaundice return precautions.
+
+Follow-up orders/referrals
+Gastroenterology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E12
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Outpatient Gastroenterology
+
+Chief complaint
+Cholangitis resolution
+
+Date of visit
+10/15/28
+
+HPI
+Biliary obstruction and cholangitis resolved; no clinical recurrent pancreatitis.
+
+Relevant testing data
+10/15/28 ALT 35 U/L; AST 28 U/L; ALP 118 U/L; total bilirubin 0.8 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolved cholangitis and choledocholithiasis
+history of biliary pancreatitis
+
+Plan
+Clinical surveillance for recurrent obstruction; no routine ERCP without indication.
+
+Follow-up orders/referrals
+PCP follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E13
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP follow-up
+
+Chief complaint
+Postcholangitis surveillance
+
+Date of visit
+11/30/28
+
+HPI
+No recurrent abdominal pain, jaundice or fever.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of treated choledocholithiasis/cholangitis
+status post cholecystectomy Z90.49
+
+Plan
+Monitor symptoms; review GI follow-up and return precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E14
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP follow-up
+
+Chief complaint
+Pancreatic and biliary history
+
+Date of visit
+05/30/29
+
+HPI
+Normal bowel habits and stable weight; no clinical evidence of exocrine insufficiency.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of biliary pancreatitis
+no demonstrated pancreatic exocrine insufficiency
+
+Plan
+Routine surveillance; investigate new malabsorptive symptoms if indicated.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E15
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP / Gastroenterology three-year review
+
+Chief complaint
+Longitudinal hepatobiliary assessment
+
+Date of visit
+11/30/29
+
+HPI
+Stable after pancreatitis, cholecystectomy and subsequent treated cholangitis.
+
+Relevant testing data
+11/30/29 ALT 24 U/L; AST 23 U/L; ALP 92 U/L; total bilirubin 0.6 mg/dL; HbA1c 5.6%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of biliary pancreatitis and treated cholangitis
+status post cholecystectomy Z90.49
+no demonstrated chronic pancreatitis or pancreatic endocrine insufficiency
+
+Plan
+Routine primary care and symptom-directed GI evaluation. Review recurrent biliary warning symptoms.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2

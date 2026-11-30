@@ -1,0 +1,637 @@
+AN SLM :: THREE-YEAR SYNTHETIC MILESTONE ENCOUNTERS
+Dataset v0.2 | 11/30/26 to 11/30/29
+SYNTHETIC EDUCATIONAL DATA ONLY — NOT ACTUAL PATIENT RECORDS
+
+Method: Converts all previously proposed dated milestones into draft clinical notes. The initial five cases are literature-derived educational composites; subsequent findings and events are constructed simulations, not newly literature-bounded randomized measurements. Baseline ages refer to 11/30/26. No actual clinician encounter, orders, attestation, time or billing claim exists. Notes use the AN SLM structure, adapted to the documented setting. ROS and PE are limited to supplied facts; unspecified information is marked Not documented. Inpatient and outpatient plans are educational proposals, not clinical orders. Additional safety/reconciliation language is editorial and does not establish that a new action occurred. Diagnosis codes are candidate labels where supplied or unambiguous; secondary codes are omitted where uncertain, and no E/M CPT is assigned. Engine attribution below is a format simulation, not a claim of software execution or clinician signature. External clinical and coding validation remain pending.
+
+Source collection: https://github.com/rafireadisten/Autonote-slm/tree/bf52b310e67e614a947356a8126b8e2254fa712a/cases/synthetic/literature-based-2026-11-30
+Longitudinal source: immediately preceding three-year synthetic milestone simulation in this conversation.
+
+
+
+
+CASE AN-SYN-GI-005 :: Gastroenterology
+Baseline: 57-year-old woman at baseline; acute biliary pancreatitis
+Encounters: 15
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E01
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: ED / Inpatient Gastroenterology
+
+Chief complaint
+Severe epigastric pain radiating to back with vomiting
+
+Date of visit
+11/30/26
+
+HPI
+Prior brief postprandial RUQ pain; now persistent epigastric pain and repeated vomiting. No heavy alcohol exposure, recent ERCP or prior cholecystectomy.
+
+Relevant testing data
+11/30/26 Lipase 1506 U/L H (25.1 x synthetic ULN 60). ALT 347 U/L H; AST 151 U/L H; ALP 217 U/L H; total bilirubin 2.7 mg/dL H. US gallstones; CBD 8.1 mm; no definite duct stone or acute cholecystitis. CT interstitial pancreatic edema and fat stranding without necrosis/organized collection; no definite duct stone.
+
+ROS
+Abdominal pain, nausea/vomiting; no fever reported, rigors, confusion, GI bleeding or dyspnea.
+
+PE
+genrl uncomfortable alert hemodynamically stable; heent mild scleral icterus; cards regular; lungs clear; abdom epigastric/RUQ tenderness no rebound or guarding; neuro no focal deficit.
+
+Assessment and plan
+Acute biliary pancreatitis without necrosis/infection K85.10
+possible passed or retained CBD stone
+no clinical cholangitis in constructed presentation
+
+Plan
+Admit for analgesia, antiemetics and moderate LR hydration with reassessment. Monitor volume status, BUN, Hct, organ function and bilirubin. MRCP/EUS; selective therapeutic ERCP. Early oral low-fat feeding as tolerated; no prophylactic antibiotics. Same-admission cholecystectomy if confirmed mild and fit.
+
+Follow-up orders/referrals
+Gastroenterology; Surgery
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E02
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology
+
+Chief complaint
+Persistent biliary obstruction
+
+Date of visit
+12/01/26
+
+HPI
+MRCP confirms distal CBD stone.
+
+Relevant testing data
+12/01/26 Total bilirubin 3.8 mg/dL H; ALT 312 U/L H; MRCP distal CBD stone 5 mm.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Choledocholithiasis with obstruction
+acute biliary pancreatitis K85.10
+
+Plan
+Therapeutic ERCP for demonstrated persistent obstruction.
+
+Follow-up orders/referrals
+Inpatient postprocedure reassessment.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E03
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology postprocedure
+
+Chief complaint
+Post-ERCP assessment
+
+Date of visit
+12/02/26
+
+HPI
+Successful CBD stone extraction; pain substantially improved; tolerating oral intake.
+
+Relevant testing data
+12/02/26 Total bilirubin 1.8 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Biliary pancreatitis K85.10, improving
+CBD stone treated
+
+Plan
+Monitor postprocedure course, symptoms and liver chemistry; advance diet as tolerated. Surgical assessment.
+
+Follow-up orders/referrals
+General Surgery.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E04
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient General Surgery
+
+Chief complaint
+Definitive gallstone management
+
+Date of visit
+12/04/26
+
+HPI
+Mild pancreatitis improving; laparoscopic cholecystectomy completed in simulation without operative complication. No persistent organ failure, necrosis or significant local complication recorded.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute biliary pancreatitis K85.10, resolving
+gallstones treated with cholecystectomy
+
+Plan
+Routine postoperative monitoring, diet and analgesia as indicated.
+
+Follow-up orders/referrals
+Surgery; discharge planning.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E05
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after ERCP and cholecystectomy
+
+Date of visit
+12/05/26
+
+HPI
+Tolerating oral intake; liver chemistry improved.
+
+Relevant testing data
+12/05/26 ALT 92 U/L; AST 38 U/L; ALP 132 U/L; total bilirubin 0.9 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolving biliary pancreatitis
+status post cholecystectomy Z90.49
+
+Plan
+Discharge with postoperative instructions and return precautions for pain, fever or jaundice. No discharge drug regimen supplied.
+
+Follow-up orders/referrals
+General Surgery
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E06
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Postoperative follow-up
+
+Date of visit
+12/18/26
+
+HPI
+Minimal postoperative discomfort; incisions healing. No fever, jaundice or recurrent epigastric pain.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+derma surgical incisions healing per simulated milestone; further exam not documented.
+
+Assessment and plan
+Status post cholecystectomy Z90.49
+resolving biliary pancreatitis
+
+Plan
+Review hospital course and surgical follow-up; monitor recovery.
+
+Follow-up orders/referrals
+General Surgery
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E07
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Outpatient Gastroenterology
+
+Chief complaint
+Pancreatitis resolution
+
+Date of visit
+01/15/27
+
+HPI
+Interval liver chemistry normalized; acute episode resolved.
+
+Relevant testing data
+01/15/27 ALT 26 U/L; AST 24 U/L; ALP 94 U/L; total bilirubin 0.7 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolved acute biliary pancreatitis
+status post cholecystectomy
+
+Plan
+No routine serial lipase needed; reassess if recurrent symptoms.
+
+Follow-up orders/referrals
+PCP follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E08
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP annual assessment
+
+Chief complaint
+History of biliary pancreatitis
+
+Date of visit
+11/30/27
+
+HPI
+No chronic diarrhea, weight loss or recurrent pancreatitis symptoms.
+
+Relevant testing data
+11/30/27 ALT 28 U/L; AST 25 U/L; ALP 96 U/L; HbA1c 5.5%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of pancreatitis
+status post cholecystectomy Z90.49
+
+Plan
+Routine primary care monitoring; symptom-directed pancreatic evaluation if indicated.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E09
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: ED / Inpatient Gastroenterology
+
+Chief complaint
+RUQ pain, fever and jaundice
+
+Date of visit
+09/12/28
+
+HPI
+New RUQ pain, fever and jaundice following prior cholecystectomy.
+
+Relevant testing data
+09/12/28 T 102.1 F; BP 108/66; HR 108. WBC 15.8 K/uL H; ALT 286 U/L H; AST 194 U/L H; ALP 342 U/L H; total bilirubin 5.6 mg/dL H; lipase 48 U/L. US CBD 11 mm. MRCP distal CBD stone approximately 7 mm.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Choledocholithiasis with acute cholangitis and obstruction
+no demonstrated recurrent pancreatitis
+
+Plan
+Blood cultures; IV antibiotics and resuscitation; urgent biliary decompression.
+
+Follow-up orders/referrals
+Therapeutic ERCP; inpatient monitoring.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E10
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Inpatient Gastroenterology postprocedure
+
+Chief complaint
+Urgent biliary drainage
+
+Date of visit
+09/12/28
+
+HPI
+ERCP performed with CBD stone extraction and drainage established. Blood cultures subsequently grow susceptible E. coli; exact reporting time not specified.
+
+Relevant testing data
+09/12/28 ERCP stone extracted.
+Subsequent blood culture: E. coli susceptible per simulated report; reporting date and susceptibility panel not supplied.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute cholangitis due to CBD stone
+E. coli bacteremia
+
+Plan
+Continue antibiotic treatment; narrow once susceptibility results available. Monitor clinical response and organ function.
+
+Follow-up orders/referrals
+Inpatient reassessment; antibiotic duration based on course/source control.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E11
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after cholangitis
+
+Date of visit
+09/16/28
+
+HPI
+Afebrile following biliary drainage and antibiotic therapy.
+
+Relevant testing data
+09/16/28 WBC 7.6 K/uL; total bilirubin 1.4 mg/dL; ALP 188 U/L.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolving cholangitis after source control
+treated choledocholithiasis and E. coli bacteremia
+
+Plan
+Complete culture-directed antibiotic course; agent/duration not supplied. Review fever/jaundice return precautions.
+
+Follow-up orders/referrals
+Gastroenterology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E12
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: Outpatient Gastroenterology
+
+Chief complaint
+Cholangitis resolution
+
+Date of visit
+10/15/28
+
+HPI
+Biliary obstruction and cholangitis resolved; no clinical recurrent pancreatitis.
+
+Relevant testing data
+10/15/28 ALT 35 U/L; AST 28 U/L; ALP 118 U/L; total bilirubin 0.8 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Resolved cholangitis and choledocholithiasis
+history of biliary pancreatitis
+
+Plan
+Clinical surveillance for recurrent obstruction; no routine ERCP without indication.
+
+Follow-up orders/referrals
+PCP follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E13
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP follow-up
+
+Chief complaint
+Postcholangitis surveillance
+
+Date of visit
+11/30/28
+
+HPI
+No recurrent abdominal pain, jaundice or fever.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of treated choledocholithiasis/cholangitis
+status post cholecystectomy Z90.49
+
+Plan
+Monitor symptoms; review GI follow-up and return precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E14
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP follow-up
+
+Chief complaint
+Pancreatic and biliary history
+
+Date of visit
+05/30/29
+
+HPI
+Normal bowel habits and stable weight; no clinical evidence of exocrine insufficiency.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of biliary pancreatitis
+no demonstrated pancreatic exocrine insufficiency
+
+Plan
+Routine surveillance; investigate new malabsorptive symptoms if indicated.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-GI-005-E15
+Synthetic patient ID AN-SYN-GI-005
+Clinical environment: PCP / Gastroenterology three-year review
+
+Chief complaint
+Longitudinal hepatobiliary assessment
+
+Date of visit
+11/30/29
+
+HPI
+Stable after pancreatitis, cholecystectomy and subsequent treated cholangitis.
+
+Relevant testing data
+11/30/29 ALT 24 U/L; AST 23 U/L; ALP 92 U/L; total bilirubin 0.6 mg/dL; HbA1c 5.6%.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of biliary pancreatitis and treated cholangitis
+status post cholecystectomy Z90.49
+no demonstrated chronic pancreatitis or pancreatic endocrine insufficiency
+
+Plan
+Routine primary care and symptom-directed GI evaluation. Review recurrent biliary warning symptoms.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2

@@ -1,0 +1,552 @@
+AN SLM :: THREE-YEAR SYNTHETIC MILESTONE ENCOUNTERS
+Dataset v0.2 | 11/30/26 to 11/30/29
+SYNTHETIC EDUCATIONAL DATA ONLY — NOT ACTUAL PATIENT RECORDS
+
+Method: Converts all previously proposed dated milestones into draft clinical notes. The initial five cases are literature-derived educational composites; subsequent findings and events are constructed simulations, not newly literature-bounded randomized measurements. Baseline ages refer to 11/30/26. No actual clinician encounter, orders, attestation, time or billing claim exists. Notes use the AN SLM structure, adapted to the documented setting. ROS and PE are limited to supplied facts; unspecified information is marked Not documented. Inpatient and outpatient plans are educational proposals, not clinical orders. Additional safety/reconciliation language is editorial and does not establish that a new action occurred. Diagnosis codes are candidate labels where supplied or unambiguous; secondary codes are omitted where uncertain, and no E/M CPT is assigned. Engine attribution below is a format simulation, not a claim of software execution or clinician signature. External clinical and coding validation remain pending.
+
+Source collection: https://github.com/rafireadisten/Autonote-slm/tree/bf52b310e67e614a947356a8126b8e2254fa712a/cases/synthetic/literature-based-2026-11-30
+Longitudinal source: immediately preceding three-year synthetic milestone simulation in this conversation.
+
+
+
+
+CASE AN-SYN-PULM-002 :: Pulmonology
+Baseline: 62-year-old man at baseline; mobility-associated pulmonary embolism
+Encounters: 13
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E01
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: ED / Inpatient Pulmonology
+
+Chief complaint
+Exertional dyspnea and pleuritic discomfort
+
+Date of visit
+11/30/26
+
+HPI
+Progressive dyspnea following reduced mobility during ankle injury recovery; breathless walking across a room.
+
+Relevant testing data
+11/30/26 BP 119/67; HR 116; RR 27; SpO2 95% RA. ABG PaO2 72.9 mmHg L. ECG sinus tachycardia. CT pulmonary angiography bilateral lobar emboli with RV enlargement. Echo LV systolic function qualitatively preserved; RV dilated with impaired systolic motion; TAPSE approximately 14 mm L; PASP approximately 54 mmHg H; diastolic not specified; no effusion.
+
+ROS
+No syncope, fever, productive cough, hemoptysis or overt bleeding.
+
+PE
+genrl alert tachypneic able to speak; cards regular tachycardia; lungs largely clear; extremities no marked edema; neuro no focal deficit.
+
+Assessment and plan
+Acute bilateral lobar PE I26.99 with RV dysfunction
+mild hypoxemia
+no documented shock
+
+Plan
+Hospitalize for monitored therapeutic anticoagulation. CBC, renal function, troponin, natriuretic peptide and lactate; assess perfusion and bleeding risk. No reperfusion solely for RV dysfunction.
+
+Follow-up orders/referrals
+Pulmonology/thrombosis
+Follow up Family Medicine Office after discharge.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E02
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Inpatient Pulmonology
+
+Chief complaint
+Acute PE progress assessment
+
+Date of visit
+12/01/26
+
+HPI
+Therapeutic anticoagulation initiated; no shock or rescue thrombolysis indication recorded.
+
+Relevant testing data
+12/01/26 Hgb 14.1 g/dL; Plt 224 K/uL; Cr 1.08 mg/dL; lactate 1.4 mmol/L; hs-troponin I 86 ng/L H (synthetic ULN 34). US acute left popliteal DVT.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute PE I26.99 with RV dysfunction
+acute left popliteal DVT
+
+Plan
+Continue monitored therapeutic anticoagulation. Reassess cardiopulmonary trajectory and bleeding risk.
+
+Follow-up orders/referrals
+Inpatient reassessment; oral anticoagulation transition as appropriate.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E03
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after acute PE
+
+Date of visit
+12/03/26
+
+HPI
+Hemodynamics and oxygenation improved.
+
+Relevant testing data
+12/03/26 BP 124/76; HR 84; SpO2 97% RA.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Acute PE I26.99
+associated DVT
+
+Plan
+Apixaban 10 mg PO BID for initial seven-day apixaban phase then 5 mg BID. Confirm start date and prior doses so the phase is not inadvertently restarted. Bleeding precautions and adherence reviewed.
+
+Follow-up orders/referrals
+Pulmonology/thrombosis
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E04
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP transitional follow-up
+
+Chief complaint
+Posthospital PE follow-up
+
+Date of visit
+12/09/26
+
+HPI
+Mild exertional dyspnea improving. No hematuria, melena or significant bruising.
+
+Relevant testing data
+12/09/26 Hgb 13.8 g/dL; Cr 1.04 mg/dL; SpO2 97% RA.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recent PE I26.99
+anticoagulant therapy
+
+Plan
+Continue prescribed apixaban; reconcile loading-phase completion and maintenance dose. Review bleeding precautions.
+
+Follow-up orders/referrals
+Pulmonology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E05
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Outpatient Pulmonology
+
+Chief complaint
+Persistent exertional dyspnea after PE
+
+Date of visit
+03/01/27
+
+HPI
+Dyspnea persists with moderate exertion.
+
+Relevant testing data
+03/01/27 Echo TAPSE 19 mm; PASP 39 mmHg; other fields not documented. Six-minute walk 385 m. V/Q scan no segmental mismatched perfusion defects.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Post-PE exertional dyspnea
+chronic thromboembolic pulmonary disease unlikely on current evaluation
+
+Plan
+Continue anticoagulation pending reassessment. Pulmonary rehabilitation referral.
+
+Follow-up orders/referrals
+Pulmonology; reassess symptoms and duration.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E06
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Outpatient Pulmonology
+
+Chief complaint
+Anticoagulation duration review
+
+Date of visit
+06/01/27
+
+HPI
+Exercise tolerance near baseline after six months of treatment; immobilization resolved.
+
+Relevant testing data
+06/01/27 Echo TAPSE 22 mm; PASP 29 mmHg. Six-minute walk 510 m.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Mobility-associated PE, treated
+functional recovery
+
+Plan
+Discontinue apixaban in this simulated course after individualized recurrence/bleeding risk discussion. Review VTE warning symptoms.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E07
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP annual visit
+
+Chief complaint
+History of PE
+
+Date of visit
+11/30/27
+
+HPI
+No recurrent dyspnea or leg swelling; off anticoagulation per prior plan.
+
+Relevant testing data
+11/30/27 SpO2 98% RA; Hgb 14.2 g/dL; Cr 1.03 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+History of PE Z86.711
+
+Plan
+Continue clinical surveillance and review recurrence precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E08
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: ED / Inpatient Pulmonology
+
+Chief complaint
+Recurrent pleuritic pain and dyspnea
+
+Date of visit
+04/18/28
+
+HPI
+Acute symptoms without recent immobilization, surgery or identified provoking factor.
+
+Relevant testing data
+04/18/28 BP 126/78; HR 112; RR 25; SpO2 92% RA. D-dimer 3.84 mg/L FEU H. CT pulmonary angiography new right lower lobar and bilateral segmental emboli. Echo TAPSE 16 mm; PASP 48 mmHg. Hgb 14.0 g/dL; Cr 1.09 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE I26.99, no identified reversible trigger
+
+Plan
+Resume therapeutic anticoagulation and monitor cardiopulmonary status. Assess persistent risk factors; review age-appropriate cancer screening.
+
+Follow-up orders/referrals
+Inpatient Pulmonology; Hematology/thrombosis follow-up.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Acute high-risk simulated encounter; no actual billing claim.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E09
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Hospital discharge
+
+Chief complaint
+Discharge after recurrent PE
+
+Date of visit
+04/21/28
+
+HPI
+Oxygenation and pulse improved.
+
+Relevant testing data
+04/21/28 SpO2 97% RA; HR 82.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE I26.99
+
+Plan
+Apixaban acute regimen restarted; verify initial phase dates before transition to maintenance. Anticipate extended anticoagulation after individualized risk discussion.
+
+Follow-up orders/referrals
+Pulmonology/Hematology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E10
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Pulmonology / Hematology
+
+Chief complaint
+Recurrent PE follow-up
+
+Date of visit
+07/20/28
+
+HPI
+Interval imaging and perfusion assessment completed.
+
+Relevant testing data
+07/20/28 Echo TAPSE 21 mm; PASP 33 mmHg. V/Q scan no significant mismatched defects. Hgb 13.9 g/dL; Cr 1.07 mg/dL.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE
+ongoing anticoagulation
+
+Plan
+Continue apixaban 5 mg BID; periodically reassess bleeding and recurrence risk.
+
+Follow-up orders/referrals
+Pulmonology/Hematology
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E11
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP follow-up
+
+Chief complaint
+Extended anticoagulation review
+
+Date of visit
+11/30/28
+
+HPI
+No bleeding or recurrent cardiopulmonary symptoms.
+
+Relevant testing data
+Not documented for this milestone.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE
+long-term anticoagulant use Z79.01
+
+Plan
+Continue apixaban 5 mg BID in this course; future dose decisions individualized given recurrence history.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E12
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: PCP follow-up
+
+Chief complaint
+Anticoagulation monitoring
+
+Date of visit
+05/30/29
+
+HPI
+Medication monitoring; no new acute event specified.
+
+Relevant testing data
+05/30/29 Hgb 13.6 g/dL; Plt 218 K/uL; Cr 1.11 mg/dL; eGFR approximately 73 mL/min/1.73 m2 (prior simulated estimate).
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent VTE history
+long-term anticoagulant use Z79.01
+
+Plan
+Continue apixaban. Avoid unnecessary NSAIDs; review interactions and bleeding precautions.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
+
+SYNTHETIC ENCOUNTER — AN-SYN-PULM-002-E13
+Synthetic patient ID AN-SYN-PULM-002
+Clinical environment: Pulmonology / PCP three-year review
+
+Chief complaint
+Longitudinal PE assessment
+
+Date of visit
+11/30/29
+
+HPI
+Clinically stable on extended anticoagulation.
+
+Relevant testing data
+11/30/29 Echo TAPSE 23 mm; PASP 28 mmHg. SpO2 98% RA; six-minute walk 525 m.
+
+ROS
+See HPI for documented symptoms; additional ROS not documented.
+
+PE
+Not documented for this milestone.
+
+Assessment and plan
+Recurrent PE history
+no demonstrated CTEPH
+long-term anticoagulant use Z79.01
+
+Plan
+Continue individualized extended anticoagulation and periodic reassessment.
+
+Follow-up orders/referrals
+Follow up Family Medicine Office.
+
+Time
+Not documented; fictional encounter.
+
+Risk/complexity/coding
+Simulated encounter; formal MDM and CPT not assigned. Setting and clinician documentation would be required for coding.
+
+Draft — clinician review required
+ry / AutoNote SLM format simulation / dataset v0.2
