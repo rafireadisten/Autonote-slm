@@ -1,0 +1,54 @@
+SYNTHETIC EDUCATIONAL CASE — NOT AN ACTUAL PATIENT RECORD
+Dataset version: AN-SLM synthetic cases v0.1
+Created: 11/30/26
+Clinical validation: not externally clinically validated; clinician review required before any clinical use.
+Source reports: P1, P2, P3, P4, P5
+Numerical provenance and limitations: AN_SLM_Synthetic_Case_Ledger_2026-11-30_v0.1.json
+
+Synthetic ID AN-SYN-PULM-002
+Chief complaint
+New exertional dyspnea with mild pleuritic chest discomfort.
+
+Date of visit
+11/30/26. Fictional urgent assessment and hospital diagnostic workup.
+
+HPI
+A 62-year-old man reports progressive dyspnea after a recent period of reduced mobility during recovery from an ankle injury. He becomes breathless walking across a room. There is no syncope, fever or productive cough. The degree of functional limitation prompts emergency evaluation despite largely clear lung findings.
+
+Relevant testing data
+11/30/26 Vitals: BP 119/67 mmHg; pulse 116/min; respiratory rate 27/min; room-air SpO2 95%.
+11/30/26 ABG: Room-air PaO2 72.9 mmHg L. Other ABG components are not generated.
+11/30/26 ECG: Sinus tachycardia.
+11/30/26 CT pulmonary angiography: Bilateral lobar pulmonary arterial filling defects with RV enlargement; no numeric RV/LV ratio assigned.
+11/30/26 Echo: RV dilation and impaired systolic motion; TAPSE approximately 14 mm L; estimated PASP approximately 54 mmHg H. LV systolic function qualitatively preserved; diastolic function not specified; no effusion.
+
+ROS
+Dyspnea and pleuritic discomfort present. No hemoptysis, loss of consciousness or overt bleeding.
+
+PE
+genrl alert, tachypneic, able to speak
+cards regular tachycardia; bp preserved
+lungs largely clear bilaterally
+extremities no marked edema
+neuro no focal deficit
+
+Assessment and plan
+Acute bilateral lobar pulmonary embolism I26.99; associated RV dysfunction on imaging.
+Mild hypoxemia and tachypnea; no documented circulatory shock.
+
+Plan
+Hospitalize for monitored therapeutic anticoagulation and serial hemodynamic assessment.
+Check CBC, renal function, troponin, natriuretic peptide and lactate to complete severity and treatment assessment; no invented numerical results are supplied for these tests.
+Select anticoagulant according to renal function, bleeding risk and procedural needs; LMWH is generally preferred when initial parenteral treatment is appropriate, and a DOAC is preferred for eligible oral-treatment candidates.
+Assess oxygen requirement, perfusion and clinical trajectory; involve the PE response team when appropriate.
+RV dysfunction alone does not establish an indication for thrombolysis or thrombectomy. Escalate if deterioration or hypoperfusion changes the risk assessment.
+
+Follow-up orders/referrals
+Pulmonology or thrombosis follow-up; reassess provoking factors, anticoagulation duration and persistent exercise limitation.
+Follow up Family Medicine Office after hospital discharge.
+
+Time
+No actual clinician time; fictional encounter.
+
+Risk/complexity/coding
+High-risk acute presentation. Acute cor pulmonale is not inferred from imaging alone. No CPT or billing claim assigned.

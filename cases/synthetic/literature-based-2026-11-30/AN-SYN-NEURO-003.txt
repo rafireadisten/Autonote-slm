@@ -1,0 +1,53 @@
+SYNTHETIC EDUCATIONAL CASE — NOT AN ACTUAL PATIENT RECORD
+Dataset version: AN-SLM synthetic cases v0.1
+Created: 11/30/26
+Clinical validation: not externally clinically validated; clinician review required before any clinical use.
+Source reports: N1, N2, N3, N4, N5
+Numerical provenance and limitations: AN_SLM_Synthetic_Case_Ledger_2026-11-30_v0.1.json
+
+Synthetic ID AN-SYN-NEURO-003
+Chief complaint
+Progressive bilateral leg weakness and difficulty walking.
+
+Date of visit
+11/30/26. Fictional urgent assessment and hospital diagnostic workup.
+
+HPI
+A 46-year-old man develops distal foot tingling followed by ascending weakness after a self-limited upper respiratory illness. Weakness progresses over approximately 10 days, and he now needs assistance to stand and walk. His arms feel mildly weak. He denies dyspnea, dysphagia, diplopia, bowel/bladder dysfunction or severe back pain.
+
+Relevant testing data
+11/30/26 Diagnostic CSF before immunotherapy: Protein 120.3 mg/dL H; WBC 1 cell/uL; RBC 7 cells/uL; glucose 56 mg/dL. A paired serum glucose is not provided, so no CSF/serum ratio is calculated.
+11/30/26 MRI spine: No cord compression or explanatory spinal cord lesion.
+11/30/26 Electrodiagnostic testing: Prolonged motor distal latencies/F-waves and conduction block support acquired demyelination. Numerical nerve-conduction measurements are not generated.
+Respiratory mechanics: Baseline FVC and NIF are required immediately; numeric values are not supplied.
+
+ROS
+Ascending weakness and distal paresthesias present. No current bulbar symptoms or reported shortness of breath.
+
+PE
+genrl alert and oriented
+cranial nerves facial movement symmetric; speech clear
+neuro symmetric leg weakness greater than arm weakness; absent knee and ankle reflexes; reduced ankle vibration; no sensory level or extensor plantar response
+gait unable to walk independently
+lungs breathing comfortably at rest; this does not establish respiratory muscle safety
+
+Assessment and plan
+Guillain-Barre syndrome G61.0; acute inflammatory demyelinating polyradiculoneuropathy phenotype.
+Progressive weakness with inability to ambulate independently.
+
+Plan
+Admit urgently under Neurology with baseline and serial FVC/NIF, swallowing assessment and cardiac/autonomic monitoring.
+Begin specialist-directed IVIG 0.4 g/kg/day for 5 days after weight, renal and thrombotic-risk assessment; plasma exchange is an alternative.
+Do not delay immunotherapy solely for further electrodiagnostic confirmation if the clinical diagnosis is sufficiently established.
+Provide venous thromboembolism prevention, pressure care, rehabilitation and pain management as indicated.
+Escalate the level of care for declining respiratory mechanics, bulbar dysfunction or autonomic instability.
+
+Follow-up orders/referrals
+Neurology and rehabilitation follow-up after the acute admission.
+Follow up Family Medicine Office after hospital discharge.
+
+Time
+No actual clinician time; fictional encounter.
+
+Risk/complexity/coding
+High-risk progressive neurologic illness. No CPT or billing claim assigned.

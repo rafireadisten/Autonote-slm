@@ -1,0 +1,54 @@
+SYNTHETIC EDUCATIONAL CASE — NOT AN ACTUAL PATIENT RECORD
+Dataset version: AN-SLM synthetic cases v0.1
+Created: 11/30/26
+Clinical validation: not externally clinically validated; clinician review required before any clinical use.
+Source reports: G1, G2, G3, G4, G5
+Numerical provenance and limitations: AN_SLM_Synthetic_Case_Ledger_2026-11-30_v0.1.json
+
+Synthetic ID AN-SYN-GI-005
+Chief complaint
+Severe epigastric pain radiating to the back with vomiting.
+
+Date of visit
+11/30/26. Fictional emergency presentation and hospital workup.
+
+HPI
+A 57-year-old woman with previous brief episodes of postprandial right upper quadrant pain develops persistent epigastric pain radiating to her back and repeated vomiting. She reports no heavy alcohol exposure, recent ERCP or prior cholecystectomy. She has no rigors, confusion or reported fever.
+
+Relevant testing data
+11/30/26 Lipase 1506 U/L H, equal to 25.1 times the specified synthetic laboratory ULN of 60 U/L.
+11/30/26 Liver chemistry: ALT 347 U/L H; AST 151 U/L H; ALP 217 U/L H; total bilirubin 2.7 mg/dL H.
+11/30/26 RUQ ultrasound: Gallstones present; CBD 8.1 mm; no definite duct stone visualized and no constructed findings of acute cholecystitis.
+11/30/26 CT abdomen obtained during evaluation of diagnostic uncertainty: Interstitial pancreatic edema and peripancreatic fat stranding; no necrosis or organized collection. No definite common duct stone visualized.
+
+ROS
+Abdominal pain, nausea and vomiting present. No gastrointestinal bleeding, dyspnea or altered mental status.
+
+PE
+genrl uncomfortable, alert; hemodynamically stable
+heent mild scleral icterus
+cards regular rhythm
+lungs clear
+abdom epigastric and right upper quadrant tenderness without rebound or guarding
+neuro no focal deficit
+
+Assessment and plan
+Biliary acute pancreatitis without necrosis or infection K85.10.
+Possible passed or retained common duct stone; choledocholithiasis is not yet demonstrated. No clinical cholangitis in the constructed presentation.
+
+Plan
+Admit for analgesia, antiemetic treatment and monitored moderate lactated Ringer's hydration, adjusted to reassessment.
+Track volume status, urine output, BUN, hematocrit, organ function and bilirubin. Lipase magnitude is not used to grade severity.
+Obtain MRCP or EUS to assess for a retained duct stone. Use therapeutic ERCP for confirmed persistent obstruction or cholangitis, with urgency determined by the clinical indication.
+Start oral low-fat feeding as tolerated; do not wait for lipase normalization. Do not use prophylactic antibiotics without evidence of infection.
+Arrange same-admission cholecystectomy once the course is confirmed mild and the patient is improving and fit for surgery.
+
+Follow-up orders/referrals
+Gastroenterology and General Surgery follow-up with a definitive gallstone-management plan.
+Follow up Family Medicine Office after hospital discharge.
+
+Time
+No actual clinician time; fictional encounter.
+
+Risk/complexity/coding
+Acute illness requiring inpatient assessment. Final severity depends on organ failure and complications, not enzyme height. No CPT or billing claim assigned.

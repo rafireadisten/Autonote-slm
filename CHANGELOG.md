@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Added a versioned collection of five literature-based synthetic clinical cases, individual plain-text notes, the original combined notes and JSON provenance ledger, and a dataset index. The dataset records 25 case reports, 32 seeded randomized measurements and one derived value; it remains explicitly educational and not externally clinically validated. Application behavior and release version are unchanged.
+
 ## 0.6.0 — 2026-11-30
 Synthetic case revision registry, review and draft export.
 

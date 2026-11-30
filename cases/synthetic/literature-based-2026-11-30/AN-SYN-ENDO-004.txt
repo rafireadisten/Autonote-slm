@@ -1,0 +1,57 @@
+SYNTHETIC EDUCATIONAL CASE — NOT AN ACTUAL PATIENT RECORD
+Dataset version: AN-SLM synthetic cases v0.1
+Created: 11/30/26
+Clinical validation: not externally clinically validated; clinician review required before any clinical use.
+Source reports: E1, E2, E3, E4, E5
+Numerical provenance and limitations: AN_SLM_Synthetic_Case_Ledger_2026-11-30_v0.1.json
+
+Synthetic ID AN-SYN-ENDO-004
+Chief complaint
+Vomiting, profound fatigue and near-syncope.
+
+Date of visit
+11/30/26. Fictional emergency presentation.
+
+HPI
+A 42-year-old woman has several weeks of worsening fatigue, reduced appetite, salt craving and darkening of palmar creases and oral mucosa. Vomiting develops over the preceding day, followed by severe postural dizziness and inability to maintain oral intake. She has no known adrenal diagnosis and no exogenous glucocorticoid use.
+
+Relevant testing data
+11/30/26 Vitals: BP 80/51 mmHg; pulse 81/min.
+11/30/26 Pretreatment chemistry: Sodium 123 mmol/L L; potassium 5.5 mmol/L H; creatinine 1.80 mg/dL H, baseline unavailable.
+11/30/26 Morning diagnostic blood sample obtained without delaying treatment: Cortisol 1.8 ug/dL L; ACTH 1177 pg/mL H. Results become available after treatment has begun.
+11/30/26 ECG: Sinus rhythm without a constructed hyperkalemic conduction abnormality.
+11/30/26 CT adrenals after stabilization: No hemorrhage, mass or infiltrative enlargement in this constructed scenario.
+Anti-21-hydroxylase antibodies, renin and aldosterone are pending; no numeric results generated.
+
+ROS
+Fatigue, nausea, vomiting, salt craving and dizziness present. No focal neurologic symptoms or overt bleeding.
+
+PE
+genrl ill-appearing, alert, markedly weak
+heent dry mucosa; buccal hyperpigmentation
+cards regular rhythm; severe hypotension
+lungs clear
+abdom mild diffuse tenderness without guarding
+derma hyperpigmented palmar creases
+neuro no focal deficit
+
+Assessment and plan
+Adrenal crisis due to primary adrenocortical insufficiency E27.2.
+Hyponatremia, mild hyperkalemia and renal dysfunction; AKI cannot be staged without baseline creatinine or a trend.
+
+Plan
+Provide immediate emergency inpatient resuscitation; do not wait for cortisol, ACTH or stimulation-test results.
+Give hydrocortisone 100 mg IV immediately, followed by 200 mg over 24 hours or 50 mg IV every 6 hours.
+Give isotonic saline with repeated assessment of perfusion, volume status and urine output; check glucose and replace if low.
+Monitor sodium closely during steroid/fluid treatment to avoid overly rapid correction; follow potassium and creatinine.
+After stabilization, confirm etiology and arrange maintenance glucocorticoid and indicated mineralocorticoid replacement, sick-day instructions, emergency injection education and medical-alert identification.
+
+Follow-up orders/referrals
+Endocrinology follow-up with electrolyte and renal-function monitoring.
+Follow up Family Medicine Office after hospital discharge.
+
+Time
+No actual clinician time; fictional encounter.
+
+Risk/complexity/coding
+Life-threatening endocrine emergency. No CPT or billing claim assigned.

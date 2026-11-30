@@ -1,0 +1,55 @@
+SYNTHETIC EDUCATIONAL CASE — NOT AN ACTUAL PATIENT RECORD
+Dataset version: AN-SLM synthetic cases v0.1
+Created: 11/30/26
+Clinical validation: not externally clinically validated; clinician review required before any clinical use.
+Source reports: C1, C2, C3, C4, C5
+Numerical provenance and limitations: AN_SLM_Synthetic_Case_Ledger_2026-11-30_v0.1.json
+
+Synthetic ID AN-SYN-CARD-001
+Chief complaint
+Acute chest pressure and breathlessness.
+
+Date of visit
+11/30/26. Fictional urgent assessment and hospital diagnostic workup.
+
+HPI
+A 67-year-old woman with treated hypertension develops persistent central chest pressure and dyspnea after a stressful family event. She has no previous myocardial infarction, recent febrile illness or stimulant exposure. Emergency evaluation is arranged because the presentation may represent acute coronary syndrome.
+
+Relevant testing data
+11/30/26 Vitals: BP 170/81 mmHg; pulse 93/min; room-air SpO2 97%.
+11/30/26 ECG: Sinus rhythm with anterolateral T-wave inversion; reported QTc 508 ms, prolonged.
+11/30/26 Troponin: Qualitatively elevated in this constructed scenario; no numeric assay result generated.
+11/30/26 Echo: LVEF 40% L; mid/apical hypokinesis with basal sparing; RV function preserved; no visible LV thrombus or significant outflow obstruction. Diastolic function and PAP not specified; no effusion.
+11/30/26 Coronary angiography: No obstructive culprit lesion.
+
+ROS
+Chest pressure and dyspnea present. No syncope, fever, hemoptysis or unilateral leg swelling.
+
+PE
+genrl alert, anxious, no circulatory collapse
+cards regular rhythm; bp and pulse as above
+lungs no focal crackles; no marked respiratory distress at rest
+abdom soft, nontender
+neuro no focal deficit
+psych affect congruent with recent stress
+
+Assessment and plan
+Probable Takotsubo syndrome I51.81; working diagnosis pending recovery and exclusion of alternative myocardial injury where indicated.
+Acquired QT prolongation; acute LV systolic dysfunction.
+
+Plan
+Admit under Cardiology for telemetry, serial ECGs and biomarker review.
+Review electrolytes, renal function and medications; correct abnormalities and avoid QT-prolonging drugs.
+Consider an ACE inhibitor or ARB if renal function and hemodynamics permit. Individualize beta-blocker use because QTc exceeds 500 ms.
+Assess thromboembolic risk from the extent of apical dysfunction; anticoagulation requires an individualized indication.
+Consider cardiac MRI if myocarditis or another cause remains uncertain. Arrange repeat echocardiography to document recovery.
+
+Follow-up orders/referrals
+Cardiology follow-up and repeat echocardiogram after discharge.
+Follow up Family Medicine Office after hospital discharge.
+
+Time
+No actual clinician time; fictional encounter.
+
+Risk/complexity/coding
+High-risk acute presentation. Diagnosis labels are educational; no CPT or billing claim assigned.

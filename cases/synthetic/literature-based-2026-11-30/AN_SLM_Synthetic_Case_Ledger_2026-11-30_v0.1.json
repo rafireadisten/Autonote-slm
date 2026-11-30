@@ -1,0 +1,1522 @@
+{
+  "metadata": {
+    "dataset_version": "AN-SLM synthetic cases v0.1",
+    "created_date": "11/30/26",
+    "timezone": "America/New_York",
+    "synthetic": true,
+    "real_patient_record": false,
+    "clinical_validation_status": "Educational composite; source and coherence checked; not externally clinically validated",
+    "source_case_report_count": 25,
+    "cases_count": 5,
+    "seed": 20261130,
+    "random_method": "Python random.Random(20261130); sequential randint(round(low*scale), round(high*scale))/scale in randomized_parameters order; lipase U/L derived by multiplying sampled xULN by60",
+    "interpretation": "Each case is based on five distinct original case-report articles. Each numerical envelope uses only reports with comparable available observations, sometimes fewer than five. Envelopes are selected-case minima/maxima, not normal ranges, population distributions, diagnostic thresholds or evidence of treatment efficacy.",
+    "clinical_constraints": "Subintervals chosen by clinical judgment to fit one phenotype; BP pairs, oxygenation, CSF pattern and organ-function interpretation reviewed. This is transparent constrained sampling, not a validated joint patient-data generator.",
+    "constructed_fields": "Ages, sex combinations, dates, symptoms, history, exam and qualitative imaging/electrophysiology descriptions are newly constructed. Numeric investigation results and numerical vital signs are the bounded sampled fields listed below.",
+    "flags": "H/L are illustrative clinical flags; lab-specific reference intervals remain assay dependent. No absent patient measurement is represented as a real observed result.",
+    "provenance_notes": "Morning cortisol separated from random/unspecified cortisol; ACTH units not silently repaired; censored lipase excluded; mg/L CSF protein converted to mg/dL; bilirubin umol/L divided by17.1; troponin and D-dimer not numerically pooled. Source case-report treatments were not automatically copied.",
+    "formatting": "Plain-text notes follow AutoNote-style sections, vertical assessments and one combined plan. No actual clinician signature, elapsed visit time or billing CPT is fabricated."
+  },
+  "cases": [
+    {
+      "id": "AN-SYN-CARD-001",
+      "specialty": "cardiology",
+      "title": "Cardiology: probable Takotsubo syndrome",
+      "source_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "note": "Synthetic ID AN-SYN-CARD-001\nChief complaint\nAcute chest pressure and breathlessness.\n\nDate of visit\n11/30/26. Fictional urgent assessment and hospital diagnostic workup.\n\nHPI\nA 67-year-old woman with treated hypertension develops persistent central chest pressure and dyspnea after a stressful family event. She has no previous myocardial infarction, recent febrile illness or stimulant exposure. Emergency evaluation is arranged because the presentation may represent acute coronary syndrome.\n\nRelevant testing data\n11/30/26 Vitals: BP 170/81 mmHg; pulse 93/min; room-air SpO2 97%.\n11/30/26 ECG: Sinus rhythm with anterolateral T-wave inversion; reported QTc 508 ms, prolonged.\n11/30/26 Troponin: Qualitatively elevated in this constructed scenario; no numeric assay result generated.\n11/30/26 Echo: LVEF 40% L; mid/apical hypokinesis with basal sparing; RV function preserved; no visible LV thrombus or significant outflow obstruction. Diastolic function and PAP not specified; no effusion.\n11/30/26 Coronary angiography: No obstructive culprit lesion.\n\nROS\nChest pressure and dyspnea present. No syncope, fever, hemoptysis or unilateral leg swelling.\n\nPE\ngenrl alert, anxious, no circulatory collapse\ncards regular rhythm; bp and pulse as above\nlungs no focal crackles; no marked respiratory distress at rest\nabdom soft, nontender\nneuro no focal deficit\npsych affect congruent with recent stress\n\nAssessment and plan\nProbable Takotsubo syndrome I51.81; working diagnosis pending recovery and exclusion of alternative myocardial injury where indicated.\nAcquired QT prolongation; acute LV systolic dysfunction.\n\nPlan\nAdmit under Cardiology for telemetry, serial ECGs and biomarker review.\nReview electrolytes, renal function and medications; correct abnormalities and avoid QT-prolonging drugs.\nConsider an ACE inhibitor or ARB if renal function and hemodynamics permit. Individualize beta-blocker use because QTc exceeds 500 ms.\nAssess thromboembolic risk from the extent of apical dysfunction; anticoagulation requires an individualized indication.\nConsider cardiac MRI if myocarditis or another cause remains uncertain. Arrange repeat echocardiography to document recovery.\n\nFollow-up orders/referrals\nCardiology follow-up and repeat echocardiogram after discharge.\nFollow up Family Medicine Office after hospital discharge.\n\nTime\nNo actual clinician time; fictional encounter.\n\nRisk/complexity/coding\nHigh-risk acute presentation. Diagnosis labels are educational; no CPT or billing claim assigned.",
+      "synthetic_values": {
+        "lvef": 40,
+        "qtc": 508,
+        "pulse": 93,
+        "sbp": 170,
+        "dbp": 81,
+        "spo2": 97
+      }
+    },
+    {
+      "id": "AN-SYN-PULM-002",
+      "specialty": "pulmonology",
+      "title": "Pulmonology: acute pulmonary embolism with RV dysfunction",
+      "source_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "note": "Synthetic ID AN-SYN-PULM-002\nChief complaint\nNew exertional dyspnea with mild pleuritic chest discomfort.\n\nDate of visit\n11/30/26. Fictional urgent assessment and hospital diagnostic workup.\n\nHPI\nA 62-year-old man reports progressive dyspnea after a recent period of reduced mobility during recovery from an ankle injury. He becomes breathless walking across a room. There is no syncope, fever or productive cough. The degree of functional limitation prompts emergency evaluation despite largely clear lung findings.\n\nRelevant testing data\n11/30/26 Vitals: BP 119/67 mmHg; pulse 116/min; respiratory rate 27/min; room-air SpO2 95%.\n11/30/26 ABG: Room-air PaO2 72.9 mmHg L. Other ABG components are not generated.\n11/30/26 ECG: Sinus tachycardia.\n11/30/26 CT pulmonary angiography: Bilateral lobar pulmonary arterial filling defects with RV enlargement; no numeric RV/LV ratio assigned.\n11/30/26 Echo: RV dilation and impaired systolic motion; TAPSE approximately 14 mm L; estimated PASP approximately 54 mmHg H. LV systolic function qualitatively preserved; diastolic function not specified; no effusion.\n\nROS\nDyspnea and pleuritic discomfort present. No hemoptysis, loss of consciousness or overt bleeding.\n\nPE\ngenrl alert, tachypneic, able to speak\ncards regular tachycardia; bp preserved\nlungs largely clear bilaterally\nextremities no marked edema\nneuro no focal deficit\n\nAssessment and plan\nAcute bilateral lobar pulmonary embolism I26.99; associated RV dysfunction on imaging.\nMild hypoxemia and tachypnea; no documented circulatory shock.\n\nPlan\nHospitalize for monitored therapeutic anticoagulation and serial hemodynamic assessment.\nCheck CBC, renal function, troponin, natriuretic peptide and lactate to complete severity and treatment assessment; no invented numerical results are supplied for these tests.\nSelect anticoagulant according to renal function, bleeding risk and procedural needs; LMWH is generally preferred when initial parenteral treatment is appropriate, and a DOAC is preferred for eligible oral-treatment candidates.\nAssess oxygen requirement, perfusion and clinical trajectory; involve the PE response team when appropriate.\nRV dysfunction alone does not establish an indication for thrombolysis or thrombectomy. Escalate if deterioration or hypoperfusion changes the risk assessment.\n\nFollow-up orders/referrals\nPulmonology or thrombosis follow-up; reassess provoking factors, anticoagulation duration and persistent exercise limitation.\nFollow up Family Medicine Office after hospital discharge.\n\nTime\nNo actual clinician time; fictional encounter.\n\nRisk/complexity/coding\nHigh-risk acute presentation. Acute cor pulmonale is not inferred from imaging alone. No CPT or billing claim assigned.",
+      "synthetic_values": {
+        "pulse": 116,
+        "sbp": 119,
+        "dbp": 67,
+        "rr": 27,
+        "spo2": 95,
+        "pao2": 72.9,
+        "tapse": 14,
+        "pasp": 54
+      }
+    },
+    {
+      "id": "AN-SYN-NEURO-003",
+      "specialty": "neurology",
+      "title": "Neurology: Guillain-Barre syndrome",
+      "source_ids": [
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N5"
+      ],
+      "note": "Synthetic ID AN-SYN-NEURO-003\nChief complaint\nProgressive bilateral leg weakness and difficulty walking.\n\nDate of visit\n11/30/26. Fictional urgent assessment and hospital diagnostic workup.\n\nHPI\nA 46-year-old man develops distal foot tingling followed by ascending weakness after a self-limited upper respiratory illness. Weakness progresses over approximately 10 days, and he now needs assistance to stand and walk. His arms feel mildly weak. He denies dyspnea, dysphagia, diplopia, bowel/bladder dysfunction or severe back pain.\n\nRelevant testing data\n11/30/26 Diagnostic CSF before immunotherapy: Protein 120.3 mg/dL H; WBC 1 cell/uL; RBC 7 cells/uL; glucose 56 mg/dL. A paired serum glucose is not provided, so no CSF/serum ratio is calculated.\n11/30/26 MRI spine: No cord compression or explanatory spinal cord lesion.\n11/30/26 Electrodiagnostic testing: Prolonged motor distal latencies/F-waves and conduction block support acquired demyelination. Numerical nerve-conduction measurements are not generated.\nRespiratory mechanics: Baseline FVC and NIF are required immediately; numeric values are not supplied.\n\nROS\nAscending weakness and distal paresthesias present. No current bulbar symptoms or reported shortness of breath.\n\nPE\ngenrl alert and oriented\ncranial nerves facial movement symmetric; speech clear\nneuro symmetric leg weakness greater than arm weakness; absent knee and ankle reflexes; reduced ankle vibration; no sensory level or extensor plantar response\ngait unable to walk independently\nlungs breathing comfortably at rest; this does not establish respiratory muscle safety\n\nAssessment and plan\nGuillain-Barre syndrome G61.0; acute inflammatory demyelinating polyradiculoneuropathy phenotype.\nProgressive weakness with inability to ambulate independently.\n\nPlan\nAdmit urgently under Neurology with baseline and serial FVC/NIF, swallowing assessment and cardiac/autonomic monitoring.\nBegin specialist-directed IVIG 0.4 g/kg/day for 5 days after weight, renal and thrombotic-risk assessment; plasma exchange is an alternative.\nDo not delay immunotherapy solely for further electrodiagnostic confirmation if the clinical diagnosis is sufficiently established.\nProvide venous thromboembolism prevention, pressure care, rehabilitation and pain management as indicated.\nEscalate the level of care for declining respiratory mechanics, bulbar dysfunction or autonomic instability.\n\nFollow-up orders/referrals\nNeurology and rehabilitation follow-up after the acute admission.\nFollow up Family Medicine Office after hospital discharge.\n\nTime\nNo actual clinician time; fictional encounter.\n\nRisk/complexity/coding\nHigh-risk progressive neurologic illness. No CPT or billing claim assigned.",
+      "synthetic_values": {
+        "protein": 120.3,
+        "wbc": 1,
+        "glucose": 56,
+        "rbc": 7
+      }
+    },
+    {
+      "id": "AN-SYN-ENDO-004",
+      "specialty": "endocrinology",
+      "title": "Endocrinology: primary adrenal insufficiency with adrenal crisis",
+      "source_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "note": "Synthetic ID AN-SYN-ENDO-004\nChief complaint\nVomiting, profound fatigue and near-syncope.\n\nDate of visit\n11/30/26. Fictional emergency presentation.\n\nHPI\nA 42-year-old woman has several weeks of worsening fatigue, reduced appetite, salt craving and darkening of palmar creases and oral mucosa. Vomiting develops over the preceding day, followed by severe postural dizziness and inability to maintain oral intake. She has no known adrenal diagnosis and no exogenous glucocorticoid use.\n\nRelevant testing data\n11/30/26 Vitals: BP 80/51 mmHg; pulse 81/min.\n11/30/26 Pretreatment chemistry: Sodium 123 mmol/L L; potassium 5.5 mmol/L H; creatinine 1.80 mg/dL H, baseline unavailable.\n11/30/26 Morning diagnostic blood sample obtained without delaying treatment: Cortisol 1.8 ug/dL L; ACTH 1177 pg/mL H. Results become available after treatment has begun.\n11/30/26 ECG: Sinus rhythm without a constructed hyperkalemic conduction abnormality.\n11/30/26 CT adrenals after stabilization: No hemorrhage, mass or infiltrative enlargement in this constructed scenario.\nAnti-21-hydroxylase antibodies, renin and aldosterone are pending; no numeric results generated.\n\nROS\nFatigue, nausea, vomiting, salt craving and dizziness present. No focal neurologic symptoms or overt bleeding.\n\nPE\ngenrl ill-appearing, alert, markedly weak\nheent dry mucosa; buccal hyperpigmentation\ncards regular rhythm; severe hypotension\nlungs clear\nabdom mild diffuse tenderness without guarding\nderma hyperpigmented palmar creases\nneuro no focal deficit\n\nAssessment and plan\nAdrenal crisis due to primary adrenocortical insufficiency E27.2.\nHyponatremia, mild hyperkalemia and renal dysfunction; AKI cannot be staged without baseline creatinine or a trend.\n\nPlan\nProvide immediate emergency inpatient resuscitation; do not wait for cortisol, ACTH or stimulation-test results.\nGive hydrocortisone 100 mg IV immediately, followed by 200 mg over 24 hours or 50 mg IV every 6 hours.\nGive isotonic saline with repeated assessment of perfusion, volume status and urine output; check glucose and replace if low.\nMonitor sodium closely during steroid/fluid treatment to avoid overly rapid correction; follow potassium and creatinine.\nAfter stabilization, confirm etiology and arrange maintenance glucocorticoid and indicated mineralocorticoid replacement, sick-day instructions, emergency injection education and medical-alert identification.\n\nFollow-up orders/referrals\nEndocrinology follow-up with electrolyte and renal-function monitoring.\nFollow up Family Medicine Office after hospital discharge.\n\nTime\nNo actual clinician time; fictional encounter.\n\nRisk/complexity/coding\nLife-threatening endocrine emergency. No CPT or billing claim assigned.",
+      "synthetic_values": {
+        "na": 123,
+        "k": 5.5,
+        "cortisol": 1.8,
+        "acth": 1177,
+        "creatinine": 1.8,
+        "sbp": 80,
+        "dbp": 51,
+        "pulse": 81
+      }
+    },
+    {
+      "id": "AN-SYN-GI-005",
+      "specialty": "gastroenterology",
+      "title": "Gastroenterology: acute biliary pancreatitis",
+      "source_ids": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "note": "Synthetic ID AN-SYN-GI-005\nChief complaint\nSevere epigastric pain radiating to the back with vomiting.\n\nDate of visit\n11/30/26. Fictional emergency presentation and hospital workup.\n\nHPI\nA 57-year-old woman with previous brief episodes of postprandial right upper quadrant pain develops persistent epigastric pain radiating to her back and repeated vomiting. She reports no heavy alcohol exposure, recent ERCP or prior cholecystectomy. She has no rigors, confusion or reported fever.\n\nRelevant testing data\n11/30/26 Lipase 1506 U/L H, equal to 25.1 times the specified synthetic laboratory ULN of 60 U/L.\n11/30/26 Liver chemistry: ALT 347 U/L H; AST 151 U/L H; ALP 217 U/L H; total bilirubin 2.7 mg/dL H.\n11/30/26 RUQ ultrasound: Gallstones present; CBD 8.1 mm; no definite duct stone visualized and no constructed findings of acute cholecystitis.\n11/30/26 CT abdomen obtained during evaluation of diagnostic uncertainty: Interstitial pancreatic edema and peripancreatic fat stranding; no necrosis or organized collection. No definite common duct stone visualized.\n\nROS\nAbdominal pain, nausea and vomiting present. No gastrointestinal bleeding, dyspnea or altered mental status.\n\nPE\ngenrl uncomfortable, alert; hemodynamically stable\nheent mild scleral icterus\ncards regular rhythm\nlungs clear\nabdom epigastric and right upper quadrant tenderness without rebound or guarding\nneuro no focal deficit\n\nAssessment and plan\nBiliary acute pancreatitis without necrosis or infection K85.10.\nPossible passed or retained common duct stone; choledocholithiasis is not yet demonstrated. No clinical cholangitis in the constructed presentation.\n\nPlan\nAdmit for analgesia, antiemetic treatment and monitored moderate lactated Ringer's hydration, adjusted to reassessment.\nTrack volume status, urine output, BUN, hematocrit, organ function and bilirubin. Lipase magnitude is not used to grade severity.\nObtain MRCP or EUS to assess for a retained duct stone. Use therapeutic ERCP for confirmed persistent obstruction or cholangitis, with urgency determined by the clinical indication.\nStart oral low-fat feeding as tolerated; do not wait for lipase normalization. Do not use prophylactic antibiotics without evidence of infection.\nArrange same-admission cholecystectomy once the course is confirmed mild and the patient is improving and fit for surgery.\n\nFollow-up orders/referrals\nGastroenterology and General Surgery follow-up with a definitive gallstone-management plan.\nFollow up Family Medicine Office after hospital discharge.\n\nTime\nNo actual clinician time; fictional encounter.\n\nRisk/complexity/coding\nAcute illness requiring inpatient assessment. Final severity depends on organ failure and complications, not enzyme height. No CPT or billing claim assigned.",
+      "synthetic_values": {
+        "lipase_multiple_uln": 25.1,
+        "alt": 347,
+        "ast": 151,
+        "alp": 217,
+        "bilirubin": 2.7,
+        "cbd": 8.1,
+        "lipase": 1506
+      }
+    }
+  ],
+  "randomized_parameters": [
+    {
+      "case": "cardiology",
+      "key": "lvef",
+      "parameter": "LVEF",
+      "unit": "%",
+      "published_bounds": [
+        20,
+        45
+      ],
+      "sampling_bounds": [
+        28,
+        40
+      ],
+      "scale": 1,
+      "synthetic_value": 40,
+      "source_observations": {
+        "C1": [
+          30,
+          35
+        ],
+        "C2": 45,
+        "C3": 35,
+        "C4": [
+          20,
+          25
+        ],
+        "C5": [
+          30,
+          35
+        ]
+      },
+      "scope": "Acute diagnostic LVEF; methods not harmonized; outer interval endpoints used"
+    },
+    {
+      "case": "cardiology",
+      "key": "qtc",
+      "parameter": "QTc",
+      "unit": "ms",
+      "published_bounds": [
+        464,
+        564
+      ],
+      "sampling_bounds": [
+        500,
+        550
+      ],
+      "scale": 1,
+      "synthetic_value": 508,
+      "source_observations": {
+        "C1": 564,
+        "C4": 464
+      },
+      "scope": "Presentation ECG; source correction formula unspecified; serial later QTc excluded"
+    },
+    {
+      "case": "cardiology",
+      "key": "pulse",
+      "parameter": "Pulse",
+      "unit": "/min",
+      "published_bounds": [
+        70,
+        100
+      ],
+      "sampling_bounds": [
+        75,
+        100
+      ],
+      "scale": 1,
+      "synthetic_value": 93,
+      "source_observations": {
+        "C1": 70,
+        "C2": 92,
+        "C3": 100,
+        "C4": 79,
+        "C5": 87
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "cardiology",
+      "key": "sbp",
+      "parameter": "Systolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        130,
+        191
+      ],
+      "sampling_bounds": [
+        140,
+        170
+      ],
+      "scale": 1,
+      "synthetic_value": 170,
+      "source_observations": {
+        "C1": 164,
+        "C2": 150,
+        "C3": 140,
+        "C4": 130,
+        "C5": 191
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "cardiology",
+      "key": "dbp",
+      "parameter": "Diastolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        80,
+        126
+      ],
+      "sampling_bounds": [
+        80,
+        95
+      ],
+      "scale": 1,
+      "synthetic_value": 81,
+      "source_observations": {
+        "C1": 99,
+        "C2": 85,
+        "C3": 90,
+        "C4": 80,
+        "C5": 126
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "cardiology",
+      "key": "spo2",
+      "parameter": "Room-air SpO2",
+      "unit": "%",
+      "published_bounds": [
+        95,
+        98
+      ],
+      "sampling_bounds": [
+        95,
+        98
+      ],
+      "scale": 1,
+      "synthetic_value": 97,
+      "source_observations": {
+        "C1": 98,
+        "C2": 95,
+        "C5": 98
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "pulse",
+      "parameter": "Pulse",
+      "unit": "/min",
+      "published_bounds": [
+        100,
+        135
+      ],
+      "sampling_bounds": [
+        105,
+        125
+      ],
+      "scale": 1,
+      "synthetic_value": 116,
+      "source_observations": {
+        "P1": 109,
+        "P2": 124,
+        "P3": 110,
+        "P4": 135,
+        "P5": 100
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "sbp",
+      "parameter": "Systolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        100,
+        130
+      ],
+      "sampling_bounds": [
+        110,
+        130
+      ],
+      "scale": 1,
+      "synthetic_value": 119,
+      "source_observations": {
+        "P1": 122,
+        "P2": 110,
+        "P3": 100,
+        "P4": 116,
+        "P5": 130
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "dbp",
+      "parameter": "Diastolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        60,
+        81
+      ],
+      "sampling_bounds": [
+        65,
+        80
+      ],
+      "scale": 1,
+      "synthetic_value": 67,
+      "source_observations": {
+        "P1": 81,
+        "P2": 60,
+        "P3": 65,
+        "P4": 78,
+        "P5": 80
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "rr",
+      "parameter": "Respiratory rate",
+      "unit": "/min",
+      "published_bounds": [
+        20,
+        30
+      ],
+      "sampling_bounds": [
+        22,
+        28
+      ],
+      "scale": 1,
+      "synthetic_value": 27,
+      "source_observations": {
+        "P1": 20,
+        "P2": 23,
+        "P3": 20,
+        "P4": 30,
+        "P5": 24
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "spo2",
+      "parameter": "Room-air SpO2",
+      "unit": "%",
+      "published_bounds": [
+        85,
+        96
+      ],
+      "sampling_bounds": [
+        93,
+        95
+      ],
+      "scale": 1,
+      "synthetic_value": 95,
+      "source_observations": {
+        "P1": 96,
+        "P2": 85,
+        "P3": 95,
+        "P5": 90
+      },
+      "scope": "Clinical subinterval chosen for consistency with mild PaO2 reduction"
+    },
+    {
+      "case": "pulmonology",
+      "key": "pao2",
+      "parameter": "Room-air PaO2",
+      "unit": "mmHg",
+      "published_bounds": [
+        68.9,
+        72.9
+      ],
+      "sampling_bounds": [
+        68.9,
+        72.9
+      ],
+      "scale": 10,
+      "synthetic_value": 72.9,
+      "source_observations": {
+        "P4": 72.9,
+        "P5": 68.9
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "pulmonology",
+      "key": "tapse",
+      "parameter": "TAPSE",
+      "unit": "mm",
+      "published_bounds": [
+        14,
+        15
+      ],
+      "sampling_bounds": [
+        14,
+        15
+      ],
+      "scale": 1,
+      "synthetic_value": 14,
+      "source_observations": {
+        "P2": 14,
+        "P4": 15
+      },
+      "scope": "Acute hospitalization; P4 echo after later arrhythmia; report approximately"
+    },
+    {
+      "case": "pulmonology",
+      "key": "pasp",
+      "parameter": "Estimated PASP",
+      "unit": "mmHg",
+      "published_bounds": [
+        50,
+        60
+      ],
+      "sampling_bounds": [
+        50,
+        60
+      ],
+      "scale": 1,
+      "synthetic_value": 54,
+      "source_observations": {
+        "P2": 60,
+        "P4": 50
+      },
+      "scope": "Acute hospitalization; approximation; not pooled with unspecified PAP or recovery values"
+    },
+    {
+      "case": "neurology",
+      "key": "protein",
+      "parameter": "CSF protein",
+      "unit": "mg/dL",
+      "published_bounds": [
+        93,
+        398
+      ],
+      "sampling_bounds": [
+        120,
+        250
+      ],
+      "scale": 10,
+      "synthetic_value": 120.3,
+      "source_observations": {
+        "N1": 117,
+        "N2": 398,
+        "N3": 103.7,
+        "N4": 236.7,
+        "N5": 93
+      },
+      "scope": "Pretreatment diagnostic LPs at differing illness durations; N4 2367mg/L divided by10"
+    },
+    {
+      "case": "neurology",
+      "key": "wbc",
+      "parameter": "CSF WBC",
+      "unit": "cells/uL",
+      "published_bounds": [
+        0,
+        4
+      ],
+      "sampling_bounds": [
+        0,
+        4
+      ],
+      "scale": 1,
+      "synthetic_value": 1,
+      "source_observations": {
+        "N1": 1,
+        "N2": 0,
+        "N4": 4,
+        "N5": 0
+      },
+      "scope": "Pretreatment diagnostic LP; N3 omitted because count units absent"
+    },
+    {
+      "case": "neurology",
+      "key": "glucose",
+      "parameter": "CSF glucose",
+      "unit": "mg/dL",
+      "published_bounds": [
+        55,
+        89
+      ],
+      "sampling_bounds": [
+        55,
+        66
+      ],
+      "scale": 1,
+      "synthetic_value": 56,
+      "source_observations": {
+        "N1": 66,
+        "N2": 55,
+        "N3": 89
+      },
+      "scope": "N1/N2 subinterval; elevated N3 glucose not sampled; no paired serum ratio fabricated"
+    },
+    {
+      "case": "neurology",
+      "key": "rbc",
+      "parameter": "CSF RBC",
+      "unit": "cells/uL",
+      "published_bounds": [
+        0,
+        15
+      ],
+      "sampling_bounds": [
+        0,
+        15
+      ],
+      "scale": 1,
+      "synthetic_value": 7,
+      "source_observations": {
+        "N2": 0,
+        "N4": 15,
+        "N5": 0
+      },
+      "scope": "Pretreatment LP; low-level collection contamination rather than disease severity"
+    },
+    {
+      "case": "endocrinology",
+      "key": "na",
+      "parameter": "Sodium",
+      "unit": "mmol/L",
+      "published_bounds": [
+        109,
+        130
+      ],
+      "sampling_bounds": [
+        118,
+        126
+      ],
+      "scale": 1,
+      "synthetic_value": 123,
+      "source_observations": {
+        "E1": 109,
+        "E2": 130,
+        "E3": 125,
+        "E5": 125
+      },
+      "scope": "Pretreatment; E4 discordant sodium excluded"
+    },
+    {
+      "case": "endocrinology",
+      "key": "k",
+      "parameter": "Potassium",
+      "unit": "mmol/L",
+      "published_bounds": [
+        3.9,
+        5.5
+      ],
+      "sampling_bounds": [
+        5.2,
+        5.5
+      ],
+      "scale": 10,
+      "synthetic_value": 5.5,
+      "source_observations": {
+        "E1": 4.8,
+        "E2": 5.5,
+        "E3": 5.5,
+        "E4": 5.2,
+        "E5": 3.9
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "endocrinology",
+      "key": "cortisol",
+      "parameter": "Morning cortisol",
+      "unit": "ug/dL",
+      "published_bounds": [
+        1.0,
+        6.2
+      ],
+      "sampling_bounds": [
+        1.0,
+        3.0
+      ],
+      "scale": 10,
+      "synthetic_value": 1.8,
+      "source_observations": {
+        "E1": 6.2,
+        "E4": 1.0
+      },
+      "scope": "Morning diagnostic values only; assay platforms not harmonized; not a diagnostic cutoff"
+    },
+    {
+      "case": "endocrinology",
+      "key": "acth",
+      "parameter": "ACTH",
+      "unit": "pg/mL",
+      "published_bounds": [
+        1140,
+        1408
+      ],
+      "sampling_bounds": [
+        1140,
+        1408
+      ],
+      "scale": 1,
+      "synthetic_value": 1177,
+      "source_observations": {
+        "E2": 1408,
+        "E3": 1140
+      },
+      "scope": "Pretreatment basal values; collection clock time not standardized; E1 and E4 units not pooled"
+    },
+    {
+      "case": "endocrinology",
+      "key": "creatinine",
+      "parameter": "Creatinine",
+      "unit": "mg/dL",
+      "published_bounds": [
+        0.91,
+        2.22
+      ],
+      "sampling_bounds": [
+        1.15,
+        1.8
+      ],
+      "scale": 100,
+      "synthetic_value": 1.8,
+      "source_observations": {
+        "E2": 2.22,
+        "E3": 1.0,
+        "E5": 0.91
+      },
+      "scope": "Acute presentation; no synthetic baseline, so AKI is not asserted"
+    },
+    {
+      "case": "endocrinology",
+      "key": "sbp",
+      "parameter": "Systolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        75,
+        103
+      ],
+      "sampling_bounds": [
+        80,
+        95
+      ],
+      "scale": 1,
+      "synthetic_value": 80,
+      "source_observations": {
+        "E1": 103,
+        "E4": 80,
+        "E5": 75
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "endocrinology",
+      "key": "dbp",
+      "parameter": "Diastolic BP",
+      "unit": "mmHg",
+      "published_bounds": [
+        48,
+        63
+      ],
+      "sampling_bounds": [
+        50,
+        60
+      ],
+      "scale": 1,
+      "synthetic_value": 51,
+      "source_observations": {
+        "E1": 63,
+        "E4": 50,
+        "E5": 48
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "endocrinology",
+      "key": "pulse",
+      "parameter": "Pulse",
+      "unit": "/min",
+      "published_bounds": [
+        46,
+        90
+      ],
+      "sampling_bounds": [
+        75,
+        90
+      ],
+      "scale": 1,
+      "synthetic_value": 81,
+      "source_observations": {
+        "E1": 79,
+        "E4": 90,
+        "E5": 46
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "lipase_multiple_uln",
+      "parameter": "Lipase divided by source ULN",
+      "unit": "xULN",
+      "published_bounds": [
+        11.228070175438596,
+        107.63333333333334
+      ],
+      "sampling_bounds": [
+        15,
+        40
+      ],
+      "scale": 10,
+      "synthetic_value": 25.1,
+      "source_observations": {
+        "G2": 11.228070175438596,
+        "G3": 107.63333333333334
+      },
+      "scope": "Synthetic lab ULN60U/L, taken from G3; normalized values reduce but do not remove assay variation"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "alt",
+      "parameter": "ALT",
+      "unit": "U/L",
+      "published_bounds": [
+        39,
+        607
+      ],
+      "sampling_bounds": [
+        180,
+        450
+      ],
+      "scale": 1,
+      "synthetic_value": 347,
+      "source_observations": {
+        "G1_first_episode": 607,
+        "G1_recurrence": 457,
+        "G2": 39,
+        "G3": 314,
+        "G4": 92
+      },
+      "scope": "Acute presentation episodes; first and recurrent episodes explicitly separated"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "ast",
+      "parameter": "AST",
+      "unit": "U/L",
+      "published_bounds": [
+        36,
+        577
+      ],
+      "sampling_bounds": [
+        100,
+        350
+      ],
+      "scale": 1,
+      "synthetic_value": 151,
+      "source_observations": {
+        "G1_first_episode": 532,
+        "G1_recurrence": 577,
+        "G2": 36,
+        "G3": 268,
+        "G4": 146
+      },
+      "scope": "Acute presentation"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "alp",
+      "parameter": "ALP",
+      "unit": "U/L",
+      "published_bounds": [
+        160,
+        370
+      ],
+      "sampling_bounds": [
+        170,
+        300
+      ],
+      "scale": 1,
+      "synthetic_value": 217,
+      "source_observations": {
+        "G1": 187,
+        "G2": 160,
+        "G3": 370
+      },
+      "scope": "G4 omitted because displayed unit unspecified"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "bilirubin",
+      "parameter": "Total bilirubin",
+      "unit": "mg/dL",
+      "published_bounds": [
+        0.5263157894736842,
+        8.0
+      ],
+      "sampling_bounds": [
+        2.5,
+        4.0
+      ],
+      "scale": 10,
+      "synthetic_value": 2.7,
+      "source_observations": {
+        "G1": 1.5,
+        "G2": 0.5263157894736842,
+        "G3": 8.0,
+        "G4": 0.7017543859649122
+      },
+      "scope": "umol/L divided by17.1; keep unrounded lower bound for validation"
+    },
+    {
+      "case": "gastroenterology",
+      "key": "cbd",
+      "parameter": "Ultrasound CBD diameter",
+      "unit": "mm",
+      "published_bounds": [
+        5,
+        12
+      ],
+      "sampling_bounds": [
+        7.5,
+        10
+      ],
+      "scale": 10,
+      "synthetic_value": 8.1,
+      "source_observations": {
+        "G1_first_episode": 12,
+        "G3": 5,
+        "G4": 7.4
+      },
+      "scope": "Ultrasound measures; G1 MRI9mm not pooled as an ultrasound observation"
+    }
+  ],
+  "derived_parameters": [
+    {
+      "case": "gastroenterology",
+      "parameter": "Lipase U/L",
+      "value": 1506,
+      "formula": "25.1 x 60",
+      "scope": "Assumed synthetic laboratory ULN60 U/L is explicit; not an assertion of assay equivalence"
+    }
+  ],
+  "case_report_sources": [
+    {
+      "id": "C1",
+      "authors": "Tin S, Lim W, Humayun A, Galligan S",
+      "title": "A Rare Case of Takotsubo Cardiomyopathy in a Patient With No Identifiable Emotional or Physical Stressors",
+      "journal": "Cureus",
+      "year": 2021,
+      "citation": "Cureus. 2021;13(8):e17281",
+      "doi": "10.7759/cureus.17281",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448168/",
+      "type": "Single-patient case report",
+      "measurements": {
+        "age_years": 76,
+        "initial_sbp_mmHg": 164,
+        "initial_dbp_mmHg": 99,
+        "initial_hr_per_min": 70,
+        "initial_spo2_room_air_percent": 98,
+        "initial_qtc_ms": 564,
+        "initial_lvef_percent_interval": [
+          30,
+          35
+        ]
+      },
+      "features": "Chest discomfort without identified precipitating stress; apical, anterior and inferior akinesia with hyperdynamic base; no obstructive coronary disease.",
+      "exclusions": "Troponin values lack units in the case narrative; do not pool or use as numeric synthetic bounds."
+    },
+    {
+      "id": "C2",
+      "authors": "Bader M, Mubarak M, Ali S, Hasan Z, Alsudairy N",
+      "title": "A Case of Takotsubo Cardiomyopathy in a 65-Year-Old Woman Triggered by Emotional Stress",
+      "journal": "Cureus",
+      "year": 2024,
+      "citation": "Cureus. 2024;16(11):e73533",
+      "doi": "10.7759/cureus.73533",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11638468/",
+      "type": "Single-patient case report",
+      "measurements": {
+        "age_years": 65,
+        "initial_sbp_mmHg": 150,
+        "initial_dbp_mmHg": 85,
+        "initial_hr_per_min": 92,
+        "initial_rr_per_min": 20,
+        "initial_spo2_room_air_percent": 95,
+        "initial_lvef_percent": 45,
+        "initial_wbc_per_uL": 10500,
+        "initial_troponin_I_ng_per_mL": 0.09,
+        "troponin_I_reference_upper_ng_per_mL": 0.04,
+        "initial_bnp_pg_per_mL": 380,
+        "day4_lvef_percent": 50,
+        "one_month_lvef_percent": 60
+      },
+      "features": "Acute chest tightness and breathlessness after family-related stress; anterior ST elevation, apical ballooning, preserved basal contraction and unobstructed coronary arteries.",
+      "exclusions": "No numeric initial QTc reported. Troponin I and BNP are single-source observations, not multi-case intervals."
+    },
+    {
+      "id": "C3",
+      "authors": "Gürol T",
+      "title": "Management of Takotsubo cardiomyopathy before non-cardiac surgery: A case report",
+      "journal": "Turkish Journal of Thoracic and Cardiovascular Surgery",
+      "year": 2021,
+      "citation": "Turk Gogus Kalp Damar Cerrahisi Derg. 2021;29(2):271–274",
+      "doi": "10.5606/tgkdc.dergisi.2021.21660",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8167458/",
+      "type": "Single-patient case report",
+      "measurements": {
+        "age_years": 78,
+        "initial_sbp_mmHg": 140,
+        "initial_dbp_mmHg": 90,
+        "initial_hr_per_min": 100,
+        "initial_lvef_percent": 35,
+        "day2_qtc_ms": 600,
+        "day5_lvef_percent": 55,
+        "initial_troponin_pg_per_mL": 2102,
+        "initial_ckmb_U_per_L": 36.3
+      },
+      "features": "Chest pain and breathlessness during admission for femoral fracture; basal crackles; transient apical/anterior dysfunction and subsequent recovery.",
+      "exclusions": "Day-2 QTc is not a presentation measurement; troponin analyte/platform unspecified. Do not reproduce the case's medication regimen as a general recommendation."
+    },
+    {
+      "id": "C4",
+      "authors": "Ilhan E, Gurkan U, Yilmaz HY, Guvenc TS, Canga Y, Bolca O",
+      "title": "Takotsubo cardiomyopathy resembling acute high lateral myocardial infarction",
+      "journal": "Annals of Saudi Medicine",
+      "year": 2012,
+      "citation": "Ann Saudi Med. 2012;32(4):424–426",
+      "doi": "10.5144/0256-4947.2012.424",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081026/",
+      "type": "Single-patient case report",
+      "measurements": {
+        "age_years": 65,
+        "initial_sbp_mmHg": 130,
+        "initial_dbp_mmHg": 80,
+        "initial_hr_per_min": 79,
+        "initial_qtc_ms": 464,
+        "initial_lvef_percent_interval": [
+          20,
+          25
+        ],
+        "initial_lvedp_mmHg": 10,
+        "two_week_lvef_percent_interval": [
+          60,
+          65
+        ],
+        "two_week_qtc_ms": 436,
+        "fasting_glucose_mg_per_dL": 98,
+        "ldl_mg_per_dL": 102,
+        "hdl_mg_per_dL": 50,
+        "vldl_mg_per_dL": 18,
+        "triglycerides_mg_per_dL": 90
+      },
+      "features": "Chest symptoms after bereavement; high-lateral ST elevation; apical ballooning without obstructive culprit disease; ventricular recovery on interval imaging.",
+      "exclusions": "Article prints peak troponin I as 4.97 ng/dL with reference 0–0.06 ng/dL; atypical reported unit is retained as an uncertainty and excluded from pooling."
+    },
+    {
+      "id": "C5",
+      "authors": "Ghobrial M, Karan A, Omar M, Velarde G",
+      "title": "The Stressed Heart: A Case Report of Takotsubo Cardiomyopathy in a Patient With Known Coronary Artery Disease",
+      "journal": "Cureus",
+      "year": 2023,
+      "citation": "Cureus. 2023;15(3):e36277",
+      "doi": "10.7759/cureus.36277",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10106009/",
+      "type": "Single-patient case report",
+      "measurements": {
+        "age_years": 65,
+        "initial_sbp_mmHg": 191,
+        "initial_dbp_mmHg": 126,
+        "initial_hr_per_min": 87,
+        "initial_spo2_room_air_percent": 98,
+        "initial_temperature_F": 97.7,
+        "initial_lvef_percent_interval": [
+          30,
+          35
+        ],
+        "hour26_qtc_ms": 584,
+        "zero_hour_hs_troponin_ng_per_L": 63,
+        "one_hour_hs_troponin_ng_per_L": 152,
+        "hs_troponin_reference_upper_ng_per_L": 14,
+        "initial_ntprobnp_pg_per_mL": 5676
+      },
+      "features": "Chest pain after psychosocial stress in a patient with prior LAD stenting; transient mid/apical dysfunction, evolving T-wave inversion, and patent coronary stent.",
+      "exclusions": "Initial measured pulse was 87/min but ECG rate 102/min; use 87 for the initial-vitals pool. High-sensitivity troponin I/T/platform unspecified. BNP and NT-proBNP cannot be combined."
+    },
+    {
+      "id": "P1",
+      "authors": "Alhatou A, Farooq Z, Ahmed F, Scott R",
+      "title": "A Case of Large Bilateral Pulmonary Embolism Presenting Only With Dyspnea in a Primary Care Clinic",
+      "year": 2026,
+      "journal": "Cureus",
+      "citation": "18(9):e115654",
+      "doi": "10.7759/cureus.115654",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13632665/",
+      "observations": {
+        "age_y": 77,
+        "sex": "female",
+        "presentation_hr_bpm": 109,
+        "presentation_sbp_mmhg": 122,
+        "presentation_dbp_mmhg": 81,
+        "presentation_rr_per_min": 20,
+        "presentation_spo2_room_air_pct": 96,
+        "presentation_wbc_10e9_L": 12.8,
+        "initial_high_sensitivity_troponin_ng_L": 165,
+        "repeat_high_sensitivity_troponin_ng_L": 189,
+        "presentation_bnp_pg_ml": 138,
+        "day2_lvef_pct_range": [
+          55,
+          60
+        ],
+        "day2_rvsp_mmhg": 41.4
+      },
+      "features": "Primary-care isolated dyspnea; bilateral central emboli and CT right-heart strain; left posterior tibial DVT; remained normotensive.",
+      "caveats": "Troponin subtype/platform not specified. Echo was two days after presentation. RVSP is not pooled with PASP; BNP is not pooled with pro-BNP."
+    },
+    {
+      "id": "P2",
+      "authors": "Gallinoro E, Papa AA, Rago A, et al.",
+      "title": "Myotonic dystrophy type 1 and pulmonary embolism: successful thrombus resolution with dabigatran etexilate therapy",
+      "year": 2018,
+      "journal": "Acta Myologica",
+      "citation": "37(3):227-231",
+      "doi": null,
+      "pmid": "30838353",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6390112/",
+      "accessible_full_text_url": "https://old.actamyologica.it/wp-content/uploads/2019/01/Riv_Acta_myol_3_2018.pdf",
+      "observations": {
+        "age_y": 62,
+        "sex": "female",
+        "presentation_hr_bpm": 124,
+        "presentation_sbp_mmhg": 110,
+        "presentation_dbp_mmhg": 60,
+        "presentation_rr_per_min": 23,
+        "presentation_spo2_room_air_pct": 85,
+        "acute_tapse_mm": 14,
+        "acute_pasp_mmhg": 60
+      },
+      "features": "Progressive dyspnea after mobility restriction from knee pain; saddle embolus; preserved LV function, McConnell sign, RV dysfunction; no hemodynamic instability.",
+      "caveats": "Underlying myotonic dystrophy is source context, not a required synthetic comorbidity. D-dimer and troponin described elevated without numeric values."
+    },
+    {
+      "id": "P3",
+      "authors": "Zelfani S, Manai H, Laabidi S, Wahabi A, Akeri S, Daghfous M",
+      "title": "Pulmonary embolism mimicking acute myocardial infarction: a case report and review of literature",
+      "year": 2019,
+      "journal": "Pan African Medical Journal",
+      "citation": "33:275",
+      "doi": "10.11604/pamj.2019.33.275.18517",
+      "url": "https://www.panafrican-med-journal.com/content/article/33/275/full/",
+      "accessible_full_text_url": "https://www.panafrican-med-journal.com/content/article/33/275/pdf/275.pdf",
+      "observations": {
+        "age_y": 37,
+        "sex": "female",
+        "presentation_hr_bpm": 110,
+        "presentation_sbp_mmhg": 100,
+        "presentation_dbp_mmhg": 65,
+        "presentation_rr_per_min": 20,
+        "presentation_spo2_room_air_pct": 95,
+        "presentation_temperature_C": 37,
+        "acute_unspecified_pulmonary_arterial_pressure_mmhg": 60
+      },
+      "features": "Acute chest pain; transient anterior ST elevation then RBBB; normal coronary arteries; proximal bilateral PE, RV dilation and paradoxical septum; protein C deficiency identified.",
+      "caveats": "Reported pulmonary arterial pressure type is unspecified, so do not pool as PASP. Source includes literature review but contains its own original case report."
+    },
+    {
+      "id": "P4",
+      "authors": "Abdulsalam MA, Elganainy MN, Abdulsalam AJ",
+      "title": "Pulmonary embolism causing atrial fibrillation with slow ventricular response: a case report",
+      "year": 2019,
+      "journal": "BMC Cardiovascular Disorders",
+      "citation": "19:101",
+      "doi": "10.1186/s12872-019-1081-8",
+      "url": "https://link.springer.com/article/10.1186/s12872-019-1081-8",
+      "observations": {
+        "age_y": 78,
+        "sex": "female",
+        "presentation_hr_bpm": 135,
+        "presentation_sbp_mmhg": 116,
+        "presentation_dbp_mmhg": 78,
+        "presentation_rr_per_min": 30,
+        "presentation_spo2_unspecified_oxygen_pct": 88,
+        "presentation_room_air_pH": 7.44,
+        "presentation_room_air_paco2_mmhg": 33.9,
+        "presentation_room_air_pao2_mmhg": 72.9,
+        "acute_tapse_mm": 15,
+        "acute_pasp_mmhg": 50,
+        "acute_rv_basal_diameter_mm": 50
+      },
+      "features": "Dyspnea in a bedbound patient; bilateral main pulmonary artery filling defects; RV dysfunction and McConnell sign; atrial fibrillation with slow response developed later.",
+      "caveats": "TAPSE 1.5 cm converted to 15 mm; PASP and TAPSE approximate. Echo was reported after later arrhythmia, still during acute PE. Pulse oximetry oxygen status unspecified; only ABG explicitly room air. D-dimer unit ng/dL and censored result excluded."
+    },
+    {
+      "id": "P5",
+      "authors": "Menichetti M, Rosso S, Menegatti E, Pazzaglia M",
+      "title": "Use of rivaroxaban in an elderly patient with intermediate-low early mortality risk due to pulmonary embolism: a case report",
+      "year": 2015,
+      "journal": "Journal of Medical Case Reports",
+      "citation": "9:274",
+      "doi": "10.1186/s13256-015-0758-6",
+      "url": "https://link.springer.com/article/10.1186/s13256-015-0758-6",
+      "accessible_full_text_url": "https://link.springer.com/content/pdf/10.1186/s13256-015-0758-6.pdf",
+      "observations": {
+        "age_y": 80,
+        "sex": "male",
+        "presentation_hr_bpm": 100,
+        "presentation_sbp_mmhg": 130,
+        "presentation_dbp_mmhg": 80,
+        "presentation_rr_per_min": 24,
+        "presentation_spo2_room_air_pct": 90,
+        "presentation_temperature_C": 36,
+        "presentation_room_air_pao2_mmhg": 68.9,
+        "presentation_creatinine_mg_dl": 1.53
+      },
+      "features": "Isolated progressive dyspnea; normal chest radiograph; bilateral PE with RV dilation, hypokinesis and septal flattening; normotensive.",
+      "caveats": "Do not copy historical risk label automatically. D-dimer units anomalous; troponin narrative/table mismatch; later PaO2 136.4 on stated room air physiologically questionable. These excluded. Day5 TAPSE26/PASP30 are recovery data, excluded from acute bounds."
+    },
+    {
+      "id": "N1",
+      "authors": "Rajdev K, Victor N, Buckholtz ES, Hariharan P, Saeed MA, Hershberger DM, Bista S",
+      "title": "A Case of Guillain-Barre Syndrome Associated With COVID-19",
+      "year": 2020,
+      "journal": "Journal of Investigative Medicine High Impact Case Reports",
+      "citation": "2020;8:2324709620961198",
+      "doi": "10.1177/2324709620961198",
+      "url": "https://journals.sagepub.com/doi/10.1177/2324709620961198",
+      "alternative_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545753/",
+      "patient_age_years": 36,
+      "patient_sex": "male",
+      "timing": "Diagnostic CSF at second admission for ascending weakness, before IVIG; four days after onset of paresthesias and approximately two days of progressive weakness.",
+      "measurements": {
+        "csf_protein_mg_dL": 117,
+        "csf_wbc_cells_uL": 1,
+        "csf_glucose_mg_dL": 66,
+        "serum_sodium_mmol_L": 122,
+        "lower_extremity_mrc_grade": 3,
+        "upper_extremity_mrc_grade": 4
+      },
+      "clinical_contribution": "Ascending weakness, leg areflexia, CSF albuminocytologic dissociation, normal brain/cervical MRI, demyelinating conduction block with sural sparing. Later bulbar and respiratory decline motivates inpatient monitoring.",
+      "excluded_values": "NIF -15 cm H2O on day 6 and -41 at extubation are different treatment phases, so do not pool as admission bounds. Do not copy apparent IVIG unit typo 0.4 mg/kg/day or B12 unit discrepancy from this report."
+    },
+    {
+      "id": "N2",
+      "authors": "Bhusal A, Shrestha A, Muskan V, Bhattarai S, Subedi P, Yadav AK",
+      "title": "Postpartum Guillain-Barre syndrome: a case report",
+      "year": 2023,
+      "journal": "Annals of Medicine and Surgery (London)",
+      "citation": "2023;85(2):191-194",
+      "doi": "10.1097/MS9.0000000000000142",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9949862/",
+      "patient_age_years": 27,
+      "patient_sex": "female",
+      "timing": "Baseline diagnostic evaluation at admission on postpartum day 20, symptoms reported for approximately 20 days; prior to IVIG.",
+      "measurements": {
+        "csf_protein_mg_dL": 398,
+        "csf_wbc_cells_uL": 0,
+        "csf_rbc_cells_uL": 0,
+        "csf_glucose_mg_dL": 55,
+        "serum_glucose_mg_dL": 93,
+        "serum_sodium_mmol_L": 147,
+        "serum_potassium_mmol_L": 4.6,
+        "serum_creatinine_mg_dL": 0.4,
+        "hemoglobin_g_dL": 10.1,
+        "blood_wbc_cells_uL": 8000,
+        "platelets_cells_uL": 357000,
+        "upper_extremity_mrc_grade": 3,
+        "lower_extremity_mrc_grade": 3
+      },
+      "clinical_contribution": "Ascending flaccid weakness and reduced reflexes with high CSF protein despite absent CSF cells, supportive of the GBS phenotype. Demographic and postpartum trigger need not be imported into the composite.",
+      "caution": "Report incorrectly labels GBS a central nervous system disease in introductory wording; do not repeat. Use its primary patient measurements only. A late diagnostic sample is not an admission-day-one biological range."
+    },
+    {
+      "id": "N3",
+      "authors": "Becker H, Khoshaba ER, Ansell DA",
+      "title": "Atypical Guillain-Barre Syndrome in a Young Adult: Diagnostic Challenges and Lessons Learned",
+      "year": 2025,
+      "journal": "Cureus",
+      "citation": "2025;17(4):e82731",
+      "doi": "10.7759/cureus.82731",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12094781/",
+      "patient_age_years": 18,
+      "patient_sex": "female",
+      "timing": "Initial diagnostic lumbar puncture during hospitalization after at least one week of sensory-predominant symptoms; no preceding IVIG described in displayed diagnostic sequence.",
+      "measurements": {
+        "csf_protein_mg_dL": 103.7,
+        "csf_glucose_mg_dL": 89,
+        "csf_wbc_raw": 3,
+        "csf_rbc_raw": 1,
+        "initial_limb_mrc_grade": 5
+      },
+      "clinical_contribution": "Areflexia can emerge after an initially equivocal examination. Brain and entire spine MRI were normal; electrodiagnostics showed prolonged motor distal latencies and reduced amplitudes.",
+      "caution": "CSF table omits WBC/RBC units, so these raw counts are not needed for formal bounds. CSF glucose 89 mg/dL is above the local reference range; avoid sampling it into a normoglycemic composite without a compatible paired serum glucose. Numeric nerve conduction values should not be pooled across nerves, sides, distances and timepoints."
+    },
+    {
+      "id": "N4",
+      "authors": "Khin NE, Win TSY, Tun Myat LL",
+      "title": "The Diagnostic Puzzle of Guillain-Barre Syndrome Following a Viral Prodrome: A Case Report Highlighting the Role of CSF and Electrophysiology",
+      "year": 2025,
+      "journal": "Cureus",
+      "citation": "2025;17(10):e94252",
+      "doi": "10.7759/cureus.94252",
+      "url": "https://assets.cureus.com/uploads/case_report/pdf/407024/20251109-74527-bculjj.pdf",
+      "alternative_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12596433/",
+      "patient_age_years": 69,
+      "patient_sex": "male",
+      "timing": "CSF on hospital day 5, approximately day 10 of weakness, before IVIG started immediately after CSF results. NCS occurred day 11 after treatment initiation and is qualitative support only.",
+      "measurements": {
+        "csf_protein_reported_mg_L": 2367,
+        "csf_protein_mg_dL": 236.7,
+        "csf_wbc_cells_uL": 4,
+        "csf_rbc_cells_uL": 15,
+        "creatine_kinase_U_L": 272,
+        "upper_extremity_mrc_grade": 3,
+        "lower_extremity_mrc_grade": 2
+      },
+      "clinical_contribution": "Post-viral symmetrical weakness, global areflexia, preserved cranial nerves and sensation, no independent walking, normal structural imaging, albuminocytologic dissociation. IVIG initiated before electrodiagnostic confirmation.",
+      "caution": "Reported MRC sum of 22/60 is inconsistent with bilateral muscle grades listed; do not use the sum. CK is only one selected-report observation, not a between-report range."
+    },
+    {
+      "id": "N5",
+      "authors": "Albawaliz A, Abdallah D, Seehra GK, Elkafrawy A, Al-Shyoukh A",
+      "title": "Asymmetric Lower Extremity Involvement and Facial Palsy: An Atypical Case of Guillain-Barre Syndrome",
+      "year": 2020,
+      "journal": "Cureus",
+      "citation": "2020;12(6):e8912",
+      "doi": "10.7759/cureus.8912",
+      "url": "https://assets.cureus.com/uploads/case_report/pdf/34145/1612430469-1612430464-20210204-18590-jo43xk.pdf",
+      "alternative_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7389875/",
+      "patient_age_years": 53,
+      "patient_sex": "female",
+      "timing": "Diagnostic LP same day as neurologic evaluation, after facial symptoms began on hospital day 2; IVIG given after LP.",
+      "measurements": {
+        "csf_protein_mg_dL": 93,
+        "csf_wbc_cells_uL": 0,
+        "csf_rbc_cells_uL": 0,
+        "limb_mrc_grade": 5
+      },
+      "clinical_contribution": "Albuminocytologic dissociation can support an atypical GBS phenotype. Facial diplegia and asymmetric reflex loss are optional features, not required in a typical composite. Respiratory mechanics monitored despite normal initial measurements.",
+      "caution": "CSF cell counts were stated absent, without numeric denominator; zero is unit-invariant. Numeric FVC/NIF values were not reported and must not be invented as source data."
+    },
+    {
+      "id": "E1",
+      "authors": "Shanthosh Kumar S, Nagesh VK, Hunter J, Sange I",
+      "title": "A Case of Severe Hyponatremia in a Patient With Primary Adrenal Insufficiency",
+      "journal": "Cureus",
+      "year": 2021,
+      "citation": "13(9):e17946",
+      "doi": "10.7759/cureus.17946",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514201/",
+      "measurements": {
+        "sodium_mmol_L": 109,
+        "potassium_mmol_L": 4.8,
+        "morning_cortisol_ug_dL": 6.2,
+        "presentation_sbp_mmHg": 103,
+        "presentation_dbp_mmHg": 63,
+        "presentation_hr_min": 79
+      },
+      "contribution": "Chronic constitutional symptoms, salt craving and severe hyponatremia. Morning cortisol and pretreatment electrolytes contribute numerical bounds.",
+      "exclusions": "Reported ACTH unit pg/dL is atypical and is not corrected or pooled. Do not copy the report's fluid-restriction approach into a hypovolemic adrenal-crisis scenario."
+    },
+    {
+      "id": "E2",
+      "authors": "Nascimento J et al.",
+      "title": "Challenges in Diagnosing Addison's Disease: A Case Report",
+      "journal": "Cureus",
+      "year": 2024,
+      "citation": "16(9):e70178",
+      "doi": "10.7759/cureus.70178",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11506810/",
+      "measurements": {
+        "sodium_mmol_L": 130,
+        "potassium_mmol_L": 5.5,
+        "cortisol_ug_dL_time_unspecified": 1.4,
+        "ACTH_pg_mL": 1408,
+        "creatinine_mg_dL": 2.22
+      },
+      "contribution": "Hyperpigmentation, vomiting and renal dysfunction; supplies sodium, potassium, ACTH and creatinine bounds.",
+      "exclusions": "Cortisol sampling time unspecified; omitted from morning-cortisol pooling. Ambiguous CBC unit labels and unrelated historical descriptions not imported."
+    },
+    {
+      "id": "E3",
+      "authors": "Mosca AM, Barbosa M, Araujo R, Santos MJ",
+      "title": "Addison's Disease: A Diagnosis Easy to Overlook",
+      "journal": "Cureus",
+      "year": 2021,
+      "citation": "13(2):e13364",
+      "doi": "10.7759/cureus.13364",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7970155/",
+      "measurements": {
+        "sodium_mmol_L": 125,
+        "potassium_mmol_L": 5.5,
+        "basal_cortisol_ug_dL_time_unspecified": 4.1,
+        "ACTH_pg_mL": 1140,
+        "creatinine_mg_dL": 1.0
+      },
+      "contribution": "Skin and mucosal pigmentation with constitutional symptoms, low cortisol and elevated ACTH. Supplies lower ACTH endpoint.",
+      "exclusions": "This published patient was not in adrenal crisis. Its diagnostic endocrine measurements are used without importing the original severity or claiming identical collection timing."
+    },
+    {
+      "id": "E4",
+      "authors": "Aynaou H, Salhi H, El Ouahabi H",
+      "title": "A Case of Acute Adrenal Insufficiency: A Rare but Possible Cause of Hypercalcemia",
+      "journal": "Cureus",
+      "year": 2022,
+      "citation": "14(5):e24752",
+      "doi": "10.7759/cureus.24752",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9166667/",
+      "alternative_url": "https://assets.cureus.com/uploads/case_report/pdf/95892/20220604-9766-ufpiw7.pdf",
+      "measurements": {
+        "potassium_mmol_L": 5.2,
+        "morning_8h_cortisol_ug_dL": 1.0,
+        "ACTH_pmol_L_not_pooled": 186.6,
+        "presentation_sbp_mmHg": 80,
+        "presentation_dbp_mmHg": 50,
+        "presentation_hr_min": 90
+      },
+      "contribution": "Hypotension, vomiting and autoimmune primary adrenal insufficiency; supplies low morning cortisol and a potassium observation.",
+      "exclusions": "Sodium differs between narrative (126) and table (129), so neither contributes bounds. ACTH uses a different unit and is excluded from the pg/mL pool. Source hypercalcemia and thyroid disease are not added to the composite."
+    },
+    {
+      "id": "E5",
+      "authors": "Itteera MR, Gutierrez M, Patel KH",
+      "title": "Addisonian Crisis in a 39-Year-Old Woman With Primary Adrenal Insufficiency",
+      "journal": "Cureus",
+      "year": 2026,
+      "citation": "18(2):e103607",
+      "doi": "10.7759/cureus.103607",
+      "url": "https://assets.cureus.com/uploads/case_report/pdf/460709/20260317-163200-lyce7k.pdf",
+      "measurements": {
+        "sodium_mmol_L": 125,
+        "potassium_mmol_L": 3.9,
+        "creatinine_mg_dL": 0.91,
+        "presentation_sbp_mmHg": 75,
+        "presentation_dbp_mmHg": 48,
+        "presentation_hr_min": 46
+      },
+      "contribution": "Vomiting-associated adrenal crisis; demonstrates that crisis need not include tachycardia or hyperkalemia. Supplies BP and creatinine lower endpoints.",
+      "exclusions": "No cortisol was measured; no cortisol endpoint is invented. Prior treated disease differs from the new diagnosis constructed here. Medication-dose anomalies outside adrenal replacement are not imported."
+    },
+    {
+      "id": "G1",
+      "authors": null,
+      "title": "Gallstone Pancreatitis Post Laparoscopic Cholecystectomy: A Case Report",
+      "journal": "Cureus",
+      "year": 2023,
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309077/",
+      "measurements": {
+        "first_acute_episode_ALT_U_L": 607,
+        "first_acute_episode_AST_U_L": 532,
+        "first_episode_US_CBD_mm": 12,
+        "first_episode_MRI_CBD_mm": 9,
+        "recurrent_acute_episode_ALT_U_L": 457,
+        "recurrent_acute_episode_AST_U_L": 577,
+        "recurrent_acute_episode_ALP_U_L": 187,
+        "recurrent_acute_episode_total_bilirubin_mg_dL": 1.5,
+        "lipase_reported": ">1200 U/L; ULN160"
+      },
+      "contribution": "Acute biliary biochemical profile and limitations of negative CT/MRCP for small duct stones; contributes liver-enzyme and ultrasound CBD bounds.",
+      "exclusions": "Censored lipase is not treated as an exact endpoint. Initial and recurrent episode values remain explicitly labeled. Post-cholecystectomy status is not imported into the synthetic patient."
+    },
+    {
+      "id": "G2",
+      "authors": "Lippey JF, Yong TL",
+      "title": "Chyle leak following biliary pancreatitis",
+      "journal": "Journal of Surgical Case Reports",
+      "year": 2014,
+      "citation": "2014(7):rju052",
+      "doi": "10.1093/jscr/rju052",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107321/",
+      "measurements": {
+        "initial_lipase_U_L": 640,
+        "lipase_ULN_U_L": 57,
+        "initial_total_bilirubin_umol_L": 9,
+        "initial_total_bilirubin_mg_dL_converted": 0.5263157894736842,
+        "initial_ALT_U_L": 39,
+        "initial_AST_U_L": 36,
+        "initial_ALP_U_L": 160
+      },
+      "contribution": "Initial gallstone-associated pancreatitis presentation supplies exact lipase/ULN and low liver-enzyme endpoints. Later chyle leak is not included in the synthetic case.",
+      "exclusions": "Only initial presentation laboratory values used; later complication/treatment data do not enter bounds."
+    },
+    {
+      "id": "G3",
+      "authors": "Rojas-Salazar YL, Gomez-Montanez E, Rojas-Salazar JG",
+      "title": "Diagnosis of acute biliary pancreatitis in the absence of imaging findings",
+      "journal": "Anales Medicos ABC",
+      "year": 2025,
+      "citation": "70(Supl 1):33-37",
+      "doi": "10.24875/AMH.25000013",
+      "url": "https://analesmedicosabc.com/en/2025-en/diagnosis-of-acute-biliary-pancreatitis-in-the-absence-of-imaging-findings/",
+      "measurements": {
+        "lipase_U_L": 6458,
+        "lipase_ULN_U_L": 60,
+        "total_bilirubin_mg_dL": 8.0,
+        "ALT_U_L": 314,
+        "AST_U_L": 268,
+        "ALP_U_L": 370,
+        "ultrasound_CBD_mm": 5
+      },
+      "contribution": "Clinical/biochemical acute pancreatitis with suspected biliary origin supplies lipase ratio, bilirubin, ALP and CBD endpoints.",
+      "exclusions": "Biliary origin was suspected, not directly established by a visible stone. Its biochemical observations are used with that uncertainty. Its severity label and aggressive-hydration prose are not adopted."
+    },
+    {
+      "id": "G4",
+      "authors": "Yahng JMJ, Pham T",
+      "title": "The tales of two neighbours: when cholecystitis does not preclude pancreatitis",
+      "journal": "Journal of Surgical Case Reports",
+      "year": 2019,
+      "citation": "2019(2):rjz019",
+      "doi": "10.1093/jscr/rjz019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368135/",
+      "measurements": {
+        "total_bilirubin_umol_L": 12,
+        "total_bilirubin_mg_dL_converted": 0.7017543859649122,
+        "ALT_U_L": 92,
+        "AST_U_L": 146,
+        "US_CBD_mm": 7.4,
+        "blood_WBC_10e9_L": 12.6
+      },
+      "contribution": "Gallstones with pancreatic fat stranding and no necrosis; adds imaging phenotype, CBD and liver-enzyme observations.",
+      "exclusions": "Lipase 13000 and ALP89 were printed without explicit units in the displayed narrative and are not pooled. Concurrent cholecystitis is not added to the synthetic case."
+    },
+    {
+      "id": "G5",
+      "authors": "Mehmood H, Khan NAJ, Farooq U, Kamal KR",
+      "title": "Recurrent Acute Gallstone Pancreatitis 10 Years after Cholecystectomy, a Rare Case Report",
+      "journal": "American Journal of Medical Case Reports",
+      "year": 2017,
+      "citation": "5(10):267-269",
+      "doi": "10.12691/ajmcr-5-10-5",
+      "url": "https://pubs.sciepub.com/ajmcr/5/10/5/index.html",
+      "measurements": {
+        "ERCP_CBD_stone_diameter_mm_interval": [
+          2,
+          4
+        ]
+      },
+      "contribution": "Small duct stones found at ERCP despite unrevealing CT support keeping a passed or retained small stone in the differential.",
+      "exclusions": "Lipase/amylase numbers differ between abstract and case narrative, so they do not define numerical bounds. CA19-9 testing and remote cholecystectomy are not added to the composite."
+    }
+  ],
+  "management_sources_not_counted_in_25": [
+    {
+      "id": "M1",
+      "title": "International Expert Consensus Document on Takotsubo Syndrome (Part II): Diagnostic Workup, Outcome, and Management",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991205/",
+      "purpose": "Acute TTS evaluation, QT precautions, supportive treatment and follow-up; consensus rather than comparative trial evidence."
+    },
+    {
+      "id": "M2",
+      "title": "2026 Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+      "year": 2026,
+      "doi": "10.1016/j.jacc.2025.11.005",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+      "official_summary": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/top-things-to-know",
+      "purpose": "Admission, anticoagulation, severity assessment and escalation."
+    },
+    {
+      "id": "M3",
+      "title": "European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barre syndrome",
+      "year": 2023,
+      "doi": "10.1111/ene.16073",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073",
+      "purpose": "IVIG/plasma exchange and respiratory, bulbar and autonomic monitoring."
+    },
+    {
+      "id": "M4",
+      "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+      "year": 2016,
+      "doi": "10.1210/jc.2015-1710",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+      "purpose": "Immediate hydrocortisone, fluid resuscitation and subsequent replacement planning."
+    },
+    {
+      "id": "M5",
+      "title": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+      "year": 2024,
+      "doi": "10.14309/ajg.0000000000002645",
+      "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+      "purpose": "Moderate fluids, early feeding, selective ERCP, antibiotics only when indicated and same-admission cholecystectomy in mild biliary pancreatitis."
+    }
+  ],
+  "code_verification_sources": [
+    "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=56476",
+    "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=57224",
+    "https://www.cms.gov/icd10m/FY2027-fr-v44-fullcode-cms/fullcode_cms/P1317.html",
+    "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=57063"
+  ]
+}

@@ -3,3 +3,7 @@ MedSurg EHR AI Auto drafting smart templates coded for succintness.
 
 Version 0.6.0 — synthetic development foundation. Run `python3 -m http.server 8000` at root; open localhost:8000. Run `node --test` (Node 20+).
 See docs/architecture.md for scope and production gates. v0.3 command dispatch and generalized topic adapters; v0.4 clinician-attested MDM aggregation; v0.5 synthetic AES-GCM and optional obfuscation; v0.6 in-memory case revisions, review and preliminary DocumentReference export. No trained model, OCR, EHR connection, clinical approval or HIPAA compliance. Do not enter real patient data. ICD-10 syntax only; clinical codes not verified. The synthetic flag is not a PHI detector. Schema is an interchange guide, not an exhaustive runtime validator.
+
+## Synthetic case collections
+
+[Five literature-based synthetic cases — dataset v0.1, 2026-11-30](cases/synthetic/literature-based-2026-11-30/README.md): cardiology, pulmonology, neurology, endocrinology and gastroenterology, with individual notes, a combined collection and a source-provenance ledger. Educational examples; not externally clinically validated.
