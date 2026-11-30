@@ -1,0 +1,172 @@
+AN SLM :: PCP Office Visit
+Patient ID: SYN-02681
+Chief Complaint
+F/u PCP Pt: Exertional dyspnea, BLE edema, HTN, abnormal renal function.
+Date of Visit
+11/30/26
+History of Present Illness
+67-year-old male with PMHx of HTN, DM2, HLD, CKD and obesity presents for evaluation of progressive exertional dyspnea and bilateral lower extremity edema over the past 6 weeks.
+Dyspnea occurs primarily with climbing stairs and walking approximately 2 blocks. Previously able to walk 1 mile without significant difficulty. Reports mild orthopnea requiring 2 pillows. Denies resting dyspnea, chest pain, syncope or hemoptysis.
+Reports approximately 8 lb weight gain over the past month without significant dietary changes. Admits to increased dietary sodium intake.
+HTN
+Home BP measurements ranging 138–158/78–92. Reports adherence to current antihypertensive regimen.
+DM2
+Currently taking metformin ER 500 mg BID. Home fasting glucose ranging 118–156. No reported hypoglycemic episodes.
+CKD
+Recent laboratory testing demonstrates mild progression of renal dysfunction with associated albuminuria. Denies NSAID use, dysuria or gross hematuria.
+HLD
+Taking atorvastatin 20 mg daily. No reported myalgias.
+Current Medications
+Lisinopril 20 mg PO daily
+Amlodipine 10 mg PO daily
+Metformin ER 500 mg PO BID
+Atorvastatin 20 mg PO nightly
+Cholecalciferol 1000 IU PO daily
+Relevant Testing Data
+11/27/26 CBC
+WBC 7.8 N
+Hgb 12.4 L
+Hct 37.8 L
+MCV 91.2 N
+Plt 242 N
+11/27/26 CMP
+Na 139 N
+K 4.7 N
+Cl 104 N
+CO2 24 N
+BUN 31 H
+Cr 1.62 H
+eGFR 46 L
+Glucose 142 H
+Ca 9.1 N
+Albumin 3.8 N
+Total protein 6.9 N
+AST 28 N
+ALT 32 N
+ALP 89 N
+T bili 0.7 N
+11/27/26 DM2/Lipids
+HbA1c 7.4 H
+Total cholesterol 188
+LDL 108 H
+HDL 38 L
+TG 210 H
+11/27/26 Cardiac Markers
+NT-proBNP 782 pg/mL H
+11/27/26 Thyroid
+TSH 2.48 N
+Free T4 1.12 N
+11/27/26 Nutritional Studies
+Vitamin B12 482 N
+Folate B9 8.7 N
+Vitamin D 25-OH 24.6 L
+Ferritin 112 N
+Iron 58
+TIBC 302
+TSAT 19% L
+11/27/26 UA
+Blood Neg
+Protein 1+
+Nitrite Neg
+LE Neg
+RBC 0–2/hpf
+WBC 0–2/hpf
+Epithelial cells 0–2/hpf
+Specific gravity 1.018
+11/27/26 Urine microalbumin/Cr ratio 186 mg/g H
+11/25/26 Echo
+LVEF 58%; Grade II diastolic dysfunction with elevated LV filling pressures; moderate concentric LVH; mild LA dilation; RV size and systolic function normal; estimated RVSP 38 mmHg; mild MR; no pericardial effusion.
+11/24/26 XR Chest 2V
+Mild cardiomegaly with pulmonary vascular congestion and small bilateral pleural effusions. No focal consolidation or pneumothorax.
+11/24/26 ECG
+NSR 76 bpm; PR 182 ms; QRS 94 ms; QTc 432 ms; voltage criteria for LVH; no acute ischemic ST segment changes.
+11/21/26 US Renal
+R kidney 10.4 cm; L kidney 10.8 cm. Mild bilateral renal cortical echogenicity. No hydronephrosis, nephrolithiasis or solid renal mass.
+08/14/26 CMP
+BUN 24 H
+Cr 1.43 H
+eGFR 54 L
+K 4.4 N
+08/14/26 Urine microalbumin/Cr ratio 124 mg/g H
+05/12/26 CMP
+Cr 1.38 H
+eGFR 56 L
+Review of Systems
+Positive for exertional dyspnea, orthopnea, BLE edema, fatigue and weight gain.
+Negative for fever, chills, chest pain, palpitations, syncope, resting dyspnea, abdominal pain, dysuria and hematuria.
+Physical Examination
+Vitals
+BP 152/86
+HR 78
+RR 18
+SpO2 96% RA
+Temp 97.8 F
+Wt 228 lb
+Ht 70 in
+BMI 32.7
+genrl nad ao
+heent normoceph face symm
+neck symmetric, mild JVD
+cards regular rate and rhythm, no appreciable murmur
+lungs breathing comfortably, mild bibasilar inspiratory crackles
+abdom nondistended, nontender
+ortho 2 arms 2 legs, bilateral 2+ pitting edema to mid shins
+neuro moves all extremities
+psych affect congruent
+derma face/hands no cyanosis/jaundice
+Assessment and Plan
+Acute HFpEF with mild volume overload I50.31
+Hypertensive heart and chronic kidney disease with heart failure and stage 3a CKD I13.0
+CKD G3a A2 N18.31
+DM2 with diabetic CKD E11.22
+DM2 with hyperglycemia E11.65
+Mixed hyperlipidemia E78.2
+Normocytic anemia D64.9
+Vitamin D deficiency E55.9
+Obesity class I E66.811
+BMI 32.0–32.9 Z68.32
+Plan
+Clinical presentation, elevated NT-proBNP, pulmonary vascular congestion and echocardiographic findings consistent with HFpEF with volume overload.
+Hemodynamically stable without resting hypoxemia or respiratory distress. Reasonable to initiate outpatient diuresis with close monitoring.
+Start furosemide 20 mg PO daily.
+Decrease amlodipine from 10 mg to 5 mg PO daily given peripheral edema.
+Continue lisinopril 20 mg PO daily.
+Repeat BMP and Mg in 3–5 days following initiation of diuretic therapy.
+Daily morning weights and home BP monitoring.
+Notify office for weight gain greater than 2–3 lb in 24 hours or 5 lb in 1 week.
+Dietary sodium restriction approximately 2 g/day.
+Consider initiation of empagliflozin 10 mg PO daily following reassessment of volume status and renal function for HFpEF, DM2 and CKD with albuminuria.
+Continue metformin ER 500 mg PO BID with renal function monitoring.
+Increase atorvastatin to 40 mg PO nightly.
+Repeat lipid panel and ALT in 8–12 weeks.
+Increase cholecalciferol to 2000 IU PO daily.
+Monitor CBC and iron indices. Mild normocytic anemia potentially associated with CKD and iron-restricted erythropoiesis. Evaluate additional etiologies as clinically indicated.
+Avoid NSAIDs and other nephrotoxic agents.
+Cardiology referral for new HFpEF diagnosis and consideration of ischemic evaluation.
+Nephrology referral for progressive CKD with albuminuria.
+ED precautions reviewed for chest pain, worsening dyspnea, resting hypoxemia, syncope, rapidly progressive edema or reduced urine output.
+Follow-up Orders/Referrals
+BMP
+Magnesium
+CBC
+Urine microalbumin/Cr ratio
+HbA1c
+Lipid panel
+ALT
+Vitamin D 25-OH
+Cardiology referral
+Nephrology referral
+Follow up Family Medicine Office within 3–5 days for reassessment of volume status, BP and renal function.
+Time
+Total physician time: 42 minutes (simulated).
+Risk/Complexity/Coding
+Established patient.
+Problems addressed: Acute exacerbation of heart failure, progressive CKD, DM2 with hyperglycemia and multiple chronic medical conditions.
+Data: Review of multiple unique laboratory and diagnostic imaging studies.
+Risk: Prescription drug management with initiation of diuretic therapy and close renal function and electrolyte monitoring.
+MDM: Moderate complexity.
+CPT 99215 supported by simulated total physician time of 42 minutes, provided qualifying time is documented. Alternatively, CPT 99214 based on moderate MDM.
+AN SLM :: Synthetic Case
+Engine: 26.Q2.1.0 format simulation
+Signature: ry
+Not an actual patient encounter.
