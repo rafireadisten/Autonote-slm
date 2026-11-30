@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "date": "2026-11-30",
+  "chiefComplaint": "Synthetic posthospital follow-up",
+  "hpi": "Synthetic patient reports medication intolerance following a hospital stay.",
+  "problems": [
+    {
+      "id": "P1",
+      "label": "Hypertension medication intolerance",
+      "status": "active",
+      "priority": "high-risk chronic",
+      "owner": "PCP",
+      "source": "Synthetic interview"
+    },
+    {
+      "id": "P2",
+      "label": "Hospitalization",
+      "status": "historical",
+      "priority": "post-hospital",
+      "owner": "shared",
+      "source": "Synthetic discharge summary"
+    }
+  ],
+  "diagnoses": [
+    {
+      "name": "Essential hypertension",
+      "icd10": "I10"
+    }
+  ],
+  "plan": [
+    "Review documented medication history",
+    "Follow up Family Medicine Office"
+  ]
+}
