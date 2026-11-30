@@ -1,7 +1,7 @@
 import {formatDate,object,line,array} from './common.mjs';
 import {formatTesting} from './testing.mjs';
 export {formatDate};
-export const VERSION="0.2.0";
+export const VERSION="0.6.0";
 export const sections=[["chiefComplaint","Chief complaint"],["date","Date of visit"],["hpi","History of present illness"],["testing","Relevant testing data"],["ros","Review of systems"],["pe","Physical exam"],["assessment","Assessment and plan"],["plan","Plan"],["followup","Follow up orders/referrals"],["time","Time"],["coding","Risk/complexity/coding"]];
 export function textSection(v,key){if(v===undefined||v===null)return "";if(Array.isArray(v)){if(v.some(x=>typeof x!=="string"))throw Error("Invalid section: "+key);v=v.join("\n");}if(typeof v!=="string")throw Error("Invalid section: "+key);return v.trim().replace(/^[ \t]*[-*•][ \t]+/gm,"");}
 
