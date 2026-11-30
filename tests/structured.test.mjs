@@ -18,7 +18,7 @@ test("echo missing fields",()=>assert.equal((()=>formatTesting([],[{date:"2026-1
 test("conflicting flag rejected",()=>assert.equal((()=>{try{formatResult({name:"K",value:4,flag:"H",reference:{low:3,high:5}});return false}catch{return true}})(),true));
 test("invalid code rejected",()=>assert.equal((()=>{try{formatAssessments([{name:"HTN",icd10:"wrong"}]);return false}catch{return true}})(),true));
 test("followup last",()=>assert.equal((()=>formatNote({synthetic:true,plan:["Follow up Family Medicine Office","Review labs"]}).includes("Review labs\nFollow up Family Medicine Office"))(),true));
-test("version stamp",()=>assert.equal((()=>formatNote(sample).endsWith("0.2.0"))(),true));
+test("version stamp",()=>assert.equal((()=>formatNote(sample).endsWith("0.6.0"))(),true));
 test("no unsupported flag",()=>assert.equal((()=>formatResult({name:"Cr",value:0.91,unit:"mg/dL"})==="Cr 0.91 mg/dL")(),true));
 test("numeric findings preserved",()=>assert.equal((()=>formatNote({synthetic:true,hpi:"2.5 cm nodule"}).includes("2.5 cm nodule"))(),true));
 test("duplicate assessment rejected",()=>assert.equal((()=>{try{formatNote({...sample,assessment:"HTN"});return false}catch{return true}})(),true));
