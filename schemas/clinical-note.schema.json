@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic AutoNote v0.2",
+  "type": "object",
+  "required": [
+    "synthetic"
+  ],
+  "properties": {
+    "synthetic": {
+      "const": true
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "chiefComplaint": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "hpi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "testing": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "ros": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "pe": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "assessment": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "plan": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "followup": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "time": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "coding": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "diagnoses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "icd10"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "icd10": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "labs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "panel",
+          "results"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "panel": {
+            "type": "string"
+          },
+          "results": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "value"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "flag": {
+                  "enum": [
+                    "H",
+                    "L",
+                    "N"
+                  ]
+                },
+                "reference": {
+                  "type": "object",
+                  "required": [
+                    "low",
+                    "high"
+                  ],
+                  "properties": {
+                    "low": {
+                      "type": "number"
+                    },
+                    "high": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "imaging": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "modality"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "modality": {
+            "enum": [
+              "XR",
+              "CT",
+              "MRI",
+              "US",
+              "ECHO",
+              "OTHER"
+            ]
+          },
+          "study": {
+            "type": "string"
+          },
+          "findings": {
+            "type": "string"
+          },
+          "echo": {
+            "type": "object",
+            "properties": {
+              "lvef": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              },
+              "diastolic": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              },
+              "rv": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              },
+              "pap": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              },
+              "effusion": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
