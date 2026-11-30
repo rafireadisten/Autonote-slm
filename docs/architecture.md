@@ -5,3 +5,5 @@ v0.4: office/outpatient MDM aggregation of clinician-attested component levels, 
 v0.5: caller-managed 256-bit AES-GCM key, random 96-bit IV, fixed authenticated context, versioned envelope; no storage, key custody, rotation, identity, authorization, or compliance certification. FrameShift +17 and intronic tagged filler are reversible obfuscation only, disabled by default. Intronic filler is a placeholder, not the historical research corpus.
 v0.6: synthetic case revision registry in memory, review warnings, plain text and preliminary R4-shaped DocumentReference export. No EHR connector, OAuth, live patient matching, server persistence or clinical approval.
 Production gates: private deployment, access control, approved security/key management, clinical validation on governed data, coding review, FHIR profile validation, vendor integration, audit/retention policy, incident response.
+
+Clinical regression preview: see [clinical-regression.md](clinical-regression.md). Deterministic fixture checks and as-of access are shared between app and Node; no clinical validation or general longitudinal inference.

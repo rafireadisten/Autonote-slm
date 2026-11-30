@@ -9,3 +9,7 @@ See docs/architecture.md for scope and production gates. v0.3 command dispatch a
 [Five literature-based synthetic cases — dataset v0.1, 2026-11-30](cases/synthetic/literature-based-2026-11-30/README.md): cardiology, pulmonology, neurology, endocrinology and gastroenterology, with individual notes, a combined collection and a source-provenance ledger. Educational examples; not externally clinically validated.
 
 [Three-year longitudinal synthetic encounter library — dataset v0.2](cases/synthetic/longitudinal-v0.2/README.md): 66 milestone AN SLM drafts across five fictional patients, 2026–2029.
+
+## Clinical regression preview
+
+[Framework and app/chat commands](docs/clinical-regression.md). Run `node scripts/clinical-regression.mjs` or use the Clinical regression laboratory in the local browser app. Separate [clinical regression workflow](.github/workflows/clinical-regression.yml) checks the fixed 66-encounter synthetic dataset. Clinical validation remains pending.

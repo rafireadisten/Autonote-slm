@@ -1,0 +1,20 @@
+name: Synthetic clinical regression
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  clinical-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/clinical-regression.test.mjs
+      - run: node scripts/clinical-regression.mjs > clinical-regression-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-clinical-regression-report
+          path: clinical-regression-report.json
+          if-no-files-found: ignore

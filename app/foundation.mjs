@@ -11,7 +11,8 @@ export function attachFoundation(readNote){
  action('Export preliminary FHIR JSON',()=>exportDocumentReference(readNote()));
  action('Save synthetic revision',()=>({revision:registry.save('SYN-DEMO',readNote())}));
  action('Pull synthetic revision',()=>registry.pull('SYN-DEMO'));
- const mdm=document.createElement('textarea');mdm.placeholder='MDM JSON: patientType, problems, data, risk; each element needs level, evidence, attested';root.append(mdm);
- action('Run //EM',()=>dispatch('//EM',{...JSON.parse(mdm.value),synthetic:true}));
+ const mdm=document.createElement('textarea');mdm.placeholder='Office/outpatient MDM only: patientType, problems, data, risk; each element needs level, evidence, attested';root.append(mdm);
+ action('Load synthetic office MDM example',()=>{mdm.value=JSON.stringify({patientType:'established',problems:{level:'moderate',evidence:'Synthetic chronic illness with exacerbation',attested:true},data:{level:'low',evidence:'Synthetic clinician-classified data',attested:true},risk:{level:'moderate',evidence:'Synthetic prescription drug management',attested:true}},null,2);return {status:'example loaded',warning:'Clinician classification required; office/outpatient only'};});
+ action('Run //EM (office/outpatient only)',()=>dispatch('//EM',{...JSON.parse(mdm.value),synthetic:true}));
  root.append(out);document.body.append(root);
 }

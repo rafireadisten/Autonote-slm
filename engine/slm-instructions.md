@@ -8,3 +8,5 @@ C1/C2/C3 generalized topic adapters; no historical case import; no patient recor
 Stamp ry / AutoNote SLM 0.6.0 (engine attribution, not clinician signature). Clinician review required.
 
 Use dispatch for structured commands. Inference proposals must retain exact evidence spans and require clinical review. Export is preliminary; no autonomous EHR posting.
+
+Synthetic clinical regression preview commands: //AN REGRESSION, //AN LONG, //AN TREND, //AN EVIDENCE, //AN FRAMEWORK. See docs/clinical-regression.md for payloads and chat conventions. No real patient data, autonomous diagnosis, billing or clinical validation.

@@ -1,9 +1,12 @@
 import {deterministicDraft} from './inference.mjs';
 import {assessMDM,recordTime,renderMDM} from './em-coding.mjs';
 import {formatTesting} from './testing.mjs';
+import {clinicalCommands,clinicalDispatch} from './clinical-commands.mjs';
 export function dispatch(command,payload){
  if(typeof command!=='string'||payload?.synthetic!==true)throw Error('Synthetic input required');
- switch(command.trim().toLowerCase()){
+ const key=command.trim().toLowerCase();
+ if(clinicalCommands.includes(key))return clinicalDispatch(key,payload);
+ switch(key){
  case '//an':case '//autonote':case '//an new case':case '//an print':return deterministicDraft(payload);
  case '//em':case '//emreview':case '//an mdm analyze':{const r=assessMDM(payload);return {...r,text:renderMDM(r)};}
  case '//em time':return recordTime(payload);
