@@ -1,0 +1,84 @@
+{
+  "synthetic": true,
+  "date": "2026-11-30",
+  "chiefComplaint": "Hypertension follow-up",
+  "hpi": "Synthetic adult with home BP 142–150/85–92.",
+  "labs": [
+    {
+      "date": "2026-11-25",
+      "panel": "Metabolic",
+      "results": [
+        {
+          "name": "Cr",
+          "value": 0.91,
+          "unit": "mg/dL"
+        },
+        {
+          "name": "K",
+          "value": 4.2,
+          "unit": "mmol/L",
+          "reference": {
+            "low": 3.5,
+            "high": 5.1
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "panel": "Lipids and A1c",
+      "results": [
+        {
+          "name": "LDL",
+          "value": 145,
+          "unit": "mg/dL",
+          "flag": "H"
+        },
+        {
+          "name": "HbA1c",
+          "value": 5.8,
+          "unit": "%",
+          "flag": "H"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "panel": "UA",
+      "results": [
+        {
+          "name": "Blood",
+          "value": "Negative"
+        },
+        {
+          "name": "Protein",
+          "value": "Negative"
+        }
+      ]
+    }
+  ],
+  "imaging": [
+    {
+      "date": "2026-11-26",
+      "modality": "ECHO",
+      "echo": {
+        "lvef": "60%",
+        "diastolic": "Normal",
+        "rv": "Normal",
+        "pap": "Not estimated",
+        "effusion": "None"
+      }
+    }
+  ],
+  "diagnoses": [
+    {
+      "name": "Essential hypertension",
+      "icd10": "I10"
+    }
+  ],
+  "plan": [
+    "Review home BP log",
+    "Follow up Family Medicine Office"
+  ],
+  "coding": "Not assessed"
+}
