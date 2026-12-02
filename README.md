@@ -19,3 +19,7 @@ See docs/architecture.md for scope and production gates. v0.3 command dispatch a
 [Research simulation framework](docs/research-simulation.md): 15 disease cohorts, reproducible illustrative scenarios and 30 proposed diagnostic/treatment study questions. Use local app or Node CLI. Not calibrated or clinically validated; no predicted efficacy or cure claims.
 
 Paired clinical histories v0.3: 30 distinct authored cases, 15 tracks, 24 months with terminal-event censoring. See [dataset](cases/research/paired-cases-v0.3.json) and the Research simulation laboratory. No validated prognosis or efficacy.
+
+## PDAC literature bibliography
+
+[Published PDAC cases, 2025–2026](research/pdac/bibliography-2025-2026/README.md): 173 confirmed case-report/vignette or small-series articles, with source links and access/date notes. Includes separate related-variant and unresolved candidate appendices and a 1,147-record screening audit. HTML, TXT and RIS exports, with the complete JSON audit stored in lossless parts; search cutoff 12/01/26. Research references for case matching and hypothesis generation; no clinical efficacy validation.

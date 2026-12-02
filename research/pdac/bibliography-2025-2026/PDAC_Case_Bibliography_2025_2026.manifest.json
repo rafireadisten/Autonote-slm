@@ -1,0 +1,95 @@
+{
+  "format": "lossless-utf8-parts-v1",
+  "filename": "PDAC_Case_Bibliography_2025_2026.json",
+  "encoding": "UTF-8",
+  "assembly": "Concatenate the listed parts in order, without separators or any other byte changes. Individual parts are fragments, not independent JSON documents.",
+  "bytes": 1703764,
+  "git_blob_sha": "3ba5dcf8679a01ae11f433cbc6f457acdfcf9bdc",
+  "search_date": "2026-12-01",
+  "date_window": {
+    "start": "2025-01-01",
+    "end": "2026-12-01"
+  },
+  "counts": {
+    "total_unique_records": 1147,
+    "statuses": {
+      "uncertain": 298,
+      "variant": 67,
+      "exclude": 609,
+      "include": 173
+    },
+    "included_years": {
+      "2025": 76,
+      "2026": 97
+    },
+    "included_access": {
+      "F": 140,
+      "A": 28,
+      "S": 5
+    },
+    "included_kind": {
+      "case": 151,
+      "series": 22
+    },
+    "included_inexact_dates": [
+      [
+        "Garcias",
+        "2026-09/10"
+      ],
+      [
+        "Arimitsu",
+        "2025-12"
+      ],
+      [
+        "Hata",
+        "2025-12"
+      ],
+      [
+        "Iino",
+        "2025-12"
+      ]
+    ]
+  },
+  "parts": [
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-001",
+      "bytes": 240056,
+      "git_blob_sha": "caf947a9286cb1ba566f7f81adc28383ef705d3e"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-002",
+      "bytes": 240108,
+      "git_blob_sha": "1b11d633767c59a9546e0a15752fec61952bbffa"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-003",
+      "bytes": 240094,
+      "git_blob_sha": "a2b08a1081769392a13d468a5d169f792e7ac70b"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-004",
+      "bytes": 240099,
+      "git_blob_sha": "128c5c7b85a820c168af4907689c2038a458b4ca"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-005",
+      "bytes": 240037,
+      "git_blob_sha": "21df7036e285637ba86455e4023029997ca786a0"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-006",
+      "bytes": 240059,
+      "git_blob_sha": "17f26c13fad2d6ced45239b1c3df9dbeab00b174"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-007",
+      "bytes": 240130,
+      "git_blob_sha": "7195015e7faa2a1c07471364673b487912d3e4ab"
+    },
+    {
+      "path": "json-parts/PDAC_Case_Bibliography_2025_2026.json.part-008",
+      "bytes": 23181,
+      "git_blob_sha": "9b06b90ad60e2406fb8ed5e60302c6589d35e094"
+    }
+  ]
+}
