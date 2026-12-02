@@ -41,3 +41,7 @@ GitHub workflow tests all 15 cohorts x four trajectory types and emits a batch o
 ## Paired clinical histories v0.3
 
 30 authored patients, two distinct phenotypes per category, 24-month administrative horizon. Terminal deaths end clinical observations. A separate curated library is not a sampled metric trajectory. Run `node scripts/paired-research.mjs` to export all cases and draft notes, or pass a patient ID to export a single case. Use the app paired-case selector or `//AN RESEARCH CASE AN-R-PDAC-001` in Chat as a convention. No efficacy inference from these histories.
+
+## Case-linked oncology evidence
+
+[Four longitudinal evidence maps and PICOT extractions](paired-oncology-evidence.md) accompany [eight structured research targets](../cases/research/paired-oncology-targets-v0.1.json). Independent specialty review is pending.

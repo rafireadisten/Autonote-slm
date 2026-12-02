@@ -1,0 +1,953 @@
+{
+  "version": "0.1",
+  "evidenceAsOf": "2026-12-02",
+  "scope": "Four synthetic case-linked annotations. Literature estimates describe study populations only. No intervention assigned, numerical calibration, survival forecast or cure inference.",
+  "caseFile": "paired-cases-v0.3.json",
+  "cases": [
+    {
+      "caseId": "AN-R-PDAC-001",
+      "phenotype": "Metastatic KRAS G12D PDAC",
+      "horizonMonths": 24,
+      "terminalMonth": 21,
+      "milestones": [
+        {
+          "month": 0,
+          "fictionalEvent": "Bilirubin 5.8 mg/dL, 3.8 cm pancreatic head mass; biopsy-confirmed liver metastases",
+          "interpretation": "Decompress obstruction, assess cholangitis and stage/obtain tumor profiling. Bilirubin 5.8 limits extrapolation from fit trial cohorts.",
+          "sourceIds": [
+            "PDQ"
+          ]
+        },
+        {
+          "month": 1,
+          "fictionalEvent": "Biliary decompression; bilirubin 1.3; systemic chemotherapy started",
+          "interpretation": "With bilirubin 1.3, assess performance and hepatic function. Fit-patient options include FOLFIRINOX, NALIRIFOX or gemcitabine/nab-paclitaxel. The regimen in the case is unspecified.",
+          "sourceIds": [
+            "NAP",
+            "PDQ"
+          ]
+        },
+        {
+          "month": 6,
+          "fictionalEvent": "Partial radiographic response; sensory neuropathy",
+          "interpretation": "Measure RECIST response and sensory neuropathy separately. Review cumulative neurotoxicity and function before continuing an intensive regimen.",
+          "sourceIds": [
+            "NAP",
+            "PDQ"
+          ]
+        },
+        {
+          "month": 12,
+          "fictionalEvent": "New hepatic lesions; chemotherapy resistance",
+          "interpretation": "New liver lesions establish the recorded progression. Review prior drugs and current fitness for daraxonrasib, alternative chemotherapy or G12D-selective trial screening. Chemotherapy resistance cannot establish resistance to a RAS inhibitor.",
+          "sourceIds": [
+            "RAS",
+            "FDA",
+            "MODEL"
+          ]
+        },
+        {
+          "month": 18,
+          "fictionalEvent": "Progression despite subsequent therapy; cachexia and recurrent obstruction",
+          "interpretation": "Reassess obstruction, infection, nutrition, oral absorption and goals. Cachexia and recurrent obstruction limit transportability of trial estimates.",
+          "sourceIds": [
+            "PDQ",
+            "RAS"
+          ]
+        },
+        {
+          "month": 21,
+          "fictionalEvent": "Hospice care; death at month 21",
+          "interpretation": "End observation at hospice death. No month 24 response or research sampling.",
+          "sourceIds": [
+            "PDQ"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "id": "NCT06040541",
+          "title": "Selective G12D inhibition",
+          "url": "https://clinicaltrials.gov/study/NCT06040541",
+          "phase": [
+            "PHASE1"
+          ],
+          "status": "RECRUITING",
+          "lastUpdatePosted": "2026-06-03",
+          "primaryEndpoints": [
+            "Adverse events",
+            "Dose Limiting Toxicities"
+          ],
+          "caseFit": "At month 12, prior standard therapy fits. ECOG 0–1 and organ function require confirmation. Previous direct RAS therapy excludes participation, affecting sequencing after daraxonrasib."
+        },
+        {
+          "id": "NCT06625320",
+          "title": "RASolute 302",
+          "url": "https://clinicaltrials.gov/study/NCT06625320",
+          "phase": [
+            "PHASE3"
+          ],
+          "status": "ACTIVE_NOT_RECRUITING",
+          "lastUpdatePosted": "2026-06-02",
+          "primaryEndpoints": [
+            "Progression free survival (PFS) in the RAS G12-mutant population",
+            "Overall survival (OS) in the RAS G12-mutant population"
+          ],
+          "caseFit": "Previously treated metastatic setting at month 12. Comparator evidence for approved treatment. Applicability declines with obstruction, poor intake or impaired performance."
+        }
+      ]
+    },
+    {
+      "caseId": "AN-R-PDAC-002",
+      "phenotype": "BRCA2-associated locally advanced PDAC, M0",
+      "horizonMonths": 24,
+      "terminalMonth": null,
+      "milestones": [
+        {
+          "month": 0,
+          "fictionalEvent": "4.1 cm pancreatic mass with major arterial involvement; pathogenic germline BRCA2 variant",
+          "interpretation": "Major arterial involvement and M0 define a locally advanced decision. Document vascular anatomy, germline counseling and fitness for induction platinum. Abdominal fields with gemcitabine/nab-paclitaxel are a distinct first-line option studied in unselected locally advanced disease.",
+          "sourceIds": [
+            "PLAT",
+            "PANO",
+            "DEVICE",
+            "PDQ"
+          ]
+        },
+        {
+          "month": 3,
+          "fictionalEvent": "Platinum-containing chemotherapy response",
+          "interpretation": "Document platinum exposure, objective response, toxicity and duration. BRCA2 dysfunction can impair homologous recombination and increase susceptibility to platinum DNA damage. Biallelic loss is unreported.",
+          "sourceIds": [
+            "PLAT",
+            "REV"
+          ]
+        },
+        {
+          "month": 6,
+          "fictionalEvent": "Mass 2.6 cm; multidisciplinary resectability assessment",
+          "interpretation": "Restage vascular contact and exclude distant spread. A 2.6 cm residual mass alone cannot determine resectability. Review with pancreas surgery, radiology and oncology.",
+          "sourceIds": [
+            "PDQ"
+          ]
+        },
+        {
+          "month": 12,
+          "fictionalEvent": "Conversion surgery after expert review; surveillance",
+          "interpretation": "Surgery occurred. Capture margin, nodes, perioperative therapy, restaging and recovery before assessing postoperative studies. These details are absent. APOLLO addresses this setting.",
+          "sourceIds": [
+            "PDQ"
+          ]
+        },
+        {
+          "month": 18,
+          "fictionalEvent": "New biopsy-confirmed hepatic metastasis",
+          "interpretation": "Biopsy establishes distant relapse. Compare recurrent and archival tissue with plasma if available to investigate restored BRCA2 reading frame. Prior PARP exposure is undocumented.",
+          "sourceIds": [
+            "REV"
+          ]
+        },
+        {
+          "month": 24,
+          "fictionalEvent": "Metastatic disease under subsequent systemic management",
+          "interpretation": "Subsequent systemic therapy is unspecified. Reassess platinum interval, neuropathy and performance. POLO becomes relevant only with documented nonprogression during ≥16 weeks of first-line platinum in the metastatic setting.",
+          "sourceIds": [
+            "POLO",
+            "POLOOS"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "id": "NCT04858334",
+          "title": "APOLLO",
+          "url": "https://clinicaltrials.gov/study/NCT04858334",
+          "phase": [
+            "PHASE2"
+          ],
+          "status": "RECRUITING",
+          "lastUpdatePosted": "2026-12-02",
+          "primaryEndpoints": [
+            "Improvement in relapse-free survival (RFS)"
+          ],
+          "caseFit": "Month 12 postoperative window only if restaging shows no disease, ≥12 weeks of perioperative multiagent therapy, and randomization 3–12 weeks after last treatment. Prior platinum progression excludes. Month 18 metastasis closes this window."
+        }
+      ]
+    },
+    {
+      "caseId": "AN-R-GBM-001",
+      "phenotype": "MGMT-methylated IDH-wildtype glioblastoma",
+      "horizonMonths": 24,
+      "terminalMonth": null,
+      "milestones": [
+        {
+          "month": 0,
+          "fictionalEvent": "Left frontal enhancing mass 4.6 cm; aphasia, seizures; KPS 80",
+          "interpretation": "Eloquent left frontal lesion, KPS 80 and seizures support functional mapping, seizure management and maximal safe tissue acquisition. Record integrated IDH/MGMT diagnosis and baseline language.",
+          "sourceIds": [
+            "CNS",
+            "HEGI"
+          ]
+        },
+        {
+          "month": 3,
+          "fictionalEvent": "Maximal safe resection and chemoradiotherapy",
+          "interpretation": "Resection and chemoradiation documented. Standard evidence supports RT with concurrent/adjuvant TMZ and a maintenance TTFields discussion if progression-free. Drug details and device use are undocumented.",
+          "sourceIds": [
+            "STUPP",
+            "HEGI",
+            "EF14"
+          ]
+        },
+        {
+          "month": 6,
+          "fictionalEvent": "Enhancement adjudicated as pseudoprogression",
+          "interpretation": "Retain the adjudicated pseudoprogression label. Reconstruct exact RT completion date, post-RT baseline, steroid trend and interval MRI. Evaluate perfusion against independent follow-up.",
+          "sourceIds": [
+            "RANO",
+            "MRI"
+          ]
+        },
+        {
+          "month": 12,
+          "fictionalEvent": "Stable imaging, mild aphasia",
+          "interpretation": "Stable imaging with aphasia warrants independent language, functional and seizure measures. Radiographic stability alone cannot capture disability.",
+          "sourceIds": [
+            "CNS",
+            "RANO"
+          ]
+        },
+        {
+          "month": 18,
+          "fictionalEvent": "Confirmed focal recurrence; salvage assessment",
+          "interpretation": "Confirmed focal recurrence prompts evaluation for repeat resection, selected reirradiation, systemic salvage or a trial. Compare archived and clinically obtained recurrent tissue for mismatch-repair evolution if TMZ exposure is confirmed. Local BBB delivery is an investigational question.",
+          "sourceIds": [
+            "CNS",
+            "MMR",
+            "BBB",
+            "AGILE"
+          ]
+        },
+        {
+          "month": 24,
+          "fictionalEvent": "Recurrent tumor; KPS 60",
+          "interpretation": "At KPS 60, reassess function, caregiver burden and supportive priorities. Focal recurrence at month 18 did not guarantee eligibility then or now.",
+          "sourceIds": [
+            "CNS",
+            "BBB"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "id": "NCT04528680",
+          "title": "Ultrasound BBB opening",
+          "url": "https://clinicaltrials.gov/study/NCT04528680",
+          "phase": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "status": "ACTIVE_NOT_RECRUITING",
+          "lastUpdatePosted": "2026-10-26",
+          "primaryEndpoints": [
+            "Dose limiting toxicity (Phase1)",
+            "1-year survival rate (Phase 2)",
+            "Relationship between overall survival and SSR3 (Phase 2)"
+          ],
+          "caseFit": "Month 18 focal recurrence permits consideration of the research question. Protocol requires resection candidacy, KPS ≥70 and steroid limits. Month 18 KPS is unknown and month 24 KPS is 60."
+        },
+        {
+          "id": "NCT03970447",
+          "title": "GBM AGILE",
+          "url": "https://clinicaltrials.gov/study/NCT03970447",
+          "phase": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "status": "RECRUITING",
+          "lastUpdatePosted": "2026-11-02",
+          "primaryEndpoints": [
+            "Overall Survival (OS)"
+          ],
+          "caseFit": "Recurrence cohort requires contemporaneous KPS ≥70. A recruiting platform does not mean the reported regorafenib arm is open."
+        }
+      ]
+    },
+    {
+      "caseId": "AN-R-GBM-002",
+      "phenotype": "MGMT-unmethylated multifocal IDH-wildtype glioblastoma",
+      "horizonMonths": 24,
+      "terminalMonth": 15,
+      "milestones": [
+        {
+          "month": 0,
+          "fictionalEvent": "Multifocal disease, hemiparesis; KPS 70",
+          "interpretation": "Multifocal disease, hemiparesis and KPS 70 favor a representative safe biopsy if extensive resection is infeasible. Document sampled focus and validated MGMT result. Unsampled foci can differ.",
+          "sourceIds": [
+            "CNS",
+            "HET"
+          ]
+        },
+        {
+          "month": 3,
+          "fictionalEvent": "Biopsy and individualized radiation-based management",
+          "interpretation": "Biopsy and individualized radiation documented. At 68, compare standard or short-course RT with fitness, goals and TMZ tradeoffs. The case specifies neither dose nor TMZ.",
+          "sourceIds": [
+            "PERRY",
+            "STUPP"
+          ]
+        },
+        {
+          "month": 6,
+          "fictionalEvent": "Infiltrative progression, edema and steroid dependence",
+          "interpretation": "Edema and steroid dependence complicate enhancement and functional decline. Record lesion-level MRI, neurologic function and steroid dose. Diffuse distribution limits surgery and focal delivery.",
+          "sourceIds": [
+            "HET",
+            "RANO",
+            "BBB"
+          ]
+        },
+        {
+          "month": 12,
+          "fictionalEvent": "Further neurologic deterioration despite salvage",
+          "interpretation": "After deterioration on unspecified salvage, assess symptom-directed edema management, rehabilitation and palliative priorities. A negative randomized regorafenib comparison weighs against assuming kinase inhibition improves survival.",
+          "sourceIds": [
+            "AGILE",
+            "CNS"
+          ]
+        },
+        {
+          "month": 15,
+          "fictionalEvent": "Death at month 15",
+          "interpretation": "Stop at death. No later imaging, steroid, or performance observations.",
+          "sourceIds": [
+            "CNS"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "id": "NCT06388733",
+          "title": "Gliofocus",
+          "url": "https://clinicaltrials.gov/study/NCT06388733",
+          "phase": [
+            "PHASE3"
+          ],
+          "status": "ACTIVE_NOT_RECRUITING",
+          "lastUpdatePosted": "2026-07-01",
+          "primaryEndpoints": [
+            "Overall survival"
+          ],
+          "caseFit": "Baseline after biopsy and before radiation only. KPS 70 meets the minimum, but standard-course RT suitability, validated MGMT assay, adequate tissue and stable/decreasing dexamethasone ≤5 mg/day require verification. Prior RT at month 3 closes this window."
+        },
+        {
+          "id": "NCT03970447",
+          "title": "GBM AGILE",
+          "url": "https://clinicaltrials.gov/study/NCT03970447",
+          "phase": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "status": "RECRUITING",
+          "lastUpdatePosted": "2026-11-02",
+          "primaryEndpoints": [
+            "Overall Survival (OS)"
+          ],
+          "caseFit": "The newly diagnosed stratum accepts biopsy and KPS ≥60. Recurrent stratum requires KPS ≥70. Later performance and arm-specific eligibility are unknown."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "AN-R-PDAC-001-DX-01",
+      "caseId": "AN-R-PDAC-001",
+      "cohort": "PDAC",
+      "kind": "diagnostic",
+      "population": "Metastatic KRAS G12D PDAC",
+      "target": "Molecular detection of progression",
+      "question": "Serial plasma KRAS G12D plus scheduled CT versus Scheduled contrast CT and clinical review",
+      "intervention": "Serial plasma KRAS G12D plus scheduled CT",
+      "comparator": "Scheduled contrast CT and clinical review",
+      "outcome": "Sensitivity at the first confirmed progression, false alerts per patient and lead time in days. Report baseline non-shedders and missing samples in the full cohort.",
+      "time": "Pretreatment to first confirmed progression, with paired draws at each scan.",
+      "design": "Paired prospective diagnostic cohort. Keep plasma results blinded to clinicians.",
+      "safety": "Non-shedding, biliary illness, variable scan spacing and lead-time bias.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Edland 2023 · serial plasma KRAS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37341038/",
+          "role": "Human longitudinal observational study",
+          "verification": "In 20 of 30 patients with baseline-detectable ctDNA assessed for progression, the assay signaled progression with a median lead time of 23 days. Non-shedders and ascertainment timing limit generalization."
+        },
+        {
+          "title": "Wainberg 2023 · NAPOLI 3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/",
+          "role": "Human clinical study",
+          "verification": "Median overall survival (OS) 11.1 vs 9.2 months, HR 0.83 (95% CI 0.70–0.99)."
+        }
+      ],
+      "referenceStandard": "Blinded central RECIST 1.1 read with follow-up of equivocal lesions."
+    },
+    {
+      "id": "AN-R-PDAC-001-TX-01",
+      "caseId": "AN-R-PDAC-001",
+      "cohort": "PDAC",
+      "kind": "treatment",
+      "population": "Metastatic KRAS G12D PDAC",
+      "target": "Selective versus multi-selective RAS inhibition after chemotherapy",
+      "question": "Selective active-state KRAS G12D inhibition versus Contemporaneous standard therapy including daraxonrasib when appropriate",
+      "intervention": "Selective active-state KRAS G12D inhibition",
+      "comparator": "Contemporaneous standard therapy including daraxonrasib when appropriate",
+      "outcome": "OS from randomization, centrally reviewed PFS, grade ≥3 toxicity, function and quality of life.",
+      "time": "At first confirmed progression after chemotherapy, until death or cutoff.",
+      "design": "Prospective comparative protocol after early-phase safety and demonstration of equipoise. Stratify prior direct RAS exposure.",
+      "safety": "Poor absorption, treatment selection and exclusion of previously RAS-treated patients from the cited selective-agent trial.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "O’Reilly 2026 · RASolute 302",
+          "url": "https://doi.org/10.1056/NEJMoa2605555",
+          "role": "Human clinical study",
+          "verification": "G12 population median OS 13.2 vs 6.6 months. Across all randomized patients median OS 13.2 vs 6.7 months, HR 0.40 (0.30–0.53). The G12 analysis pools alleles."
+        },
+        {
+          "title": "FDA · daraxonrasib approval, August 26, 2026",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Approv.pdf",
+          "role": "US regulatory decision",
+          "verification": "Adults with metastatic pancreatic adenocarcinoma after at least one systemic therapy or who are not candidates for multiagent systemic therapy. The pivotal randomized population had prior treatment."
+        },
+        {
+          "title": "KEAP1–NRF2 and KRAS inhibitor resistance, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42079131/",
+          "role": "Preclinical preprint",
+          "verification": "Pancreatic cancer models linked KEAP1 loss to resistance to selected RAS inhibitors. No validated predictive test or clinical combination follows from the model."
+        },
+        {
+          "title": "Selective G12D inhibition · NCT06040541",
+          "url": "https://clinicaltrials.gov/study/NCT06040541",
+          "role": "Trial registration",
+          "verification": "At month 12, prior standard therapy fits. ECOG 0–1 and organ function require confirmation. Previous direct RAS therapy excludes participation, affecting sequencing after daraxonrasib."
+        }
+      ]
+    },
+    {
+      "id": "AN-R-PDAC-002-DX-01",
+      "caseId": "AN-R-PDAC-002",
+      "cohort": "PDAC",
+      "kind": "diagnostic",
+      "population": "BRCA2-associated locally advanced PDAC, M0",
+      "target": "Detection of putative BRCA2 reversion at metastatic relapse",
+      "question": "Paired plasma and recurrent-tissue BRCA2 sequencing versus Archived primary tumor genotype alone",
+      "intervention": "Paired plasma and recurrent-tissue BRCA2 sequencing",
+      "comparator": "Archived primary tumor genotype alone",
+      "outcome": "Plasma–tissue concordance, assay failures, proportion with a confirmed reversion and subsequent platinum response by reversion status.",
+      "time": "At biopsy-confirmed relapse before subsequent systemic therapy, then through first restaging.",
+      "design": "Paired translational cohort at first relapse, stratified by prior platinum and PARP exposure.",
+      "safety": "Low tumor fraction, biopsy selection and non-reversion causes of resistance. Negative plasma is indeterminate when shedding is inadequate.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Brown 2023 · BRCA/PALB2 reversions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37486343/",
+          "role": "Human translational cohort",
+          "verification": "Paired plasma after progression on maintenance rucaparib identified reversion variants in a subset, associated with poor subsequent platinum outcomes. Selection by prior PARP exposure matters."
+        },
+        {
+          "title": "O’Reilly 2020 · cisplatin–gemcitabine ± veliparib",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976786/",
+          "role": "Human clinical study",
+          "verification": "Objective response 74.1% vs 65.2%, P=.55. The study supports platinum activity. Both arms received platinum."
+        }
+      ],
+      "referenceStandard": "Orthogonally confirmed tumor reversion with predicted reading-frame restoration. Functional repair remains a separate question."
+    },
+    {
+      "id": "AN-R-PDAC-002-TX-01",
+      "caseId": "AN-R-PDAC-002",
+      "cohort": "PDAC",
+      "kind": "treatment",
+      "population": "BRCA2-associated locally advanced PDAC, M0",
+      "target": "PARP dependence after resection in BRCA2-associated disease",
+      "question": "Postoperative maintenance olaparib versus Placebo following completed perioperative care",
+      "intervention": "Postoperative maintenance olaparib",
+      "comparator": "Placebo following completed perioperative care",
+      "outcome": "Relapse-free survival from randomization, OS, cytopenias, treatment discontinuation and quality of life.",
+      "time": "After recovery and perioperative therapy while recurrence-free, through relapse or protocol cutoff.",
+      "design": "Use APOLLO as the registered randomized test in eligible patients. Stratify any later analyses by previous platinum duration and margin status.",
+      "safety": "Uncertain postoperative residual disease biology and enrichment for platinum-sensitive survivors.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Golan 2019 · POLO",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31157963/",
+          "role": "Human clinical study",
+          "verification": "Median progression-free survival (PFS) 7.4 vs 3.8 months, HR 0.53 (0.35–0.82)."
+        },
+        {
+          "title": "Kindler 2022 · POLO final OS",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35834777/",
+          "role": "Human clinical study",
+          "verification": "Median OS 19.0 vs 19.2 months, HR 0.83 (0.56–1.22). Final analysis did not establish an OS advantage."
+        },
+        {
+          "title": "O’Reilly 2020 · cisplatin–gemcitabine ± veliparib",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31976786/",
+          "role": "Human clinical study",
+          "verification": "Objective response 74.1% vs 65.2%, P=.55. The study supports platinum activity. Both arms received platinum."
+        },
+        {
+          "title": "APOLLO · NCT04858334",
+          "url": "https://clinicaltrials.gov/study/NCT04858334",
+          "role": "Trial registration",
+          "verification": "Month 12 postoperative window only if restaging shows no disease, ≥12 weeks of perioperative multiagent therapy, and randomization 3–12 weeks after last treatment. Prior platinum progression excludes. Month 18 metastasis closes this window."
+        }
+      ]
+    },
+    {
+      "id": "AN-R-GBM-001-DX-01",
+      "caseId": "AN-R-GBM-001",
+      "cohort": "GBM",
+      "kind": "diagnostic",
+      "population": "MGMT-methylated IDH-wildtype glioblastoma",
+      "target": "Distinguishing viable tumor from treatment effect",
+      "question": "Standard MRI plus perfusion-derived tumor burden versus Standard anatomic MRI",
+      "intervention": "Standard MRI plus perfusion-derived tumor burden",
+      "comparator": "Standard anatomic MRI",
+      "outcome": "Sensitivity and specificity for active progression, indeterminate proportion and premature treatment switches.",
+      "time": "First equivocal post-RT scan through confirmatory assessment.",
+      "design": "Prospective paired blinded reads with predeclared thresholds and separate adjudicators.",
+      "safety": "Mixed tumor and necrosis, scanner variability, steroids and selective biopsy verification.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Wen 2023 · RANO 2.0",
+          "url": "https://doi.org/10.1200/JCO.23.01059",
+          "role": "Consensus response criteria",
+          "verification": "Use the post-radiotherapy baseline in newly diagnosed disease. In clinically stable patients, apparent progression in the first 12 weeks after radiotherapy generally requires confirmation."
+        },
+        {
+          "title": "Hu 2012 · fractional tumor burden on perfusion MRI",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22561797/",
+          "role": "Human imaging/pathology correlation",
+          "verification": "Perfusion-derived fractional tumor burden correlated with histologic tumor in recurrent enhancing lesions. Surgical selection, mixed pathology, scanner and processing differences limit thresholds."
+        }
+      ],
+      "referenceStandard": "Independent longitudinal RANO 2.0 adjudication with clinically indicated pathology when available. Exclude index perfusion from adjudication."
+    },
+    {
+      "id": "AN-R-GBM-001-TX-01",
+      "caseId": "AN-R-GBM-001",
+      "cohort": "GBM",
+      "kind": "treatment",
+      "population": "MGMT-methylated IDH-wildtype glioblastoma",
+      "target": "Drug delivery at the infiltrative margin of resectable focal recurrence",
+      "question": "Ultrasound-mediated BBB opening with systemic drug versus Matched unsonicated peritumoral tissue under the same systemic exposure",
+      "intervention": "Ultrasound-mediated BBB opening with systemic drug",
+      "comparator": "Matched unsonicated peritumoral tissue under the same systemic exposure",
+      "outcome": "Paired tissue-to-plasma drug concentration, dose-limiting neurologic toxicity, seizures and functional decline.",
+      "time": "At recurrent resection and through first treatment cycle for early toxicity.",
+      "design": "Paired pharmacokinetic and safety study in surgical candidates. A later controlled clinical trial would be needed to estimate patient benefit.",
+      "safety": "Surgical selection, local field coverage, encephalopathy and nonuniform exposure.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Sonabend 2023 · ultrasound and brain drug exposure",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37142373/",
+          "role": "Human phase I safety and pharmacokinetics",
+          "verification": "17 treated at recurrence. Sonicated samples had higher paclitaxel exposure than unsonicated samples in a tissue subset. Grade 3 encephalopathy occurred. Survival benefit requires controlled testing."
+        },
+        {
+          "title": "Touat 2020 · mechanisms of glioma hypermutation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32322066/",
+          "role": "Human tumor sequencing and experimental models",
+          "verification": "Recurrent gliomas exposed to TMZ can acquire mismatch-repair defects with hypermutation. Such tumors showed little evidence of checkpoint-inhibitor sensitivity."
+        },
+        {
+          "title": "Ultrasound BBB opening · NCT04528680",
+          "url": "https://clinicaltrials.gov/study/NCT04528680",
+          "role": "Trial registration",
+          "verification": "Month 18 focal recurrence permits consideration of the research question. Protocol requires resection candidacy, KPS ≥70 and steroid limits. Month 18 KPS is unknown and month 24 KPS is 60."
+        }
+      ]
+    },
+    {
+      "id": "AN-R-GBM-002-DX-01",
+      "caseId": "AN-R-GBM-002",
+      "cohort": "GBM",
+      "kind": "diagnostic",
+      "population": "MGMT-unmethylated multifocal IDH-wildtype glioblastoma",
+      "target": "Discordant behavior across multifocal lesions",
+      "question": "Lesion-level MRI and neurologic assessment with recorded steroid exposure versus Conventional aggregate enhancement assessment",
+      "intervention": "Lesion-level MRI and neurologic assessment with recorded steroid exposure",
+      "comparator": "Conventional aggregate enhancement assessment",
+      "outcome": "Discordance in progression calls, false progression, relation to neurologic decline and steroid burden.",
+      "time": "Post-RT baseline through progression or death, with contemporaneous steroid records.",
+      "design": "Prospective paired reads with patient-level analysis and clustered lesion-level secondary analysis.",
+      "safety": "Edema, steroids, nonenhancing disease and informative loss of follow-up as function declines.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Wen 2023 · RANO 2.0",
+          "url": "https://doi.org/10.1200/JCO.23.01059",
+          "role": "Consensus response criteria",
+          "verification": "Use the post-radiotherapy baseline in newly diagnosed disease. In clinically stable patients, apparent progression in the first 12 weeks after radiotherapy generally requires confirmation."
+        },
+        {
+          "title": "Abou-El-Ardat 2017 · multiregion multifocal GBM",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28201779/",
+          "role": "Human multiregion tissue sequencing",
+          "verification": "Separate foci shared an ancestral clone yet carried divergent alterations. One core can miss regional biology. Profiling every focus has no demonstrated outcome benefit."
+        },
+        {
+          "title": "Hu 2012 · fractional tumor burden on perfusion MRI",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22561797/",
+          "role": "Human imaging/pathology correlation",
+          "verification": "Perfusion-derived fractional tumor burden correlated with histologic tumor in recurrent enhancing lesions. Surgical selection, mixed pathology, scanner and processing differences limit thresholds."
+        }
+      ],
+      "referenceStandard": "Independent longitudinal clinical and MRI adjudication using RANO 2.0, plus clinically available tissue."
+    },
+    {
+      "id": "AN-R-GBM-002-TX-01",
+      "caseId": "AN-R-GBM-002",
+      "cohort": "GBM",
+      "kind": "treatment",
+      "population": "MGMT-unmethylated multifocal IDH-wildtype glioblastoma",
+      "target": "PARP inhibition in newly diagnosed MGMT-unmethylated GBM",
+      "question": "Niraparib with radiation then maintenance niraparib versus Radiation with concurrent and maintenance TMZ",
+      "intervention": "Niraparib with radiation then maintenance niraparib",
+      "comparator": "Radiation with concurrent and maintenance TMZ",
+      "outcome": "OS from randomization, PFS, neurocognition, quality of life and hematologic toxicity.",
+      "time": "New diagnosis before RT through death or protocol cutoff.",
+      "design": "Registered phase III Gliofocus comparison. Assess whether the multifocal, biopsy-only phenotype was represented before subgroup extrapolation.",
+      "safety": "MGMT expression can repair alkylation damage. An unmethylated result does not demonstrate PARP dependence. RT fitness and baseline steroids select participants.",
+      "review": "Research proposal pending independent specialist verification",
+      "gates": [
+        "Verify eligibility, comparator, assay and endpoints with disease specialists",
+        "Prespecify analysis, safety oversight and ethics review before prospective study"
+      ],
+      "backgroundSources": [
+        {
+          "title": "Perry 2017 · short-course radiation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28296618/",
+          "role": "Human clinical study",
+          "verification": "Overall median OS 9.3 vs 7.6 months. Unmethylated subgroup 10.0 vs 7.9 months, HR 0.75 (0.56–1.01). Benefit in this subgroup remains uncertain."
+        },
+        {
+          "title": "Hegi 2005 · MGMT tissue substudy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15758010/",
+          "role": "Human clinical study",
+          "verification": "Methylated subgroup median OS 21.7 vs 15.3 months. MGMT methylation also carried favorable prognosis. Tissue availability limits transportability."
+        },
+        {
+          "title": "Wen 2026 · GBM AGILE regorafenib arm",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41980234/",
+          "role": "Human clinical study",
+          "verification": "No OS superiority in either setting, with increased toxicity. Adjusted recurrent median OS 9.2 vs 9.7 months."
+        },
+        {
+          "title": "Gliofocus · NCT06388733",
+          "url": "https://clinicaltrials.gov/study/NCT06388733",
+          "role": "Trial registration",
+          "verification": "Baseline after biopsy and before radiation only. KPS 70 meets the minimum, but standard-course RT suitability, validated MGMT assay, adequate tissue and stable/decreasing dexamethasone ≤5 mg/day require verification. Prior RT at month 3 closes this window."
+        }
+      ]
+    }
+  ],
+  "picotStudies": {
+    "NAP": {
+      "population": "770 untreated metastatic PDAC, ECOG 0–1",
+      "intervention": "NALIRIFOX",
+      "comparator": "Gemcitabine plus nab-paclitaxel",
+      "outcome": "Median overall survival (OS) 11.1 vs 9.2 months, HR 0.83 (95% CI 0.70–0.99).",
+      "time": "From randomization, median follow-up 16.1 months",
+      "trialType": "Open-label phase III RCT"
+    },
+    "RAS": {
+      "population": "500 previously treated metastatic PDAC patients, ECOG 0–1. Primary analysis in RAS G12-mutated tumors.",
+      "intervention": "Daraxonrasib, a multi-selective active-RAS inhibitor",
+      "comparator": "Investigator-selected chemotherapy",
+      "outcome": "G12 population median OS 13.2 vs 6.6 months. Across all randomized patients median OS 13.2 vs 6.7 months, HR 0.40 (0.30–0.53). The G12 analysis pools alleles.",
+      "time": "From randomization to death or centrally assessed progression, February 2026 cutoff",
+      "trialType": "Open-label phase III RCT"
+    },
+    "PLAT": {
+      "population": "50 evaluable, untreated stage III/IV PDAC, germline BRCA1/2 or PALB2",
+      "intervention": "Veliparib plus cisplatin and gemcitabine",
+      "comparator": "Cisplatin and gemcitabine",
+      "outcome": "Objective response 74.1% vs 65.2%, P=.55. The study supports platinum activity. Both arms received platinum.",
+      "time": "During first-line therapy through progression",
+      "trialType": "Randomized open-label phase II"
+    },
+    "POLO": {
+      "population": "154 metastatic germline BRCA1/2 PDAC patients without progression after ≥16 weeks of first-line platinum",
+      "intervention": "Maintenance olaparib",
+      "comparator": "Placebo",
+      "outcome": "Median progression-free survival (PFS) 7.4 vs 3.8 months, HR 0.53 (0.35–0.82).",
+      "time": "From maintenance randomization, after platinum selection",
+      "trialType": "Double-blind phase III RCT"
+    },
+    "POLOOS": {
+      "population": "Same 154 randomized POLO participants",
+      "intervention": "Maintenance olaparib",
+      "comparator": "Placebo",
+      "outcome": "Median OS 19.0 vs 19.2 months, HR 0.83 (0.56–1.22). Final analysis did not establish an OS advantage.",
+      "time": "From maintenance randomization to death, final OS analysis",
+      "trialType": "Prespecified follow-up of the same phase III RCT"
+    },
+    "PANO": {
+      "population": "571 patients with newly diagnosed locally advanced pancreatic adenocarcinoma",
+      "intervention": "Abdominal tumor treating fields plus gemcitabine/nab-paclitaxel",
+      "comparator": "Same chemotherapy alone",
+      "outcome": "Median OS 16.2 vs 14.2 months, HR 0.82 (0.68–0.99). BRCA2-directed platinum and conversion surgery were outside the comparison.",
+      "time": "From randomization through death",
+      "trialType": "Open-label phase III RCT"
+    },
+    "STUPP": {
+      "population": "573 adults with newly diagnosed histologic glioblastoma",
+      "intervention": "Radiation plus concurrent and adjuvant temozolomide (TMZ)",
+      "comparator": "Radiation alone",
+      "outcome": "Median OS 14.6 vs 12.1 months, HR 0.63 (0.52–0.75).",
+      "time": "From randomization, median follow-up 28 months",
+      "trialType": "Phase III RCT predating modern IDH classification"
+    },
+    "HEGI": {
+      "population": "206 assessable specimens from the Stupp trial, 45% methylated",
+      "intervention": "Radiation plus concurrent/adjuvant TMZ",
+      "comparator": "Radiation alone within MGMT strata",
+      "outcome": "Methylated subgroup median OS 21.7 vs 15.3 months. MGMT methylation also carried favorable prognosis. Tissue availability limits transportability.",
+      "time": "OS from parent trial randomization",
+      "trialType": "Retrospective biomarker analysis within an RCT"
+    },
+    "EF14": {
+      "population": "695 patients without progression after initial chemoradiation",
+      "intervention": "Tumor treating fields plus maintenance TMZ",
+      "comparator": "Maintenance TMZ alone",
+      "outcome": "Median OS 20.9 vs 16.0 months, HR 0.63 (0.53–0.76). Device burden and scalp toxicity affect acceptability.",
+      "time": "From post-chemoradiation randomization",
+      "trialType": "Open-label phase III RCT"
+    },
+    "PERRY": {
+      "population": "562 adults aged ≥65 with newly diagnosed glioblastoma",
+      "intervention": "Short-course radiation with concurrent/adjuvant TMZ",
+      "comparator": "Short-course radiation alone",
+      "outcome": "Overall median OS 9.3 vs 7.6 months. Unmethylated subgroup 10.0 vs 7.9 months, HR 0.75 (0.56–1.01). Benefit in this subgroup remains uncertain.",
+      "time": "From randomization through death",
+      "trialType": "Randomized phase III, biomarker subgroup analysis"
+    },
+    "AGILE": {
+      "population": "Newly diagnosed MGMT-unmethylated or recurrent GBM",
+      "intervention": "Regorafenib-containing study arm",
+      "comparator": "Standard TMZ/radiation in newly diagnosed disease or lomustine at recurrence",
+      "outcome": "No OS superiority in either setting, with increased toxicity. Adjusted recurrent median OS 9.2 vs 9.7 months.",
+      "time": "From randomization to death within each setting",
+      "trialType": "Bayesian randomized phase II/III platform arm"
+    }
+  },
+  "sources": {
+    "NAP": {
+      "title": "Wainberg 2023 · NAPOLI 3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/",
+      "role": "Human clinical study",
+      "verification": "Median overall survival (OS) 11.1 vs 9.2 months, HR 0.83 (95% CI 0.70–0.99)."
+    },
+    "RAS": {
+      "title": "O’Reilly 2026 · RASolute 302",
+      "url": "https://doi.org/10.1056/NEJMoa2605555",
+      "role": "Human clinical study",
+      "verification": "G12 population median OS 13.2 vs 6.6 months. Across all randomized patients median OS 13.2 vs 6.7 months, HR 0.40 (0.30–0.53). The G12 analysis pools alleles."
+    },
+    "FDA": {
+      "title": "FDA · daraxonrasib approval, August 26, 2026",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Approv.pdf",
+      "role": "US regulatory decision",
+      "verification": "Adults with metastatic pancreatic adenocarcinoma after at least one systemic therapy or who are not candidates for multiagent systemic therapy. The pivotal randomized population had prior treatment."
+    },
+    "CT": {
+      "title": "Edland 2023 · serial plasma KRAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37341038/",
+      "role": "Human longitudinal observational study",
+      "verification": "In 20 of 30 patients with baseline-detectable ctDNA assessed for progression, the assay signaled progression with a median lead time of 23 days. Non-shedders and ascertainment timing limit generalization."
+    },
+    "MODEL": {
+      "title": "KEAP1–NRF2 and KRAS inhibitor resistance, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42079131/",
+      "role": "Preclinical preprint",
+      "verification": "Pancreatic cancer models linked KEAP1 loss to resistance to selected RAS inhibitors. No validated predictive test or clinical combination follows from the model."
+    },
+    "PLAT": {
+      "title": "O’Reilly 2020 · cisplatin–gemcitabine ± veliparib",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31976786/",
+      "role": "Human clinical study",
+      "verification": "Objective response 74.1% vs 65.2%, P=.55. The study supports platinum activity. Both arms received platinum."
+    },
+    "POLO": {
+      "title": "Golan 2019 · POLO",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31157963/",
+      "role": "Human clinical study",
+      "verification": "Median progression-free survival (PFS) 7.4 vs 3.8 months, HR 0.53 (0.35–0.82)."
+    },
+    "POLOOS": {
+      "title": "Kindler 2022 · POLO final OS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35834777/",
+      "role": "Human clinical study",
+      "verification": "Median OS 19.0 vs 19.2 months, HR 0.83 (0.56–1.22). Final analysis did not establish an OS advantage."
+    },
+    "PANO": {
+      "title": "Babiker 2025 · PANOVA-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40448572/",
+      "role": "Human clinical study",
+      "verification": "Median OS 16.2 vs 14.2 months, HR 0.82 (0.68–0.99). BRCA2-directed platinum and conversion surgery were outside the comparison."
+    },
+    "DEVICE": {
+      "title": "FDA · Optune Pax approval",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-device-treat-pancreatic-cancer",
+      "role": "US regulatory decision",
+      "verification": "Locally advanced pancreatic cancer. PANOVA-3 used gemcitabine plus nab-paclitaxel."
+    },
+    "REV": {
+      "title": "Brown 2023 · BRCA/PALB2 reversions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37486343/",
+      "role": "Human translational cohort",
+      "verification": "Paired plasma after progression on maintenance rucaparib identified reversion variants in a subset, associated with poor subsequent platinum outcomes. Selection by prior PARP exposure matters."
+    },
+    "STUPP": {
+      "title": "Stupp 2005 · initial chemoradiation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15758009/",
+      "role": "Human clinical study",
+      "verification": "Median OS 14.6 vs 12.1 months, HR 0.63 (0.52–0.75)."
+    },
+    "HEGI": {
+      "title": "Hegi 2005 · MGMT tissue substudy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15758010/",
+      "role": "Human clinical study",
+      "verification": "Methylated subgroup median OS 21.7 vs 15.3 months. MGMT methylation also carried favorable prognosis. Tissue availability limits transportability."
+    },
+    "EF14": {
+      "title": "Stupp 2017 · EF-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29260225/",
+      "role": "Human clinical study",
+      "verification": "Median OS 20.9 vs 16.0 months, HR 0.63 (0.53–0.76). Device burden and scalp toxicity affect acceptability."
+    },
+    "PERRY": {
+      "title": "Perry 2017 · short-course radiation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28296618/",
+      "role": "Human clinical study",
+      "verification": "Overall median OS 9.3 vs 7.6 months. Unmethylated subgroup 10.0 vs 7.9 months, HR 0.75 (0.56–1.01). Benefit in this subgroup remains uncertain."
+    },
+    "AGILE": {
+      "title": "Wen 2026 · GBM AGILE regorafenib arm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41980234/",
+      "role": "Human clinical study",
+      "verification": "No OS superiority in either setting, with increased toxicity. Adjusted recurrent median OS 9.2 vs 9.7 months."
+    },
+    "RANO": {
+      "title": "Wen 2023 · RANO 2.0",
+      "url": "https://doi.org/10.1200/JCO.23.01059",
+      "role": "Consensus response criteria",
+      "verification": "Use the post-radiotherapy baseline in newly diagnosed disease. In clinically stable patients, apparent progression in the first 12 weeks after radiotherapy generally requires confirmation."
+    },
+    "MRI": {
+      "title": "Hu 2012 · fractional tumor burden on perfusion MRI",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22561797/",
+      "role": "Human imaging/pathology correlation",
+      "verification": "Perfusion-derived fractional tumor burden correlated with histologic tumor in recurrent enhancing lesions. Surgical selection, mixed pathology, scanner and processing differences limit thresholds."
+    },
+    "MMR": {
+      "title": "Touat 2020 · mechanisms of glioma hypermutation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32322066/",
+      "role": "Human tumor sequencing and experimental models",
+      "verification": "Recurrent gliomas exposed to TMZ can acquire mismatch-repair defects with hypermutation. Such tumors showed little evidence of checkpoint-inhibitor sensitivity."
+    },
+    "HET": {
+      "title": "Abou-El-Ardat 2017 · multiregion multifocal GBM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28201779/",
+      "role": "Human multiregion tissue sequencing",
+      "verification": "Separate foci shared an ancestral clone yet carried divergent alterations. One core can miss regional biology. Profiling every focus has no demonstrated outcome benefit."
+    },
+    "BBB": {
+      "title": "Sonabend 2023 · ultrasound and brain drug exposure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37142373/",
+      "role": "Human phase I safety and pharmacokinetics",
+      "verification": "17 treated at recurrence. Sonicated samples had higher paclitaxel exposure than unsonicated samples in a tissue subset. Grade 3 encephalopathy occurred. Survival benefit requires controlled testing."
+    },
+    "PDQ": {
+      "title": "NCI · pancreatic treatment PDQ",
+      "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+      "role": "Clinical background",
+      "verification": "Treatment pathways and supportive care. Trial estimates are attributed separately."
+    },
+    "CNS": {
+      "title": "NCI · brain treatment PDQ",
+      "url": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq",
+      "role": "Clinical background",
+      "verification": "Treatment pathways and supportive care. Trial estimates are attributed separately."
+    },
+    "NCT06040541": {
+      "title": "Selective G12D inhibition · NCT06040541",
+      "url": "https://clinicaltrials.gov/study/NCT06040541",
+      "role": "Trial registration",
+      "verification": "At month 12, prior standard therapy fits. ECOG 0–1 and organ function require confirmation. Previous direct RAS therapy excludes participation, affecting sequencing after daraxonrasib."
+    },
+    "NCT06625320": {
+      "title": "RASolute 302 · NCT06625320",
+      "url": "https://clinicaltrials.gov/study/NCT06625320",
+      "role": "Trial registration",
+      "verification": "Previously treated metastatic setting at month 12. Comparator evidence for approved treatment. Applicability declines with obstruction, poor intake or impaired performance."
+    },
+    "NCT04858334": {
+      "title": "APOLLO · NCT04858334",
+      "url": "https://clinicaltrials.gov/study/NCT04858334",
+      "role": "Trial registration",
+      "verification": "Month 12 postoperative window only if restaging shows no disease, ≥12 weeks of perioperative multiagent therapy, and randomization 3–12 weeks after last treatment. Prior platinum progression excludes. Month 18 metastasis closes this window."
+    },
+    "NCT04528680": {
+      "title": "Ultrasound BBB opening · NCT04528680",
+      "url": "https://clinicaltrials.gov/study/NCT04528680",
+      "role": "Trial registration",
+      "verification": "Month 18 focal recurrence permits consideration of the research question. Protocol requires resection candidacy, KPS ≥70 and steroid limits. Month 18 KPS is unknown and month 24 KPS is 60."
+    },
+    "NCT03970447": {
+      "title": "GBM AGILE · NCT03970447",
+      "url": "https://clinicaltrials.gov/study/NCT03970447",
+      "role": "Trial registration",
+      "verification": "The newly diagnosed stratum accepts biopsy and KPS ≥60. Recurrent stratum requires KPS ≥70. Later performance and arm-specific eligibility are unknown."
+    },
+    "NCT06388733": {
+      "title": "Gliofocus · NCT06388733",
+      "url": "https://clinicaltrials.gov/study/NCT06388733",
+      "role": "Trial registration",
+      "verification": "Baseline after biopsy and before radiation only. KPS 70 meets the minimum, but standard-course RT suitability, validated MGMT assay, adequate tissue and stable/decreasing dexamethasone ≤5 mg/day require verification. Prior RT at month 3 closes this window."
+    }
+  }
+}
