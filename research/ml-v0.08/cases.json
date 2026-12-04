@@ -1,0 +1,682 @@
+[
+  {
+    "id": "HTN-001",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 148,
+    "month3": 136,
+    "age": 52,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "RADIANCE II 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RADIANCE%20II%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-002",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 156,
+    "month3": 138,
+    "age": 68,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "PRECISION 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRECISION%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-003",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 162,
+    "month3": 142,
+    "age": 61,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "RADIANCE II 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RADIANCE%20II%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-004",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 172,
+    "month3": 150,
+    "age": 64,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "PRECISION 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRECISION%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-005",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 145,
+    "month3": 137,
+    "age": 48,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "RADIANCE II 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RADIANCE%20II%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-006",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 180,
+    "month3": 170,
+    "age": 67,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "PRECISION 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRECISION%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-007",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 152,
+    "month3": 137,
+    "age": 55,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "RADIANCE II 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RADIANCE%20II%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-008",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 166,
+    "month3": 142,
+    "age": 59,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "PRECISION 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRECISION%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-009",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 158,
+    "month3": 153,
+    "age": 63,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "RADIANCE II 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=RADIANCE%20II%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "HTN-010",
+    "domain": "HTN",
+    "icd": "I10",
+    "metric": "SBP",
+    "unit": "mmHg",
+    "baseline": 190,
+    "month3": 178,
+    "age": 72,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "PRECISION 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PRECISION%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-001",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 7.2,
+    "month3": 6.8,
+    "age": 45,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-002",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 8.1,
+    "month3": 7.3,
+    "age": 54,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-003",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 9.4,
+    "month3": 8.2,
+    "age": 62,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-004",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 10.2,
+    "month3": 8.7,
+    "age": 58,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-005",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 7.8,
+    "month3": 7.3,
+    "age": 43,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-006",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 11.5,
+    "month3": 9.7,
+    "age": 67,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-007",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 8.8,
+    "month3": 7.9,
+    "age": 51,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-008",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 9.1,
+    "month3": 8.8,
+    "age": 49,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-009",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 12,
+    "month3": 10,
+    "age": 64,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "DM-010",
+    "domain": "DM",
+    "icd": "E11.9",
+    "metric": "HbA1c",
+    "unit": "%",
+    "baseline": 7.5,
+    "month3": 6.9,
+    "age": 44,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Barakat tirzepatide case series 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Barakat%20tirzepatide%20case%20series%202024",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-001",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 30,
+    "month3": 24,
+    "age": 61,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "NAPOLI 3 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NAPOLI%203%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-002",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 42,
+    "month3": 50,
+    "age": 65,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Leidner KRAS G12D 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Leidner%20KRAS%20G12D%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-003",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 25,
+    "month3": 15,
+    "age": 71,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CodeBreaK 100 pancreatic cancer 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CodeBreaK%20100%20pancreatic%20cancer%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-004",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 55,
+    "month3": 67,
+    "age": 66,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "NAPOLI 3 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NAPOLI%203%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-005",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 38,
+    "month3": 30,
+    "age": 58,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Leidner KRAS G12D 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Leidner%20KRAS%20G12D%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-006",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 62,
+    "month3": 77,
+    "age": 70,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CodeBreaK 100 pancreatic cancer 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CodeBreaK%20100%20pancreatic%20cancer%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-007",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 33,
+    "month3": 29,
+    "age": 63,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "NAPOLI 3 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NAPOLI%203%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-008",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 48,
+    "month3": 58,
+    "age": 67,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "Leidner KRAS G12D 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Leidner%20KRAS%20G12D%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-009",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 70,
+    "month3": 88,
+    "age": 73,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CodeBreaK 100 pancreatic cancer 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CodeBreaK%20100%20pancreatic%20cancer%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "PDAC-010",
+    "domain": "PDAC",
+    "icd": "C25.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 28,
+    "month3": 16,
+    "age": 59,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "NAPOLI 3 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NAPOLI%203%202023",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-001",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 20,
+    "month3": 15,
+    "age": 54,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 498 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20498%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-002",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 35,
+    "month3": 41,
+    "age": 62,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 548 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20548%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-003",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 28,
+    "month3": 20,
+    "age": 48,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 498 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20498%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-004",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 45,
+    "month3": 55,
+    "age": 66,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 548 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20548%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-005",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 32,
+    "month3": 28,
+    "age": 57,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 498 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20498%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-006",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 50,
+    "month3": 62,
+    "age": 70,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 548 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20548%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-007",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 24,
+    "month3": 18,
+    "age": 45,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 498 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20498%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-008",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 40,
+    "month3": 48,
+    "age": 64,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 548 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20548%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-009",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 55,
+    "month3": 70,
+    "age": 72,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 498 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20498%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  },
+  {
+    "id": "GBM-010",
+    "domain": "GBM",
+    "icd": "C71.9",
+    "metric": "Tumor diameter",
+    "unit": "mm",
+    "baseline": 30,
+    "month3": 27,
+    "age": 53,
+    "age_provenance": "synthetic",
+    "source": {
+      "title": "CheckMate 548 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=CheckMate%20548%202022",
+      "status": "candidate_unverified_not_training_data"
+    },
+    "synthetic": true
+  }
+]
