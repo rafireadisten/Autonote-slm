@@ -1,0 +1,11 @@
+version: '0.08'
+research_only: true
+binary:
+  0: unfavorable
+  1: favorable
+  null: missing
+thresholds:
+  HTN: {sbp_lt: 130}
+  DM: {a1c_lt: 7}
+  PDAC: {growth_pct_gte: 20, growth_mm_gte: 5}
+  GBM: {growth_pct_gte: 20}
